@@ -52,12 +52,13 @@ def run_episode(backend, system_prompt: str, question: str, tool: Callable[[str]
         })
         if not offer_tools or not turn.tool_calls:
             messages.append({"role": "assistant", "content": turn.content, "thinking": turn.thinking,
-                             "tool_calls": turn.tool_calls or None})
+                             "tool_calls": turn.tool_calls or None,
+                             "reasoning_details": turn.meta.get("reasoning_details")})
             break
         executed = turn.tool_calls[: max_tool_calls - n_calls]
         dropped += len(turn.tool_calls) - len(executed)
         messages.append({"role": "assistant", "content": turn.content, "thinking": turn.thinking,
-                         "tool_calls": executed})
+                         "tool_calls": executed, "reasoning_details": turn.meta.get("reasoning_details")})
         for tc in executed:
             output = tool(_query_of(tc["arguments"])) if tc["name"] == "search" else f"Unknown tool: {tc['name']}"
             tool_outputs.append(output)

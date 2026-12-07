@@ -108,3 +108,51 @@ def test_cost_cap_stops_api_calls(tmp_path):
     # cap persists across restarts
     with pytest.raises(BudgetExceeded):
         CostTracker(tmp_path / "ledger.json", cap=0.01).check()
+
+
+# ---------- retry with backoff (unstable network) ----------
+
+def test_backoff_retries_transient_errors_then_succeeds():
+    import httpx
+    from asf.backends import with_backoff
+
+    calls, sleeps = {"n": 0}, []
+
+    def flaky():
+        calls["n"] += 1
+        if calls["n"] < 4:
+            raise httpx.ConnectError("wifi down")
+        return "ok"
+
+    assert with_backoff(flaky, sleep=sleeps.append) == "ok"
+    assert calls["n"] == 4 and len(sleeps) == 3 and sleeps[0] < sleeps[2]
+
+
+def test_backoff_does_not_retry_budget_or_bad_request():
+    from asf.backends import with_backoff
+
+    n = {"n": 0}
+
+    def over():
+        n["n"] += 1
+        raise BudgetExceeded("cap")
+
+    with pytest.raises(BudgetExceeded):
+        with_backoff(over, sleep=lambda s: None)
+    assert n["n"] == 1
+
+
+def test_parallel_runner_logs_failures_and_resumes(tmp_path):
+    q = make_q("q1", "Paris", ["Paris is the capital."], [f"d{i}" for i in range(9)])
+
+    class Boom(FakeAgentBackend):
+        def chat(self, messages, tools=None):
+            raise RuntimeError("network gone")
+
+    stores = runner.Stores(tmp_path)
+    n = runner.run_episodes("ARM", Boom(), [q], ["C0", "C2", "C3"], [q], {"q1": "X"}, stores,
+                            system_prompt="s", workers=4, errors_path=tmp_path / "errors.jsonl")
+    assert n == 0 and len((tmp_path / "errors.jsonl").read_text().splitlines()) == 3
+    n = runner.run_episodes("ARM", FakeAgentBackend(searches=0), [q], ["C0", "C2", "C3"], [q], {"q1": "X"},
+                            runner.Stores(tmp_path), system_prompt="s", workers=4, errors_path=tmp_path / "errors.jsonl")
+    assert n == 3

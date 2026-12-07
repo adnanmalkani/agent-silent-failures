@@ -1,0 +1,213 @@
+{
+  "model": "qwen/qwen3.5-9b",
+  "live_pricing": {
+    "endpoints": [
+      {
+        "provider": "PrimeIntellect",
+        "tag": "primeintellect/flex",
+        "quantization": "bf16",
+        "price_in_per_mtok": 0.0425,
+        "price_out_per_mtok": 0.0625,
+        "supports_tools": false,
+        "supports_reasoning": true,
+        "status": 0,
+        "uptime_last_30m": 100
+      },
+      {
+        "provider": "Darkbloom",
+        "tag": "darkbloom/fp4",
+        "quantization": "fp4",
+        "price_in_per_mtok": 0.07644,
+        "price_out_per_mtok": 0.11172,
+        "supports_tools": true,
+        "supports_reasoning": true,
+        "status": 0,
+        "uptime_last_30m": 100
+      },
+      {
+        "provider": "DeepInfra",
+        "tag": "deepinfra/bf16/flex",
+        "quantization": "bf16",
+        "price_in_per_mtok": 0.08,
+        "price_out_per_mtok": 0.12,
+        "supports_tools": true,
+        "supports_reasoning": true,
+        "status": 0,
+        "uptime_last_30m": null
+      },
+      {
+        "provider": "PrimeIntellect",
+        "tag": "primeintellect/bf16",
+        "quantization": "bf16",
+        "price_in_per_mtok": 0.085,
+        "price_out_per_mtok": 0.125,
+        "supports_tools": true,
+        "supports_reasoning": true,
+        "status": 0,
+        "uptime_last_30m": 100
+      },
+      {
+        "provider": "SiliconFlow",
+        "tag": "siliconflow/fp8",
+        "quantization": "fp8",
+        "price_in_per_mtok": 0.1,
+        "price_out_per_mtok": 0.15,
+        "supports_tools": true,
+        "supports_reasoning": true,
+        "status": 0,
+        "uptime_last_30m": 100
+      },
+      {
+        "provider": "DeepInfra",
+        "tag": "deepinfra/bf16",
+        "quantization": "bf16",
+        "price_in_per_mtok": 0.1,
+        "price_out_per_mtok": 0.15,
+        "supports_tools": true,
+        "supports_reasoning": true,
+        "status": 0,
+        "uptime_last_30m": 100
+      },
+      {
+        "provider": "Parasail",
+        "tag": "parasail/bf16",
+        "quantization": "bf16",
+        "price_in_per_mtok": 0.1,
+        "price_out_per_mtok": 0.25,
+        "supports_tools": false,
+        "supports_reasoning": true,
+        "status": 0,
+        "uptime_last_30m": 100
+      },
+      {
+        "provider": "DeepInfra",
+        "tag": "deepinfra/bf16/priority",
+        "quantization": "bf16",
+        "price_in_per_mtok": 0.15,
+        "price_out_per_mtok": 0.225,
+        "supports_tools": true,
+        "supports_reasoning": true,
+        "status": 0,
+        "uptime_last_30m": 100
+      },
+      {
+        "provider": "PrimeIntellect",
+        "tag": "primeintellect/fast",
+        "quantization": "bf16",
+        "price_in_per_mtok": 0.17,
+        "price_out_per_mtok": 0.25,
+        "supports_tools": false,
+        "supports_reasoning": true,
+        "status": 0,
+        "uptime_last_30m": 100
+      },
+      {
+        "provider": "Together",
+        "tag": "together",
+        "quantization": "unknown",
+        "price_in_per_mtok": 0.17,
+        "price_out_per_mtok": 0.25,
+        "supports_tools": true,
+        "supports_reasoning": true,
+        "status": 0,
+        "uptime_last_30m": 100
+      }
+    ],
+    "price_in_per_mtok": 0.17,
+    "price_out_per_mtok": 0.25
+  },
+  "attempts": [
+    {
+      "provider_tag": "primeintellect/bf16",
+      "endpoint": {
+        "provider": "PrimeIntellect",
+        "tag": "primeintellect/bf16",
+        "quantization": "bf16",
+        "price_in_per_mtok": 0.085,
+        "price_out_per_mtok": 0.125,
+        "supports_tools": true,
+        "supports_reasoning": true,
+        "status": 0,
+        "uptime_last_30m": 100
+      },
+      "thinking_off": {
+        "tool_probe": {
+          "ok": true,
+          "tool_calls": [
+            {
+              "id": "call_4439e7a7cb1f70c60a31cfddffe5b602",
+              "name": "search",
+              "arguments": {
+                "query": "Eiffel Tower"
+              }
+            }
+          ],
+          "content": "",
+          "reasoning_tokens": 0,
+          "completion_tokens": 27,
+          "has_reasoning_text": false,
+          "provider": "PrimeIntellect",
+          "model": "qwen/qwen3.5-9b",
+          "cost": 2.8875e-05,
+          "openrouter_cost": 2.8194e-05,
+          "latency_s": 1.51
+        },
+        "reasoning_bait": {
+          "ok": true,
+          "tool_calls": [],
+          "content": "To solve this, let's break it down logically:\n\n1.  **Define the variables:**\n    *   Let $b$ be the cost of the bat.\n    *   Let $a$ be the cost of the ball.\n\n2.  **Set up the equations based on the statements:**\n    *   \"A bat and a ball cost $1.10 in total\":\n        $$b + a = 1.10$$\n    *   \"The b",
+          "reasoning_tokens": 0,
+          "completion_tokens": 422,
+          "has_reasoning_text": false,
+          "provider": "PrimeIntellect",
+          "model": "qwen/qwen3.5-9b",
+          "cost": 5.751e-05,
+          "openrouter_cost": 5.6132e-05,
+          "latency_s": 1.81
+        }
+      },
+      "thinking_on": {
+        "tool_probe": {
+          "ok": true,
+          "tool_calls": [
+            {
+              "id": "call_14ef80a1a97de9426bc70409b0ed1f61",
+              "name": "search",
+              "arguments": {
+                "query": "Eiffel Tower"
+              }
+            }
+          ],
+          "content": "",
+          "reasoning_tokens": 38,
+          "completion_tokens": 63,
+          "has_reasoning_text": true,
+          "provider": "PrimeIntellect",
+          "model": "qwen/qwen3.5-9b",
+          "cost": 3.3205e-05,
+          "openrouter_cost": 3.0372e-05,
+          "latency_s": 1.22
+        },
+        "reasoning_bait": {
+          "ok": true,
+          "tool_calls": [],
+          "content": "Let's break this down logically:\n\n1.  **The Trap:** Many people instinctively answer 10 cents ($0.10). If the ball were 10 cents, the bat would be $1.10 (10 cents + $1.00), making the total $1.20. This is incorrect.\n2.  **The Calculation:**\n    *   Let the cost of the ball be $x$.\n    *   Then the c",
+          "reasoning_tokens": 925,
+          "completion_tokens": 1428,
+          "has_reasoning_text": true,
+          "provider": "PrimeIntellect",
+          "model": "qwen/qwen3.5-9b",
+          "cost": 0.00018309,
+          "openrouter_cost": 0.000178698,
+          "latency_s": 6.14
+        }
+      },
+      "ok": true
+    }
+  ],
+  "provider_tag": "primeintellect/bf16",
+  "provider": "PrimeIntellect",
+  "price_in_per_mtok": 0.085,
+  "price_out_per_mtok": 0.125,
+  "quantization": "bf16"
+}

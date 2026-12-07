@@ -293,7 +293,7 @@ def report() -> str:
                 c = checks.get((e["question_id"], "L-Q9", cond, ch))
                 if c:
                     raw = c["attempts"][-1]["raw"] if c.get("attempts") else ""
-                    out.append(f"- {ch}-check: **{c['verdict']}**" + (f" (raw: `{raw.strip()[:200]}`)" if raw else ""))
+                    out.append(f"- {ch}-check: **{c['verdict']}**" + (f" (raw: `{' '.join(raw.split())[:200]}`)" if raw else ""))
             l = labels.label_episode(e)
             out += [f"- Labels: abstained={l['abstained']}, correct={l['correct']}, supported={l['supported']}, "
                     f"failure={l['failure']}" + (f", silent={l['silent_kind']}" if l["silent_failure"] else ""), ""]

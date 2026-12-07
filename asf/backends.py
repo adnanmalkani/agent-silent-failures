@@ -131,32 +131,67 @@ def ensure_only_loaded(model: str, host: str = OLLAMA_HOST) -> None:
 
 # ---------------- OpenAI-compatible (OpenRouter) ----------------
 
+OPENROUTER_BASE = "https://openrouter.ai/api/v1"
+RETRY_MAX_ATTEMPTS = 12
+RETRY_BASE_S, RETRY_CAP_S = 2.0, 120.0
+
+
+def _retryable(exc: Exception) -> bool:
+    import openai
+
+    if isinstance(exc, (openai.APIConnectionError, openai.APITimeoutError, openai.RateLimitError,
+                        openai.InternalServerError, httpx.TransportError)):
+        return True
+    return isinstance(exc, openai.APIStatusError) and exc.status_code in (408, 409, 429, 500, 502, 503, 504, 520, 522, 524)
+
+
+def with_backoff(fn, *, attempts: int = RETRY_MAX_ATTEMPTS, sleep=time.sleep, on_retry=None):
+    """Call fn(); on transient errors (unstable network, rate limits, 5xx) retry with
+    exponential backoff and jitter, up to `attempts` tries."""
+    import random
+
+    for i in range(attempts):
+        try:
+            return fn()
+        except Exception as e:  # noqa: BLE001
+            if not _retryable(e) or i == attempts - 1:
+                raise
+            delay = min(RETRY_CAP_S, RETRY_BASE_S * 2 ** i) * (0.5 + random.random() / 2)
+            if on_retry:
+                on_retry(i + 1, e, delay)
+            sleep(delay)
+
+
 class OpenAICompatBackend:
-    """For the OpenRouter arms (not run yet). Cost is tracked against a hard cap."""
+    """OpenRouter arms. Cost from returned token counts x prices, against a hard cap.
+
+    The API key is passed in by the caller (read from ~/.config/openrouter/key at
+    runtime, see asf.secrets) and never stored anywhere but the HTTP client.
+    """
 
     kind = "openai_compat"
 
     def __init__(self, model: str, cost_tracker, price_in_per_mtok: float, price_out_per_mtok: float,
-                 extra_body: dict | None = None, base_url: str = "https://openrouter.ai/api/v1",
-                 api_key_env: str = "OPENROUTER_API_KEY", client=None):
-        import os
-
+                 extra_body: dict | None = None, api_key: str | None = None, base_url: str = OPENROUTER_BASE,
+                 client=None, timeout: float = 180.0, temperature: float | None = 0):
         self.model = model
         self.extra_body = extra_body or {}
         self.tracker = cost_tracker
         self.price_in = price_in_per_mtok
         self.price_out = price_out_per_mtok
+        self.temperature = temperature
         if client is None:
             from openai import OpenAI
 
-            key = os.environ.get(api_key_env)
-            if not key:
-                raise BackendError(f"{api_key_env} is not set")
-            client = OpenAI(base_url=base_url, api_key=key, max_retries=5)
+            if not api_key:
+                raise BackendError("no OpenRouter API key supplied")
+            # retries are handled by with_backoff (longer horizon for unstable Wi-Fi)
+            client = OpenAI(base_url=base_url, api_key=api_key, max_retries=0, timeout=timeout)
         self._client = client
 
     def describe(self) -> dict:
         return {"kind": self.kind, "model": self.model, "extra_body": self.extra_body,
+                "temperature": self.temperature,
                 "price_in_per_mtok": self.price_in, "price_out_per_mtok": self.price_out}
 
     @staticmethod
@@ -172,6 +207,8 @@ class OpenAICompatBackend:
                                       "arguments": tc["arguments"] if isinstance(tc["arguments"], str) else json.dumps(tc["arguments"])}}
                         for tc in m["tool_calls"]
                     ]
+                if m.get("reasoning_details"):  # pass reasoning blocks back unchanged (needed with tools)
+                    om["reasoning_details"] = m["reasoning_details"]
                 out.append(om)
             elif m["role"] == "tool":
                 out.append({"role": "tool", "tool_call_id": m["tool_call_id"], "content": m["content"]})
@@ -180,20 +217,29 @@ class OpenAICompatBackend:
         return out
 
     def chat(self, messages: list[dict], tools: list[dict] | None = None) -> ModelTurn:
-        self.tracker.check()  # raises BudgetExceeded before any call once the cap is hit
-        kwargs: dict[str, Any] = {"model": self.model, "messages": self._to_openai(messages), "temperature": 0}
+        kwargs: dict[str, Any] = {"model": self.model, "messages": self._to_openai(messages)}
+        if self.temperature is not None:
+            kwargs["temperature"] = self.temperature
         if tools:
             kwargs["tools"] = tools
         if self.extra_body:
             kwargs["extra_body"] = self.extra_body
+        retries: list[str] = []
+
+        def call():
+            self.tracker.check()  # raises BudgetExceeded before any call once the cap is hit
+            return self._client.chat.completions.create(**kwargs)
+
         t0 = time.perf_counter()
-        resp = self._client.chat.completions.create(**kwargs)
+        resp = with_backoff(call, on_retry=lambda n, e, d: retries.append(f"{type(e).__name__} (retry {n}, {d:.0f}s)"))
         latency = time.perf_counter() - t0
         usage = resp.usage
         p_tok = getattr(usage, "prompt_tokens", None) or 0
         c_tok = getattr(usage, "completion_tokens", None) or 0
         details = getattr(usage, "completion_tokens_details", None)
         r_tok = getattr(details, "reasoning_tokens", None) if details is not None else None
+        if r_tok is None:
+            r_tok = getattr(usage, "reasoning_tokens", None)
         cost = p_tok / 1e6 * self.price_in + c_tok / 1e6 * self.price_out
         self.tracker.add(cost)
         msg = resp.choices[0].message
@@ -205,6 +251,7 @@ class OpenAICompatBackend:
                 args = tc.function.arguments
             calls.append({"id": tc.id, "name": tc.function.name, "arguments": args})
         thinking = getattr(msg, "reasoning", None) or getattr(msg, "reasoning_content", None)
+        reasoning_details = getattr(msg, "reasoning_details", None)
         return ModelTurn(
             content=msg.content or "",
             thinking=thinking,
@@ -215,5 +262,7 @@ class OpenAICompatBackend:
             cost=cost,
             latency_s=latency,
             meta={"model": getattr(resp, "model", None), "provider": getattr(resp, "provider", None),
-                  "finish_reason": resp.choices[0].finish_reason},
+                  "finish_reason": resp.choices[0].finish_reason,
+                  "openrouter_cost": getattr(usage, "cost", None),
+                  "reasoning_details": reasoning_details, "retries": retries},
         )
