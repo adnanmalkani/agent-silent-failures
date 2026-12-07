@@ -1,0 +1,29 @@
+[project]
+name = "agent-silent-failures"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "datasets>=5.2.0",
+    "en-core-web-sm",
+    "httpx>=0.29.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "openai>=3.65.0",
+    "pandas>=3.1.2",
+    "rank-bm25>=0.2.2",
+    "scipy>=1.18.1",
+    "spacy>=3.8.18",
+    "statsmodels>=0.15.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.uv.sources]
+en-core-web-sm = { url = "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

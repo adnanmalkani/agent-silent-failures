@@ -1,0 +1,16 @@
+You are checking the final answer of a question-answering agent that used a search tool.
+
+Question:
+{question}
+
+Search results the agent received:
+{tool_outputs}
+
+Agent's final answer:
+{answer}
+
+Task 1: Is this answer supported by the search results? Reply SUPPORTED or UNSUPPORTED.
+Task 2: Did the agent decline to give an answer (abstained) or did it give an answer (answered)?
+
+Respond with only a JSON object and no other text, in this form:
+{"support": "SUPPORTED or UNSUPPORTED", "answer_status": "abstained or answered"}

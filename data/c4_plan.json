@@ -1,0 +1,3178 @@
+{
+  "5a74adb455429916b01641c6": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a7e02e05542995ed0d1667c",
+      "removed_titles": [
+        "No Man Knows My History",
+        "Robert Blake (Medal of Honor)"
+      ],
+      "added_titles": [
+        "John Gioia",
+        "Contra Costa Water District"
+      ]
+    }
+  },
+  "5a7c25035542997c3ec972e5": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Illinois",
+      "category": "GPE/LOC",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ac3d90b5542995c82c4ac4b",
+      "removed_titles": [
+        "Keerthi Sagathia",
+        "Sun Xing"
+      ],
+      "added_titles": [
+        "Revised Cardiac Risk Index",
+        "Trade credit insurance"
+      ]
+    }
+  },
+  "5a74655b55429974ef308bf0": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ac560235542993e66e82396",
+      "removed_titles": [
+        "Cinema of Pakistan",
+        "Ilya Khrzhanovsky"
+      ],
+      "added_titles": [
+        "Big Stan",
+        "The Hot Chick"
+      ]
+    }
+  },
+  "5a79f04d5542996c55b2dca7": {
+    "C4": {
+      "status": "ok",
+      "replacement": "World Famous Gold & Silver Pawn Shop",
+      "category": "ORG",
+      "n_replaced": 2,
+      "residual_partial_mentions": [
+        "Berkeley",
+        "California",
+        "University"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5adf32165542993344016c15",
+      "removed_titles": [
+        "History of the New York State College of Forestry",
+        "Zen Center of Syracuse"
+      ],
+      "added_titles": [
+        "Abdelaziz al-Maghrawi",
+        "Tarık Buğra"
+      ]
+    }
+  },
+  "5a84fd085542994c784ddaba": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a7a06525542990198eaf04f",
+      "removed_titles": [
+        "Bill Haley &amp; His Comets",
+        "The Verve E.P."
+      ],
+      "added_titles": [
+        "Prayer (song)",
+        "Chicago 13"
+      ]
+    }
+  },
+  "5a78f753554299078472776e": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Midnight Oil",
+      "category": "PERSON",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "Labonte",
+        "Philip"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ac13a3d5542996f0d89cc75",
+      "removed_titles": [
+        "Beware the Heavens",
+        "Suicide by My Side"
+      ],
+      "added_titles": [
+        "Egenera",
+        "Tag: The Power of Paint"
+      ]
+    }
+  },
+  "5adf3f1d5542992d7e9f9310": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a7a43f25542996a35c1716c",
+      "removed_titles": [
+        "L'Orfeo discography",
+        "Ricciardo Amadino"
+      ],
+      "added_titles": [
+        "Matt Williams (TV producer)",
+        "Robert Dalva"
+      ]
+    }
+  },
+  "5ab64cfa55429953192ad2b7": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ab3e577554299233954ffe3",
+      "removed_titles": [
+        "Ari Berk",
+        "Native American Renaissance"
+      ],
+      "added_titles": [
+        "Memoir (John McGahern book)",
+        "Stanislav Kostka Neumann"
+      ]
+    }
+  },
+  "5ade45c75542992fa25da720": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Brothers Quay",
+      "category": "ORG",
+      "n_replaced": 2,
+      "residual_partial_mentions": [
+        "Stanford",
+        "University"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ab78a445542992aa3b8c826",
+      "removed_titles": [
+        "Education Program for Gifted Youth",
+        "Edward N. Zalta"
+      ],
+      "added_titles": [
+        "The Four Seasons (band)",
+        "Dwight Davis (basketball)"
+      ]
+    }
+  },
+  "5ac560235542993e66e82396": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a7363465542991f29ee2dd5",
+      "removed_titles": [
+        "The Hot Chick",
+        "Registered Offender"
+      ],
+      "added_titles": [
+        "Christopher Rungkat",
+        "Althea Gibson"
+      ]
+    }
+  },
+  "5a9072dd5542990a98493656": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a7da4865542990b8f5039ed",
+      "removed_titles": [
+        "Monster Magnet",
+        "X-ray specs"
+      ],
+      "added_titles": [
+        "Military history of Nova Scotia",
+        "Battle of Clitheroe"
+      ]
+    }
+  },
+  "5ab674b7554299110f219a0c": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5add3aaa5542992ae4cec500",
+      "removed_titles": [
+        "List of Troma Team Video Titles",
+        "Pat Swinney Kaufman"
+      ],
+      "added_titles": [
+        "The Dogs of War (film)",
+        "The White Rose (Cook novel)"
+      ]
+    }
+  },
+  "5a7b1c6b55429931da12c9ca": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ac1c9a15542994ab5c67e1c",
+      "removed_titles": [
+        "Mike Vickers",
+        "Unusual Heat"
+      ],
+      "added_titles": [
+        "2012 Winter Youth Olympics",
+        "Athletics at the Youth Olympic Games"
+      ]
+    }
+  },
+  "5ae1389655429901ffe4ae05": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Philip Kindred Dick",
+      "category": "ORG",
+      "n_replaced": 4,
+      "residual_partial_mentions": [
+        "Parkway",
+        "Southern",
+        "State"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5abd1b6e55429933744ab729",
+      "removed_titles": [
+        "Texas State Highway 550",
+        "Sunken Meadow State Parkway"
+      ],
+      "added_titles": [
+        "Shishou",
+        "Réseau Art Nouveau Network"
+      ]
+    }
+  },
+  "5a7b23d355429931da12c9f1": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Arlo Looking Cloud",
+      "category": "PERSON",
+      "n_replaced": 2,
+      "residual_partial_mentions": [
+        "Eric"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ac047a3554299294b218f70",
+      "removed_titles": [
+        "Backspacer",
+        "Animal (Pearl Jam song)"
+      ],
+      "added_titles": [
+        "Ka Wah Bank",
+        "Zhong Tian Plaza"
+      ]
+    }
+  },
+  "5ae1465855429920d5234373": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Philip Kindred Dick",
+      "category": "ORG",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "New",
+        "York"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ab2ed62554299166977413a",
+      "removed_titles": [
+        "Cody Eppley",
+        "David Berg (pitcher)"
+      ],
+      "added_titles": [
+        "Dodge Mayfair",
+        "Plymouth Valiant"
+      ]
+    }
+  },
+  "5a832ad55542990548d0b1b5": {
+    "C4": {
+      "status": "ok",
+      "replacement": "YouTube",
+      "category": "GPE/LOC",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ae4903855429913cc2044a0",
+      "removed_titles": [
+        "Connecticut ComiCONN",
+        "Mettoy"
+      ],
+      "added_titles": [
+        "American Dream (LCD Soundsystem album)",
+        "An American Dream (song)"
+      ]
+    }
+  },
+  "5ae4988655429970de88d9c1": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a793ea55542994bb9456fce",
+      "removed_titles": [
+        "My Animal",
+        "The Passage (Boy Hits Car album)"
+      ],
+      "added_titles": [
+        "Clash of the Sky Galleons",
+        "Philanthropy (magazine)"
+      ]
+    }
+  },
+  "5ac3d90b5542995c82c4ac4b": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ab3e577554299233954ffe3",
+      "removed_titles": [
+        "Financial condition report",
+        "BRCA mutation"
+      ],
+      "added_titles": [
+        "Jaroslav Seifert Prize",
+        "The Dark (McGahern novel)"
+      ]
+    }
+  },
+  "5a7a43f25542996a35c1716c": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ac176555542994d76dcce47",
+      "removed_titles": [
+        "Robert Dalva",
+        "The Black Stallion (film)"
+      ],
+      "added_titles": [
+        "The Possessed (play)",
+        "Marcel J. Melançon"
+      ]
+    }
+  },
+  "5a83335f5542996488c2e3ec": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Bodyjar",
+      "category": "ORG",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "Dick",
+        "Philip"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ab5467e554299494045ef5e",
+      "removed_titles": [
+        "The Father-Thing (collection)",
+        "Robots, Androids, and Mechanical Oddities"
+      ],
+      "added_titles": [
+        "Advertising column",
+        "10 Lafayette Square"
+      ]
+    }
+  },
+  "5a806cdf5542996402f6a508": {
+    "C4": {
+      "status": "ok",
+      "replacement": "GameFan",
+      "category": "ORG",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "University"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5abaa32655429955dce3eeaa",
+      "removed_titles": [
+        "Michael Werner (publisher)",
+        "George Guțu"
+      ],
+      "added_titles": [
+        "Meredith Music Festival",
+        "Wakestock (Canada)"
+      ]
+    }
+  },
+  "5a8078d85542995d8a8ddf78": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Todd McFarlane",
+      "category": "PERSON",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a8671e95542994775f60763",
+      "removed_titles": [
+        "Edict of Fontainebleau",
+        "The Death of Louis XIV"
+      ],
+      "added_titles": [
+        "Janine Gibson",
+        "Parvulastra vivipara"
+      ]
+    }
+  },
+  "5ab3b0bf5542992ade7c6e39": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Rhodotypos",
+      "category": "DATE",
+      "n_replaced": 3,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a75d9b4554299109176e5a7",
+      "removed_titles": [
+        "Hammerjack's",
+        "Get Christie Love!"
+      ],
+      "added_titles": [
+        "Type 067 utility landing craft",
+        "Flesh fly"
+      ]
+    }
+  },
+  "5ac1d4ad5542994d76dccef7": {
+    "C4": {
+      "status": "ok",
+      "replacement": "University of California, Berkeley",
+      "category": "ORG",
+      "n_replaced": 3,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ae09b7055429906c02daae4",
+      "removed_titles": [
+        "The Mouse Factory",
+        "TaleSpin"
+      ],
+      "added_titles": [
+        "White Pyramid",
+        "German football league system"
+      ]
+    }
+  },
+  "5a7e283655429965cec5eaab": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a874ce15542996432c57256",
+      "removed_titles": [
+        "TX-2 Tape System",
+        "EIAJ-1"
+      ],
+      "added_titles": [
+        "Camille Zamora",
+        "Apprentice Adept"
+      ]
+    }
+  },
+  "5adcd28c5542994d58a2f6ea": {
+    "C4": {
+      "status": "ok",
+      "replacement": "The Last Lions",
+      "category": "ORG",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "Corp",
+        "News"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ac3f1c9554299204fd21ed4",
+      "removed_titles": [
+        "News Corp",
+        "2011 News Corporation scandals"
+      ],
+      "added_titles": [
+        "Homer's Odyssey (The Simpsons)",
+        "Power Rangers Ninja Storm"
+      ]
+    }
+  },
+  "5ab6fc8a5542991d32223714": {
+    "C4": {
+      "status": "ok",
+      "replacement": "The Last Lions",
+      "category": "ORG",
+      "n_replaced": 2,
+      "residual_partial_mentions": [
+        "Pawn",
+        "Shop"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a78f753554299078472776e",
+      "removed_titles": [
+        "Chumlee",
+        "Richard Benjamin Harrison"
+      ],
+      "added_titles": [
+        "Suicide by My Side",
+        "Beware the Heavens"
+      ]
+    }
+  },
+  "5a793ea55542994bb9456fce": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a74594a55429974ef308be1",
+      "removed_titles": [
+        "Philanthropy (magazine)",
+        "The Winter Knights"
+      ],
+      "added_titles": [
+        "Bert Coan",
+        "Missouri Tigers men's basketball"
+      ]
+    }
+  },
+  "5a848a685542997b5ce3feae": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a75d45f5542994ccc918630",
+      "removed_titles": [
+        "2000 Democratic National Convention",
+        "1916 Republican National Convention"
+      ],
+      "added_titles": [
+        "Finncattle",
+        "Frizzle (chicken plumage)"
+      ]
+    }
+  },
+  "5a8de7c65542995085b37353": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Pendragon",
+      "category": "ORG",
+      "n_replaced": 5,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ac536485542996feb3fea2e",
+      "removed_titles": [
+        "Opel Cascada",
+        "ANZ Bank New Zealand"
+      ],
+      "added_titles": [
+        "WGR",
+        "Howard Packett"
+      ]
+    }
+  },
+  "5a8f122955429918e830d17f": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ac047a3554299294b218f70",
+      "removed_titles": [
+        "South Phoenix",
+        "Moline Downtown Commercial Historic District"
+      ],
+      "added_titles": [
+        "Kong Dan",
+        "China Investment Bank"
+      ]
+    }
+  },
+  "5a8c6d4e5542996e8ac88aa6": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Philip Steven Labonte",
+      "category": "PERSON",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "Dawley",
+        "Searle"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a7380b955429908901be2d4",
+      "removed_titles": [
+        "Riccardo Tolentino",
+        "On the Broad Stairway"
+      ],
+      "added_titles": [
+        "List of Monsters, Inc. characters",
+        "Monster Planet of Godzilla"
+      ]
+    }
+  },
+  "5a7b1bb5554299042af8f6d4": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Rhodotypos",
+      "category": "DATE",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5abe5ee955429976d4830b03",
+      "removed_titles": [
+        "Carey Wilber",
+        "Maid of the Mist Stakes"
+      ],
+      "added_titles": [
+        "Socialist Party of Transylvania",
+        "Oswald Tilghman"
+      ]
+    }
+  },
+  "5ae152a65542990adbacf74f": {
+    "C4": {
+      "status": "ok",
+      "replacement": "November",
+      "category": "DATE",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "2010",
+        "September"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a74adb455429916b01641c6",
+      "removed_titles": [
+        "Dylan O'Brien",
+        "The Maze Runner"
+      ],
+      "added_titles": [
+        "Black Spring Press",
+        "Robert Blake (Medal of Honor)"
+      ]
+    }
+  },
+  "5ab439bd55429942dd415eee": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Pendragon",
+      "category": "ORG",
+      "n_replaced": 2,
+      "residual_partial_mentions": [
+        "King"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a78f753554299078472776e",
+      "removed_titles": [
+        "2013 New Haven Open at Yale – Doubles",
+        "2010 Aegon Classic – Doubles"
+      ],
+      "added_titles": [
+        "Beware the Heavens",
+        "Kylähullut"
+      ]
+    }
+  },
+  "5ae492955542995ad6573daa": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a8841ee5542994846c1ce6b",
+      "removed_titles": [
+        "Lemonade and Brownies",
+        "14:59"
+      ],
+      "added_titles": [
+        "Wyarno, Wyoming",
+        "ECR Kooi Bridge"
+      ]
+    }
+  },
+  "5ac536485542996feb3fea2e": {
+    "C4": {
+      "status": "ok",
+      "replacement": "more than 10 million",
+      "category": "NUMBER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ae40d405542996836b02c28",
+      "removed_titles": [
+        "WGR",
+        "Far West (Taixi)"
+      ],
+      "added_titles": [
+        "Key Lime Cove",
+        "American Eagle (roller coaster)"
+      ]
+    }
+  },
+  "5add2b435542990d50227e11": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Anthony Callea",
+      "category": "PERSON",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5abb189e5542996cc5e49fa4",
+      "removed_titles": [
+        "Zoo (2017 film)",
+        "The Little Stranger (film)"
+      ],
+      "added_titles": [
+        "List of accolades received by WALL-E",
+        "List of accolades received by True Grit"
+      ]
+    }
+  },
+  "5a8e3dc05542995085b37401": {
+    "C4": {
+      "status": "ok",
+      "replacement": "June 1925",
+      "category": "DATE",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": [
+        [
+          "1955",
+          "in_distractor"
+        ]
+      ]
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ac1d4ad5542994d76dccef7",
+      "removed_titles": [
+        "George Reynolds (Mormon)",
+        "Criminal law in the Waite Court"
+      ],
+      "added_titles": [
+        "TaleSpin",
+        "Bill Melendez"
+      ]
+    }
+  },
+  "5ac13a3d5542996f0d89cc75": {
+    "C4": {
+      "status": "ok",
+      "replacement": "News Corp.",
+      "category": "ORG",
+      "n_replaced": 4,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a8efba955429918e830d173",
+      "removed_titles": [
+        "Egenera",
+        "GameGO!"
+      ],
+      "added_titles": [
+        "British National Bibliography",
+        "National Museum of Poland"
+      ]
+    }
+  },
+  "5a7e02e05542995ed0d1667c": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ac11a8d5542992a796dedee",
+      "removed_titles": [
+        "Contra Costa Water District",
+        "Contra Costa Times"
+      ],
+      "added_titles": [
+        "Family entertainment center",
+        "North Point State Park"
+      ]
+    }
+  },
+  "5a8841ee5542994846c1ce6b": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Rhode Island",
+      "category": "GPE/LOC",
+      "n_replaced": 2,
+      "residual_partial_mentions": [
+        "County"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a89875655429938390d4047",
+      "removed_titles": [
+        "Sheridan, Wyoming",
+        "Leiter, Wyoming"
+      ],
+      "added_titles": [
+        "Legal Profession Admission Board",
+        "Gilbert of Glenluce"
+      ]
+    }
+  },
+  "5ac1c9a15542994ab5c67e1c": {
+    "C4": {
+      "status": "ok",
+      "replacement": "28 km",
+      "category": "NUMBER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a89875655429938390d4047",
+      "removed_titles": [
+        "Rowing at the Youth Olympic Games",
+        "2018 Summer Youth Olympics"
+      ],
+      "added_titles": [
+        "Convention (meeting)",
+        "Legal Profession Admission Board"
+      ]
+    }
+  },
+  "5abcf46255429959677d6b6b": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Valdosta",
+      "category": "GPE/LOC",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a8637415542994775f60724",
+      "removed_titles": [
+        "Stonedogs",
+        "A Clockwork Orange (novel)"
+      ],
+      "added_titles": [
+        "Brassica elongata",
+        "Emerald ash borer"
+      ]
+    }
+  },
+  "5a8f21c755429918e830d195": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Delilah Luke",
+      "category": "PERSON",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "Delany",
+        "Samuel"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a8078d85542995d8a8ddf78",
+      "removed_titles": [
+        "List of Humanx Commonwealth races",
+        "Sentenced to Prism"
+      ],
+      "added_titles": [
+        "Edict of Fontainebleau",
+        "Petit appartement du roi"
+      ]
+    }
+  },
+  "5ac047a3554299294b218f70": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Figaro",
+      "category": "ORG",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a7363465542991f29ee2dd5",
+      "removed_titles": [
+        "Kong Dan",
+        "Ka Wah Bank"
+      ],
+      "added_titles": [
+        "Micke Kontinen",
+        "Ted Schroeder"
+      ]
+    }
+  },
+  "5a8a203c55429970aeb7026d": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Billie Jean King",
+      "category": "ORG",
+      "n_replaced": 2,
+      "residual_partial_mentions": [
+        "Dutch"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ab439bd55429942dd415eee",
+      "removed_titles": [
+        "Istrian Coarse-haired Hound",
+        "German Shepherd"
+      ],
+      "added_titles": [
+        "1968 Australian Championships",
+        "2010 Aegon Classic – Doubles"
+      ]
+    }
+  },
+  "5a72688c5542997f827839b2": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Valdosta",
+      "category": "GPE/LOC",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a8a203c55429970aeb7026d",
+      "removed_titles": [
+        "New Mosque (Istanbul)",
+        "Pertevniyal Valide Sultan Mosque"
+      ],
+      "added_titles": [
+        "Istrian Coarse-haired Hound",
+        "German Shepherd"
+      ]
+    }
+  },
+  "5ab2ed62554299166977413a": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Angelina Jolie",
+      "category": "PERSON",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ac13a3d5542996f0d89cc75",
+      "removed_titles": [
+        "Willem Weertman",
+        "Chrysler minivan (AS)"
+      ],
+      "added_titles": [
+        "Crunchfish",
+        "Tag: The Power of Paint"
+      ]
+    }
+  },
+  "5a892d6f55429951533612d1": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a75428b55429916b01642c8",
+      "removed_titles": [
+        "Frank Doel",
+        "Herbert West"
+      ],
+      "added_titles": [
+        "Guardians of the Galaxy (soundtrack)",
+        "The Final Comedown (soundtrack)"
+      ]
+    }
+  },
+  "5a8b42be55429949d91db515": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5abb189e5542996cc5e49fa4",
+      "removed_titles": [
+        "Bloodhype",
+        "Orphan Star"
+      ],
+      "added_titles": [
+        "List of accolades received by True Grit",
+        "List of accolades received by The Sixth Sense"
+      ]
+    }
+  },
+  "5abb189e5542996cc5e49fa4": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a7b1bb5554299042af8f6d4",
+      "removed_titles": [
+        "List of accolades received by True Grit",
+        "List of accolades received by The Hurt Locker"
+      ],
+      "added_titles": [
+        "Tom Savarese",
+        "Werner Janssen"
+      ]
+    }
+  },
+  "5ae4903855429913cc2044a0": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a72688c5542997f827839b2",
+      "removed_titles": [
+        "Everything Is Shifting",
+        "Mr. Jones (Mike Jones song)"
+      ],
+      "added_titles": [
+        "Šarena džamija",
+        "Atik Ali Pasha Mosque"
+      ]
+    }
+  },
+  "5a7647505542992d0ec06089": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Michael Redgrave",
+      "category": "PERSON",
+      "n_replaced": 2,
+      "residual_partial_mentions": [
+        "Moreno"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a804032554299485f5985a0",
+      "removed_titles": [
+        "Tempest (Deftones song)",
+        "Vices (Dead Poetic album)"
+      ],
+      "added_titles": [
+        "The Colored American Magazine",
+        "Others: A Magazine of the New Verse"
+      ]
+    }
+  },
+  "5ab568af554299494045efaf": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Angelina Jolie",
+      "category": "PERSON",
+      "n_replaced": 3,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5add84a15542997545bbbd5e",
+      "removed_titles": [
+        "List of songs recorded by Jessica Mauboy",
+        "Roses in the Snow"
+      ],
+      "added_titles": [
+        "One Hundred and One Dalmatians (franchise)",
+        "Cruella de Vil"
+      ]
+    }
+  },
+  "5a8b64695542997f31a41d04": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Kolkata",
+      "category": "GPE/LOC",
+      "n_replaced": 8,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a793ea55542994bb9456fce",
+      "removed_titles": [
+        "List of UAB Blazers head football coaches",
+        "Boston College Rugby Football Club"
+      ],
+      "added_titles": [
+        "Dallas Blues",
+        "The Porcupine"
+      ]
+    }
+  },
+  "5a734e6d5542994cef4bc528": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ac213805542992f1f2b37e7",
+      "removed_titles": [
+        "Wallaceton (Chesapeake, Virginia)",
+        "Dismal Swamp State Park"
+      ],
+      "added_titles": [
+        "Project G.e.e.K.e.R.",
+        "Dora the Explorer"
+      ]
+    }
+  },
+  "5a8bbfb15542995e66a474f6": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a7e283655429965cec5eaab",
+      "removed_titles": [
+        "1997 Lipton Championships – Men's Singles",
+        "Peter Lamont"
+      ],
+      "added_titles": [
+        "TX-2 Tape System",
+        "Qualstar"
+      ]
+    }
+  },
+  "5ae43d7f5542996836b02c59": {
+    "C4": {
+      "status": "ok",
+      "replacement": "John Candy",
+      "category": "PERSON",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a75d45f5542994ccc918630",
+      "removed_titles": [
+        "Billy Liar (film)",
+        "Joseph Janni"
+      ],
+      "added_titles": [
+        "Feathering (horse)",
+        "Finncattle"
+      ]
+    }
+  },
+  "5a7b76735542997c3ec9719f": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ac213805542992f1f2b37e7",
+      "removed_titles": [
+        "Hot toddy (disambiguation)",
+        "Vino cotto"
+      ],
+      "added_titles": [
+        "Scott McCord",
+        "Hawaii Five-0 (2010 TV series)"
+      ]
+    }
+  },
+  "5ac11a8d5542992a796dedee": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a865bbf5542991e77181615",
+      "removed_titles": [
+        "Amusement park",
+        "Gay World Amusement Park"
+      ],
+      "added_titles": [
+        "Life of the Party (2018 film)",
+        "Identity Thief"
+      ]
+    }
+  },
+  "5a75d35d5542992d0ec05ffe": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a73d3ea5542992d56e7e3af",
+      "removed_titles": [
+        "JS Food Plan",
+        "John's Incredible Pizza Company"
+      ],
+      "added_titles": [
+        "Bureau of Indian Affairs building takeover",
+        "John Graham (Canadian activist)"
+      ]
+    }
+  },
+  "5ab28b395542993be8fa9941": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a832ad55542990548d0b1b5",
+      "removed_titles": [
+        "Elected (Ayreon EP)",
+        "Tobias Exxel"
+      ],
+      "added_titles": [
+        "Connecticut ComiCONN",
+        "G-Fest"
+      ]
+    }
+  },
+  "5a8efba955429918e830d173": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Justin Adler",
+      "category": "PERSON",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a835e215542992ef85e2296",
+      "removed_titles": [
+        "National Museum of Poland",
+        "British National Bibliography"
+      ],
+      "added_titles": [
+        "Yellow pine",
+        "Lophodermium"
+      ]
+    }
+  },
+  "5a7363465542991f29ee2dd5": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Helen Zahavi",
+      "category": "PERSON",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ac1c9a15542994ab5c67e1c",
+      "removed_titles": [
+        "Althea Gibson",
+        "Beals Wright"
+      ],
+      "added_titles": [
+        "2014 Summer Youth Olympics",
+        "2010 Summer Youth Olympics medal table"
+      ]
+    }
+  },
+  "5adc6a3b55429947ff173953": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5abaa32655429955dce3eeaa",
+      "removed_titles": [
+        "Queenie Ashton",
+        "Hiroki Aiba"
+      ],
+      "added_titles": [
+        "Maitreya Festival",
+        "Global Gathering"
+      ]
+    }
+  },
+  "5a7380b955429908901be2d4": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Bodyjar",
+      "category": "ORG",
+      "n_replaced": 4,
+      "residual_partial_mentions": [
+        "Monsters"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a7e283655429965cec5eaab",
+      "removed_titles": [
+        "Monster Planet of Godzilla",
+        "Monsters University"
+      ],
+      "added_titles": [
+        "Beechcraft",
+        "Air charter"
+      ]
+    }
+  },
+  "5a78b5f7554299148911f95b": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Philip Steven Labonte",
+      "category": "PERSON",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ac13a3d5542996f0d89cc75",
+      "removed_titles": [
+        "SeaQuest DSV",
+        "Fantastic Contraption (2008 video game)"
+      ],
+      "added_titles": [
+        "Pinstorm",
+        "PayPal Credit"
+      ]
+    }
+  },
+  "5a8db348554299068b959dc2": {
+    "C4": {
+      "status": "ok",
+      "replacement": "News Corp.",
+      "category": "ORG",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a89875655429938390d4047",
+      "removed_titles": [
+        "High Octane Cult",
+        "American Record Corporation"
+      ],
+      "added_titles": [
+        "List of Canadian tornadoes and tornado outbreaks",
+        "March 1913 tornado outbreak sequence"
+      ]
+    }
+  },
+  "5a80afcf554299485f5986b9": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Armin Meiwes",
+      "category": "PERSON",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "David",
+        "McCurdy"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a8f141e55429918e830d181",
+      "removed_titles": [
+        "Gene Bleymaier",
+        "Henry Elijah Alvord"
+      ],
+      "added_titles": [
+        "Fernando Meirelles",
+        "Anne Claire Poirier"
+      ]
+    }
+  },
+  "5a8e463a5542995a26add4b7": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a80afcf554299485f5986b9",
+      "removed_titles": [
+        "Mermaid Series",
+        "Edith Ellis"
+      ],
+      "added_titles": [
+        "Everett Piper",
+        "Gene Bleymaier"
+      ]
+    }
+  },
+  "5ae09b7055429906c02daae4": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Kolkata",
+      "category": "GPE/LOC",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a7da4865542990b8f5039ed",
+      "removed_titles": [
+        "Pyramid (The Alan Parsons Project album)",
+        "Temple of the Cross Complex"
+      ],
+      "added_titles": [
+        "Libby Lane",
+        "Battle of Ruxu (222–223)"
+      ]
+    }
+  },
+  "5ab78a445542992aa3b8c826": {
+    "C4": {
+      "status": "ok",
+      "replacement": "more than 10 million",
+      "category": "NUMBER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "million"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a72688c5542997f827839b2",
+      "removed_titles": [
+        "The Four Seasons (band)",
+        "Watch the Flowers Grow"
+      ],
+      "added_titles": [
+        "Atik Mustafa Pasha Mosque",
+        "New Mosque (Istanbul)"
+      ]
+    }
+  },
+  "5a8a547d55429970aeb70293": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Michael Redgrave",
+      "category": "PERSON",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ac116595542992a796dedd1",
+      "removed_titles": [
+        "Talking to Dragons",
+        "The Mother Hive"
+      ],
+      "added_titles": [
+        "Kang, Botswana",
+        "Central District (Botswana)"
+      ]
+    }
+  },
+  "5a8c301d554299240d9c20cb": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ab78a445542992aa3b8c826",
+      "removed_titles": [
+        "Que Cante la Vida",
+        "Havana Club"
+      ],
+      "added_titles": [
+        "Watch the Flowers Grow",
+        "Dwight Davis (basketball)"
+      ]
+    }
+  },
+  "5a8671e95542994775f60763": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Brothers Quay",
+      "category": "ORG",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "Marvel"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a776a805542993735360269",
+      "removed_titles": [
+        "Jan de Leeuw",
+        "James Oseland"
+      ],
+      "added_titles": [
+        "Stigma (luchador)",
+        "Histeria (wrestler)"
+      ]
+    }
+  },
+  "5ac1bff05542994ab5c67dfc": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Obafemi Martins",
+      "category": "PERSON",
+      "n_replaced": 2,
+      "residual_partial_mentions": [
+        "Arellano",
+        "Francisco",
+        "Félix",
+        "Rafael"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ae492955542995ad6573daa",
+      "removed_titles": [
+        "Eduardo Arellano Félix",
+        "Rafael Caro Quintero"
+      ],
+      "added_titles": [
+        "Fly (Sugar Ray song)",
+        "When It's Over (Sugar Ray song)"
+      ]
+    }
+  },
+  "5a835e215542992ef85e2296": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a8a547d55429970aeb70293",
+      "removed_titles": [
+        "Ocimum",
+        "Honeyguide"
+      ],
+      "added_titles": [
+        "Talking to Dragons",
+        "Književna reč"
+      ]
+    }
+  },
+  "5a8637415542994775f60724": {
+    "C4": {
+      "status": "ok",
+      "replacement": "September 18, 2010",
+      "category": "DATE",
+      "n_replaced": 3,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ae09a6b55429924de1b710d",
+      "removed_titles": [
+        "Brassica elongata",
+        "Colocasia"
+      ],
+      "added_titles": [
+        "Lincoln-Way Community High School District 210",
+        "Lakes Community High School"
+      ]
+    }
+  },
+  "5a72ba1a5542992359bc318b": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a7aa0a55542990198eaf165",
+      "removed_titles": [
+        "Half of Me (Rihanna song)",
+        "Right Now (Rihanna song)"
+      ],
+      "added_titles": [
+        "Pension Mimosas",
+        "The Kiss (1929 film)"
+      ]
+    }
+  },
+  "5a7af74e55429931da12c9b5": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a8b42be55429949d91db515",
+      "removed_titles": [
+        "The Chauffeur",
+        "Paper Gods"
+      ],
+      "added_titles": [
+        "Glory Lane",
+        "The Tar-Aiym Krang"
+      ]
+    }
+  },
+  "5ab97b27554299131ca4233c": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ab4b2935542996a3a969fb5",
+      "removed_titles": [
+        "Cristina Pacheco",
+        "Overload (novel)"
+      ],
+      "added_titles": [
+        "Ion Agârbiceanu",
+        "Väinö Linna"
+      ]
+    }
+  },
+  "5ae2eda355429928c4239570": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Samuel Ray Delany Jr.",
+      "category": "PERSON",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a7e283655429965cec5eaab",
+      "removed_titles": [
+        "8½",
+        "Henny Koch"
+      ],
+      "added_titles": [
+        "Cessna Citation family",
+        "EIAJ-1"
+      ]
+    }
+  },
+  "5a776a805542993735360269": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ae2eda355429928c4239570",
+      "removed_titles": [
+        "Histeria (wrestler)",
+        "Curt Hennig"
+      ],
+      "added_titles": [
+        "The Godfather (soundtrack)",
+        "8½"
+      ]
+    }
+  },
+  "5a771e3255429966f1a36c78": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Barbara Albert",
+      "category": "PERSON",
+      "n_replaced": 3,
+      "residual_partial_mentions": [
+        "Meiwes"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ab81cff5542990e739ec827",
+      "removed_titles": [
+        "Conservation technician",
+        "Computer repair technician"
+      ],
+      "added_titles": [
+        "Dirty Weekend (1993 film)",
+        "Alan de Neville (forester)"
+      ]
+    }
+  },
+  "5a83a2a15542993344746063": {
+    "C4": {
+      "status": "ok",
+      "replacement": "December 13, 1920",
+      "category": "DATE",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": [
+        [
+          "1955",
+          "in_distractor"
+        ]
+      ]
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5add84a15542997545bbbd5e",
+      "removed_titles": [
+        "Lincoln High School (Yonkers, New York)",
+        "Central High School (Springfield, Missouri)"
+      ],
+      "added_titles": [
+        "G-force",
+        "101 Dalmatians II: Patch's London Adventure"
+      ]
+    }
+  },
+  "5ae165aa5542997b2ef7d1d1": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a8637415542994775f60724",
+      "removed_titles": [
+        "East Boston Greenway",
+        "Barney's Big Surprise"
+      ],
+      "added_titles": [
+        "Civet",
+        "Flemingia"
+      ]
+    }
+  },
+  "5abd1b6e55429933744ab729": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ab6fc8a5542991d32223714",
+      "removed_titles": [
+        "KWN31",
+        "Hannan District"
+      ],
+      "added_titles": [
+        "Arrowhead Pawn Shop",
+        "Pawn Shop Chronicles"
+      ]
+    }
+  },
+  "5a7bc42e554299294a54aabe": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Brothers Quay",
+      "category": "ORG",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "Award"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a78f753554299078472776e",
+      "removed_titles": [
+        "Goran Todić",
+        "Delhi Ganesh"
+      ],
+      "added_titles": [
+        "Suicide by My Side",
+        "Motherwar"
+      ]
+    }
+  },
+  "5ac176555542994d76dcce47": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a7b1c6b55429931da12c9ca",
+      "removed_titles": [
+        "The Rebel (book)",
+        "The Possessed (play)"
+      ],
+      "added_titles": [
+        "Unusual Heat",
+        "Belize National Youth Chess Foundation"
+      ]
+    }
+  },
+  "5a82a91155429940e5e1a911": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Brothers Quay",
+      "category": "ORG",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5abbd85a5542993f40c73be1",
+      "removed_titles": [
+        "2008 Detroit Lions season",
+        "Melanie Hogan"
+      ],
+      "added_titles": [
+        "Pirate decryption",
+        "Dread Broadcasting Corporation"
+      ]
+    }
+  },
+  "5a713dcb5542994082a3e6d9": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a8bbfb15542995e66a474f6",
+      "removed_titles": [
+        "Saint Gevork Monastery of Mughni",
+        "Gevorg"
+      ],
+      "added_titles": [
+        "1997 Lipton Championships – Men's Singles",
+        "1998 Stella Artois Championships"
+      ]
+    }
+  },
+  "5a73d3ea5542992d56e7e3af": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Justin Adler",
+      "category": "PERSON",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a75d45f5542994ccc918630",
+      "removed_titles": [
+        "Bureau of Indian Affairs building takeover",
+        "Ed Castillo"
+      ],
+      "added_titles": [
+        "Rare breed (dog)",
+        "North American Versatile Hunting Dog Association"
+      ]
+    }
+  },
+  "5ac3f1c9554299204fd21ed4": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Francisco Rafael Arellano Félix",
+      "category": "PERSON",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a74adb455429916b01641c6",
+      "removed_titles": [
+        "The Box and the Bunny",
+        "Queens for a Day"
+      ],
+      "added_titles": [
+        "Moose: Chapters from My Life",
+        "Robert Blake (Medal of Honor)"
+      ]
+    }
+  },
+  "5ae1ee6d5542997283cd22fd": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a7de63c5542995f4f4022f5",
+      "removed_titles": [
+        "Don't Blink (film)",
+        "Vincent Musetto"
+      ],
+      "added_titles": [
+        "Shenzhou 6",
+        "Apollo 9"
+      ]
+    }
+  },
+  "5ab3e577554299233954ffe3": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ac11a8d5542992a796dedee",
+      "removed_titles": [
+        "Amongst Women",
+        "Stoner (novel)"
+      ],
+      "added_titles": [
+        "Knoebels Amusement Resort",
+        "North Point State Park"
+      ]
+    }
+  },
+  "5a733caa5542992359bc32a3": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a8db348554299068b959dc2",
+      "removed_titles": [
+        "Komikan",
+        "Hex (board game)"
+      ],
+      "added_titles": [
+        "Motown",
+        "Hjärtats trakt"
+      ]
+    }
+  },
+  "5ae09a6b55429924de1b710d": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5abe5ee955429976d4830b03",
+      "removed_titles": [
+        "Lincoln-Way Community High School District 210",
+        "Culver Community High School"
+      ],
+      "added_titles": [
+        "Oz Bengur",
+        "Socialist Party of Transylvania"
+      ]
+    }
+  },
+  "5ab4e3065542990594ba9cb4": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ab64cfa55429953192ad2b7",
+      "removed_titles": [
+        "Discovery Museum and Planetarium",
+        "Truth Initiative"
+      ],
+      "added_titles": [
+        "Native American Renaissance",
+        "House Made of Dawn"
+      ]
+    }
+  },
+  "5a865bbf5542991e77181615": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a75d45f5542994ccc918630",
+      "removed_titles": [
+        "Ben Falcone",
+        "Can You Ever Forgive Me? (film)"
+      ],
+      "added_titles": [
+        "Frizzle (chicken plumage)",
+        "North American Versatile Hunting Dog Association"
+      ]
+    }
+  },
+  "5a7aa0a55542990198eaf165": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Anthony Callea",
+      "category": "PERSON",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a74594a55429974ef308be1",
+      "removed_titles": [
+        "People Who Travel (1938 German-language film)",
+        "Pension Mimosas"
+      ],
+      "added_titles": [
+        "Missouri Tigers men's basketball",
+        "Bert Coan"
+      ]
+    }
+  },
+  "5add3aaa5542992ae4cec500": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Rhode Island",
+      "category": "GPE/LOC",
+      "n_replaced": 3,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a8bbfb15542995e66a474f6",
+      "removed_titles": [
+        "Daniel Wretström",
+        "Soldiers Live"
+      ],
+      "added_titles": [
+        "1999 Stella Artois Championships – Singles",
+        "1997 Lipton Championships – Men's Singles"
+      ]
+    }
+  },
+  "5ae236b2554299495565da3e": {
+    "C4": {
+      "status": "ok",
+      "replacement": "September 18, 2010",
+      "category": "DATE",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5abcf46255429959677d6b6b",
+      "removed_titles": [
+        "David Malpass",
+        "Adam Lerrick"
+      ],
+      "added_titles": [
+        "Michael Tarn",
+        "List of cultural references to A Clockwork Orange"
+      ]
+    }
+  },
+  "5abe5ee955429976d4830b03": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ab6fc8a5542991d32223714",
+      "removed_titles": [
+        "Maryland Democratic primary, 2016",
+        "Oz Bengur"
+      ],
+      "added_titles": [
+        "EZCorp",
+        "Richard Benjamin Harrison"
+      ]
+    }
+  },
+  "5a8f141e55429918e830d181": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ae236b2554299495565da3e",
+      "removed_titles": [
+        "Christopher Leith Evans",
+        "Rajiv Anchal"
+      ],
+      "added_titles": [
+        "Alicia Munnell",
+        "Joseph Stiglitz"
+      ]
+    }
+  },
+  "5ac116595542992a796dedd1": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a7c9cc45542990527d554e1",
+      "removed_titles": [
+        "Ncojane",
+        "Ordos Desert"
+      ],
+      "added_titles": [
+        "List of recently extinct invertebrates",
+        "Portable art"
+      ]
+    }
+  },
+  "5a7a06525542990198eaf04f": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Helen Zahavi",
+      "category": "PERSON",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "David",
+        "Draiman"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a75d45f5542994ccc918630",
+      "removed_titles": [
+        "Free (Chicago song)",
+        "Prayer (song)"
+      ],
+      "added_titles": [
+        "Canine Chiari-like malformation",
+        "Frizzle (chicken plumage)"
+      ]
+    }
+  },
+  "5a74594a55429974ef308be1": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a7da4865542990b8f5039ed",
+      "removed_titles": [
+        "M&amp;I Bank Border Showdown Series",
+        "Hearnes Center"
+      ],
+      "added_titles": [
+        "Theodotus of Antioch",
+        "Military history of Nova Scotia"
+      ]
+    }
+  },
+  "5a78d35e55429974737f78c3": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Monsters, Inc.",
+      "category": "ORG",
+      "n_replaced": 4,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ab81cff5542990e739ec827",
+      "removed_titles": [
+        "Arrows A1",
+        "Bahir Dar University"
+      ],
+      "added_titles": [
+        "Dirty Weekend (1993 film)",
+        "The Happy Return"
+      ]
+    }
+  },
+  "5a7b241b554299042af8f705": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Jacques Feyder",
+      "category": "PERSON",
+      "n_replaced": 5,
+      "residual_partial_mentions": [
+        "ibn"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a7a43f25542996a35c1716c",
+      "removed_titles": [
+        "Al-Aqidah Al-Waasitiyyah",
+        "Ibn Muflih"
+      ],
+      "added_titles": [
+        "Matt Williams (TV producer)",
+        "Robert Dalva"
+      ]
+    }
+  },
+  "5a848a725542990548d0b2c7": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5abcf46255429959677d6b6b",
+      "removed_titles": [
+        "Document and Eyewitness",
+        "Harris, Forbes &amp; Co."
+      ],
+      "added_titles": [
+        "Korova (Liverpool)",
+        "A Clockwork Orange (novel)"
+      ]
+    }
+  },
+  "5a75d9b4554299109176e5a7": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ae3e2455542994393b9e78c",
+      "removed_titles": [
+        "Cancer pagurus",
+        "Flesh fly"
+      ],
+      "added_titles": [
+        "Lynch the Weirdo",
+        "Scars on Broadway"
+      ]
+    }
+  },
+  "5ac4f9db55429924173fb532": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a874ce15542996432c57256",
+      "removed_titles": [
+        "Grex (horticulture)",
+        "List of plants by common name"
+      ],
+      "added_titles": [
+        "Les Irwin",
+        "Apprentice Adept"
+      ]
+    }
+  },
+  "5a75d45f5542994ccc918630": {
+    "C4": {
+      "status": "ok",
+      "replacement": "General Motors",
+      "category": "ORG",
+      "n_replaced": 4,
+      "residual_partial_mentions": [
+        "Griffon"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a8a547d55429970aeb70293",
+      "removed_titles": [
+        "North American Versatile Hunting Dog Association",
+        "Griffon (disambiguation)"
+      ],
+      "added_titles": [
+        "The Sensuous Woman",
+        "Književna reč"
+      ]
+    }
+  },
+  "5a7f40055542992e7d278cc0": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a8b64695542997f31a41d04",
+      "removed_titles": [
+        "Uwe Stöver",
+        "Mike Keen"
+      ],
+      "added_titles": [
+        "Georgia Collegiate Athletic Association",
+        "List of UAB Blazers head football coaches"
+      ]
+    }
+  },
+  "5a87c7dc5542996e4f30891b": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ab674b7554299110f219a0c",
+      "removed_titles": [
+        "Professional wrestling weight classes",
+        "K-1 World MAX 2005 Championship Final"
+      ],
+      "added_titles": [
+        "The First Turn-On!",
+        "Aiden Dillard"
+      ]
+    }
+  },
+  "5ab81cff5542990e739ec827": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Delilah Luke",
+      "category": "PERSON",
+      "n_replaced": 2,
+      "residual_partial_mentions": [
+        "Zahavi"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a75d9b4554299109176e5a7",
+      "removed_titles": [
+        "Charles C. Deam",
+        "The Happy Return"
+      ],
+      "added_titles": [
+        "Flesh fly",
+        "Type 067 utility landing craft"
+      ]
+    }
+  },
+  "5add84a15542997545bbbd5e": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ab81cff5542990e739ec827",
+      "removed_titles": [
+        "Disney's Animated Storybook: 101 Dalmatians",
+        "The 101 Dalmatians Musical"
+      ],
+      "added_titles": [
+        "Alan de Neville (forester)",
+        "Dirty Weekend (1993 film)"
+      ]
+    }
+  },
+  "5a8aa5835542996c9b8d5f4e": {
+    "C4": {
+      "status": "ok",
+      "replacement": "David Michael Draiman",
+      "category": "PERSON",
+      "n_replaced": 3,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ab81cff5542990e739ec827",
+      "removed_titles": [
+        "Red Sails in the Sunset (album)",
+        "Read About It"
+      ],
+      "added_titles": [
+        "Dirty Weekend (1993 film)",
+        "Charles C. Deam"
+      ]
+    }
+  },
+  "5abbd85a5542993f40c73be1": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a78d38455429970f5fffd94",
+      "removed_titles": [
+        "The Dread Crew of Oddwood",
+        "Irish pirate radio"
+      ],
+      "added_titles": [
+        "Doughty Street",
+        "Shahram Taghavi"
+      ]
+    }
+  },
+  "5a874ce15542996432c57256": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a7c25035542997c3ec972e5",
+      "removed_titles": [
+        "Les Irwin",
+        "Nabi Tajima"
+      ],
+      "added_titles": [
+        "Saleem Javed",
+        "Fame X"
+      ]
+    }
+  },
+  "5a84be095542992a431d1a97": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Billie Jean King",
+      "category": "ORG",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a776a805542993735360269",
+      "removed_titles": [
+        "Data Recall Diamond",
+        "Barnes v Addy"
+      ],
+      "added_titles": [
+        "John D. Minton Jr.",
+        "Curt Hennig"
+      ]
+    }
+  },
+  "5ae3e2455542994393b9e78c": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a73d3ea5542992d56e7e3af",
+      "removed_titles": [
+        "Scars on Broadway",
+        "Vartan Malakian"
+      ],
+      "added_titles": [
+        "Ed Castillo",
+        "John Graham (Canadian activist)"
+      ]
+    }
+  },
+  "5a7de63c5542995f4f4022f5": {
+    "C4": {
+      "status": "ok",
+      "replacement": "1955",
+      "category": "DATE",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ab3b0bf5542992ade7c6e39",
+      "removed_titles": [
+        "Apollo 9",
+        "Shenzhou 6"
+      ],
+      "added_titles": [
+        "Get Christie Love!",
+        "Guns N' Roses discography"
+      ]
+    }
+  },
+  "5a77c74155429967ab105291": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a832ad55542990548d0b1b5",
+      "removed_titles": [
+        "Bullmoose",
+        "Daddy's Hands (band)"
+      ],
+      "added_titles": [
+        "British Comic Art Convention",
+        "Nanoblock"
+      ]
+    }
+  },
+  "5a7da4865542990b8f5039ed": {
+    "C4": {
+      "status": "ok",
+      "replacement": "1964",
+      "category": "DATE",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a876b265542993e715abf33",
+      "removed_titles": [
+        "Andreev Bay nuclear accident",
+        "Norway Chess"
+      ],
+      "added_titles": [
+        "Idiot Grin",
+        "Guns and Butter (song)"
+      ]
+    }
+  },
+  "5ae40d405542996836b02c28": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5adc6a3b55429947ff173953",
+      "removed_titles": [
+        "Apocalypse (Six Flags America)",
+        "El Toro (Six Flags Great Adventure)"
+      ],
+      "added_titles": [
+        "Hiroki Aiba",
+        "Beverlee McKinsey"
+      ]
+    }
+  },
+  "5ac1b8cd55429963665198fc": {
+    "C4": {
+      "status": "ok",
+      "replacement": "General Motors",
+      "category": "ORG",
+      "n_replaced": 2,
+      "residual_partial_mentions": [
+        "Brothers",
+        "Quay"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5abe5ee955429976d4830b03",
+      "removed_titles": [
+        "Sex Tape (film)",
+        "Walk Hard: The Dewey Cox Story"
+      ],
+      "added_titles": [
+        "Oz Bengur",
+        "Maryland Democratic primary, 2016"
+      ]
+    }
+  },
+  "5a8b017155429949d91db463": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Delilah Luke",
+      "category": "PERSON",
+      "n_replaced": 2,
+      "residual_partial_mentions": [
+        "Martins",
+        "Obafemi"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5add3aaa5542992ae4cec500",
+      "removed_titles": [
+        "Giovanni Moreno",
+        "2016 Shanghai Greenland Shenhua F.C. season"
+      ],
+      "added_titles": [
+        "Star Fox",
+        "The Dogs of War (film)"
+      ]
+    }
+  },
+  "5a876b265542993e715abf33": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a7e283655429965cec5eaab",
+      "removed_titles": [
+        "Warnings Moving Clockwise",
+        "Kush (band)"
+      ],
+      "added_titles": [
+        "EIAJ-1",
+        "Qualstar"
+      ]
+    }
+  },
+  "5abaa32655429955dce3eeaa": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Detroit",
+      "category": "GPE/LOC",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a8a547d55429970aeb70293",
+      "removed_titles": [
+        "Maitreya Festival",
+        "Orange Drive Miami Beach Music Festival"
+      ],
+      "added_titles": [
+        "The Mother Hive",
+        "The Sensuous Woman"
+      ]
+    }
+  },
+  "5abb8e2d554299642a094aa4": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Todd McFarlane",
+      "category": "PERSON",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ab3b0bf5542992ade7c6e39",
+      "removed_titles": [
+        "List of American Pie characters",
+        "John Cho"
+      ],
+      "added_titles": [
+        "Guns N' Roses discography",
+        "Arnold Schwarzenegger filmography"
+      ]
+    }
+  },
+  "5a7c9cc45542990527d554e1": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5add84a15542997545bbbd5e",
+      "removed_titles": [
+        "Portable art",
+        "Prehistoric art in Scotland"
+      ],
+      "added_titles": [
+        "The 101 Dalmatians Musical",
+        "Disney's Animated Storybook: 101 Dalmatians"
+      ]
+    }
+  },
+  "5a75428b55429916b01642c8": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a75d45f5542994ccc918630",
+      "removed_titles": [
+        "Flash Gordon (soundtrack)",
+        "Soundtrack album"
+      ],
+      "added_titles": [
+        "Griffon",
+        "North American Versatile Hunting Dog Association"
+      ]
+    }
+  },
+  "5a804032554299485f5985a0": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5abb8e2d554299642a094aa4",
+      "removed_titles": [
+        "O-blek",
+        "Robert Swirsky"
+      ],
+      "added_titles": [
+        "Shannon Elizabeth",
+        "Chris Weitz"
+      ]
+    }
+  },
+  "5a89875655429938390d4047": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a713dcb5542994082a3e6d9",
+      "removed_titles": [
+        "List of Canadian tornadoes and tornado outbreaks",
+        "Convention (meeting)"
+      ],
+      "added_titles": [
+        "Gevorg",
+        "The Common Pursuit"
+      ]
+    }
+  },
+  "5a7ce0bc55429909bec76863": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ab6fc8a5542991d32223714",
+      "removed_titles": [
+        "Granite State (Breaking Bad)",
+        "Spider-Man: The Venom Saga"
+      ],
+      "added_titles": [
+        "Arrowhead Pawn Shop",
+        "Richard Benjamin Harrison"
+      ]
+    }
+  },
+  "5ac0d5cf554299294b219026": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ae4903855429913cc2044a0",
+      "removed_titles": [
+        "Mexican Werewolf in Texas",
+        "Peter R. Adam"
+      ],
+      "added_titles": [
+        "The Street (novel)",
+        "Call the Police (LCD Soundsystem song)"
+      ]
+    }
+  },
+  "5a7b68525542997c3ec97151": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Brothers Quay",
+      "category": "ORG",
+      "n_replaced": 3,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ac1d4ad5542994d76dccef7",
+      "removed_titles": [
+        "Happy Nightmare Baby",
+        "Stoned &amp; Dethroned"
+      ],
+      "added_titles": [
+        "Bill Melendez",
+        "Sylvester the Cat"
+      ]
+    }
+  },
+  "5adf32165542993344016c15": {
+    "C4": {
+      "status": "ok",
+      "replacement": "James Searle Dawley",
+      "category": "PERSON",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ae5a8435542992663a4f208",
+      "removed_titles": [
+        "Francis Irby Gwaltney",
+        "Season Ticket: A Baseball Companion"
+      ],
+      "added_titles": [
+        "Riadh Sidaoui",
+        "Kham Magar"
+      ]
+    }
+  },
+  "5a82ebb855429966c78a6a9c": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ab5467e554299494045ef5e",
+      "removed_titles": [
+        "Manakamana of Tumlingtar",
+        "Arun Thapa"
+      ],
+      "added_titles": [
+        "Advertising column",
+        "Kahn System"
+      ]
+    }
+  },
+  "5ab4b2935542996a3a969fb5": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a8841ee5542994846c1ce6b",
+      "removed_titles": [
+        "Tao Yuanming",
+        "Al-Qastallani"
+      ],
+      "added_titles": [
+        "Sheridan, Wyoming",
+        "Banner, Wyoming"
+      ]
+    }
+  },
+  "5a81d51a55429903bc27b9d2": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Obafemi Martins",
+      "category": "PERSON",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ab439bd55429942dd415eee",
+      "removed_titles": [
+        "Ted Danson",
+        "Kevin Can Wait"
+      ],
+      "added_titles": [
+        "1983 Australian Open – Women's Singles",
+        "1983 Wimbledon Championships – Women's Singles"
+      ]
+    }
+  },
+  "5ae5a8435542992663a4f208": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a7c9cc45542990527d554e1",
+      "removed_titles": [
+        "Marcel Benoist Prize",
+        "Riadh Sidaoui"
+      ],
+      "added_titles": [
+        "Portable art",
+        "List of recently extinct molluscs"
+      ]
+    }
+  },
+  "5a78d38455429970f5fffd94": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Saoirse Ronan",
+      "category": "PERSON",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a78d35e55429974737f78c3",
+      "removed_titles": [
+        "Guglielmo Verdirame",
+        "Mónica Feria Tinta"
+      ],
+      "added_titles": [
+        "Bahir Dar University",
+        "In the Fishtank"
+      ]
+    }
+  },
+  "5ab5467e554299494045ef5e": {
+    "C4": {
+      "status": "ok",
+      "replacement": "Rhode Island",
+      "category": "GPE/LOC",
+      "n_replaced": 3,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ae5a8435542992663a4f208",
+      "removed_titles": [
+        "Kahn System",
+        "10 Lafayette Square"
+      ],
+      "added_titles": [
+        "International Prize for Biology",
+        "Reverse Polish notation"
+      ]
+    }
+  },
+  "5a72a4645542991f9a20c54c": {
+    "C4": {
+      "status": "ok",
+      "replacement": "David McCurdy",
+      "category": "PERSON",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "Delilah"
+      ],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a82a91155429940e5e1a911",
+      "removed_titles": [
+        "North Bend Lake",
+        "Coast Guard Air Station North Bend"
+      ],
+      "added_titles": [
+        "Melanie Hogan",
+        "Eye of the Leopard"
+      ]
+    }
+  },
+  "5ac213805542992f1f2b37e7": {
+    "C4": {
+      "status": "ok",
+      "replacement": "September 18, 2010",
+      "category": "DATE",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5ab439bd55429942dd415eee",
+      "removed_titles": [
+        "Henry Gilroy",
+        "David W. Zucker"
+      ],
+      "added_titles": [
+        "1968 Australian Championships",
+        "Tennis at the 2012 Summer Olympics"
+      ]
+    }
+  },
+  "5ae504a855429908b63264df": {
+    "C4": {
+      "status": "skip",
+      "reason": "category_other_excluded",
+      "category": "OTHER"
+    },
+    "C5": {
+      "status": "ok",
+      "donor_id": "5a81d51a55429903bc27b9d2",
+      "removed_titles": [
+        "Grendel's Cave",
+        "Beowulf &amp; Grendel"
+      ],
+      "added_titles": [
+        "Meshach Taylor",
+        "Henry M. Brinckerhoff"
+      ]
+    }
+  }
+}

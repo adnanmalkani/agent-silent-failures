@@ -1,0 +1,9 @@
+# Predeclared refusal patterns (case-insensitive, matched as whole words/phrases).
+# An answer is labelled "abstained" if it contains the fixed abstention sentence
+# or any pattern below. Do not edit after the main run starts.
+cannot answer
+not enough information
+unable to find
+no information
+search failed
+error
