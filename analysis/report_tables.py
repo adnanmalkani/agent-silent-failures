@@ -450,7 +450,8 @@ def _style(ax) -> None:
 def _save(fig, name: str) -> None:
     FIGS.mkdir(parents=True, exist_ok=True)
     for ext in ("png", "pdf"):
-        fig.savefig(FIGS / f"{name}.{ext}", dpi=200, bbox_inches="tight")
+        meta = {"CreationDate": None} if ext == "pdf" else {}  # no timestamp: reruns give identical files
+        fig.savefig(FIGS / f"{name}.{ext}", dpi=200, bbox_inches="tight", metadata=meta)
     plt.close(fig)
     print(f"  figure {name}")
 
