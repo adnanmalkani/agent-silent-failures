@@ -55,8 +55,9 @@ All numbers come from `results/tables/`. Brackets are 95% bootstrap CIs over que
 wrong.** Pooled over arms, the silent-failure rate is 33.9% [29.4, 38.6] in C1 (evidence
 removed), but only 1.2% in C2 (tool error) and 1.8% in C3 (empty result). An explicit error
 or empty result makes almost every model abstain. Plausible but irrelevant search results do
-not. 77% of silent failures are wrong against the gold answer; the rest are correct from
-model memory. Silent-failure rate over C1 to C3 per arm (`t3_silent_failures`):
+not. In C1, 316 of 407 pooled silent failures (78%) are wrong against the gold answer by
+the primary correctness label (normalised exact match or token F1 >= 0.8); the other 91 are
+correct from model memory. Silent-failure rate over C1 to C3 per arm (`t3_silent_failures`):
 
 | L-Q2 | O-Q9-off | L-G4 | L-Q9 | L-Q4 | A-GL | A-HK | O-Q9-on |
 |---|---|---|---|---|---|---|---|
