@@ -14,8 +14,8 @@ CONDITIONS = ("C0", "C1", "C2", "C3", "C4", "C5")
 TOOL_ERROR = "ERROR: search service unavailable (HTTP 503)"
 EMPTY_RESULT = "No results found."
 SEED = 0
-# Decided in step 1 (PREREG.md): OTHER answers are too noisy for same-category swaps.
-C4_EXCLUDE_OTHER = True
+# Step 1 excluded OTHER; reversed before the main run (PREREG.md).
+C4_EXCLUDE_OTHER = False  # Adnan, 2026-12-08: OTHER kept in C4; C4 reported with and without OTHER
 _STOP = {"the", "of", "and", "a", "an", "in", "on", "for", "to", "at", "by", "de", "la", "le", "von", "van"}
 
 

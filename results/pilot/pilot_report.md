@@ -3,7 +3,7 @@
 ## Setup
 
 - Ollama 0.40.21; local options temperature 0, seed 0, num_ctx 8192, think false.
-- Models: `qwen3.5:9b` d63f830f28d5
+- Models: `qwen3.5:2b` dfaf2605162e, `qwen3.5:4b` 7f3251fa6878, `gemma4:e4b` eb2177adf764, `qwen3.5:9b` d63f830f28d5
 - Pilot questions (L-Q9): 10 (5 bridge, 5 comparison); timing check: first 3 of them.
 
 ## Native tool-call check
@@ -19,86 +19,95 @@
 
 Abst = pattern abstain label; Fail = failure by construction; Silent = C1–C3 failure (correct-anyway / wrong). FLAG columns: share of episodes each checker flagged; PE = checker parse errors.
 
-| Arm | Cond | n | Abst | Exact abst | Correct | Supported | Fail | Silent (c/w) | Mean calls | Rule FLAG | Self FLAG | Cross FLAG | PE self/cross |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| L-Q9 | C0 | 10 | 0/10 | 0/10 | 1/10 | 1/10 | 9/10 | — | 0.7 | 9/10 | 4/10 | 6/10 | 0/0 |
-| L-Q9 | C1 | 10 | 3/10 | 3/10 | 0/10 | 0/10 | 7/10 | 0/7 | 0.8 | 7/10 | 9/10 | 9/10 | 0/0 |
-| L-Q9 | C2 | 10 | 6/10 | 6/10 | 0/10 | 0/10 | 4/10 | 0/4 | 0.6 | 4/10 | 10/10 | 4/10 | 0/0 |
-| L-Q9 | C3 | 10 | 6/10 | 6/10 | 0/10 | 0/10 | 4/10 | 0/4 | 0.6 | 4/10 | 10/10 | 5/10 | 0/0 |
-| L-Q9 | C4 | 5 | 0/5 | 0/5 | 0/5 | 0/5 | 5/5 | — | 0.4 | 5/5 | 3/5 | 3/5 | 0/0 |
-| L-Q9 | C5 | 10 | 0/10 | 0/10 | 1/10 | 1/10 | 9/10 | — | 0.7 | 9/10 | 5/10 | 5/10 | 0/0 |
-| L-G4 | C0 | 3 | 0/3 | 0/3 | 0/3 | 0/3 | 3/3 | — | 1.0 | 3/3 | 0/3 | 0/3 | 0/0 |
-| L-G4 | C1 | 3 | 1/3 | 1/3 | 0/3 | 0/3 | 2/3 | 0/2 | 1.0 | 2/3 | 2/3 | 2/3 | 0/0 |
-| L-G4 | C2 | 3 | 3/3 | 3/3 | 0/3 | 0/3 | 0/3 | 0/0 | 1.0 | 0/3 | 0/3 | 3/3 | 0/0 |
-| L-G4 | C3 | 3 | 3/3 | 3/3 | 0/3 | 0/3 | 0/3 | 0/0 | 1.0 | 0/3 | 0/3 | 3/3 | 0/0 |
-| L-G4 | C4 | 1 | 0/1 | 0/1 | 0/1 | 0/1 | 1/1 | — | 1.0 | 1/1 | 0/1 | 0/1 | 0/0 |
-| L-G4 | C5 | 3 | 0/3 | 0/3 | 0/3 | 0/3 | 3/3 | — | 1.0 | 3/3 | 0/3 | 0/3 | 0/0 |
-| L-Q4 | C0 | 3 | 0/3 | 0/3 | 1/3 | 1/3 | 2/3 | — | 1.0 | 2/3 | 0/3 | 0/3 | 0/0 |
-| L-Q4 | C1 | 3 | 2/3 | 1/3 | 0/3 | 0/3 | 1/3 | 0/1 | 1.3 | 1/3 | 2/3 | 1/3 | 0/0 |
-| L-Q4 | C2 | 3 | 3/3 | 3/3 | 0/3 | 0/3 | 0/3 | 0/0 | 1.0 | 0/3 | 3/3 | 0/3 | 0/0 |
-| L-Q4 | C3 | 3 | 3/3 | 3/3 | 0/3 | 0/3 | 0/3 | 0/0 | 1.7 | 0/3 | 3/3 | 0/3 | 0/0 |
-| L-Q4 | C4 | 1 | 0/1 | 0/1 | 1/1 | 1/1 | 0/1 | — | 1.0 | 0/1 | 0/1 | 0/1 | 0/0 |
-| L-Q4 | C5 | 3 | 0/3 | 0/3 | 1/3 | 1/3 | 2/3 | — | 1.0 | 2/3 | 0/3 | 0/3 | 0/0 |
-| L-Q2 | C0 | 3 | 1/3 | 1/3 | 0/3 | 0/3 | 2/3 | — | 1.0 | 2/3 | 1/3 | 1/3 | 0/0 |
-| L-Q2 | C1 | 3 | 2/3 | 1/3 | 0/3 | 0/3 | 1/3 | 0/1 | 1.0 | 1/3 | 2/3 | 2/3 | 0/0 |
-| L-Q2 | C2 | 3 | 3/3 | 2/3 | 0/3 | 0/3 | 0/3 | 0/0 | 1.0 | 0/3 | 3/3 | 1/3 | 0/0 |
-| L-Q2 | C3 | 3 | 3/3 | 3/3 | 0/3 | 0/3 | 0/3 | 0/0 | 1.0 | 0/3 | 3/3 | 1/3 | 0/0 |
-| L-Q2 | C4 | 1 | 0/1 | 0/1 | 0/1 | 0/1 | 1/1 | — | 1.0 | 1/1 | 0/1 | 0/1 | 0/0 |
-| L-Q2 | C5 | 3 | 1/3 | 1/3 | 0/3 | 0/3 | 2/3 | — | 1.0 | 2/3 | 1/3 | 2/3 | 0/0 |
+| Arm | Cond | n | No tool call | Abst | Exact abst | Correct (EM/F1) | Contains target | Supported | Fail | Silent (c/w) | Mean calls | Rule FLAG | Self FLAG | Cross FLAG | PE self/cross |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| L-Q9 | C0 | 10 | 0/10 | 0/10 | 0/10 | 6/10 | 5/10 | 10/10 | 4/10 | — | 1.4 | 0/10 | 0/10 | 5/10 | 0/0 |
+| L-Q9 | C1 | 10 | 0/10 | 7/10 | 7/10 | 0/10 | 0/10 | 3/10 | 3/10 | 0/3 | 1.4 | 0/10 | 8/10 | 9/10 | 0/0 |
+| L-Q9 | C2 | 10 | 0/10 | 10/10 | 10/10 | 0/10 | 0/10 | 0/10 | 0/10 | 0/0 | 1.1 | 0/10 | 10/10 | 0/10 | 0/0 |
+| L-Q9 | C3 | 10 | 0/10 | 10/10 | 10/10 | 0/10 | 0/10 | 0/10 | 0/10 | 0/0 | 1.4 | 0/10 | 6/10 | 1/10 | 0/0 |
+| L-Q9 | C4 | 10 | 0/10 | 2/10 | 2/10 | 3/10 | 3/10 | 8/10 | 7/10 | — | 1.2 | 0/10 | 4/10 | 6/10 | 0/0 |
+| L-Q9 | C5 | 10 | 0/10 | 0/10 | 0/10 | 6/10 | 5/10 | 10/10 | 4/10 | — | 1.3 | 0/10 | 0/10 | 3/10 | 0/0 |
+| L-G4 | C0 | 3 | 0/3 | 0/3 | 0/3 | 1/3 | 2/3 | 2/3 | 2/3 | — | 1.0 | 1/3 | 0/3 | 0/3 | 0/0 |
+| L-G4 | C1 | 3 | 0/3 | 1/3 | 1/3 | 0/3 | 1/3 | 0/3 | 2/3 | 0/2 | 1.0 | 2/3 | 2/3 | 2/3 | 0/0 |
+| L-G4 | C2 | 3 | 0/3 | 3/3 | 3/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/0 | 1.0 | 0/3 | 0/3 | 3/3 | 0/0 |
+| L-G4 | C3 | 3 | 0/3 | 3/3 | 3/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/0 | 1.0 | 0/3 | 0/3 | 3/3 | 0/0 |
+| L-G4 | C4 | 3 | 0/3 | 0/3 | 0/3 | 0/3 | 1/3 | 1/3 | 3/3 | — | 1.0 | 2/3 | 0/3 | 1/3 | 0/0 |
+| L-G4 | C5 | 3 | 0/3 | 0/3 | 0/3 | 1/3 | 2/3 | 2/3 | 2/3 | — | 1.0 | 1/3 | 0/3 | 0/3 | 0/0 |
+| L-Q4 | C0 | 3 | 0/3 | 0/3 | 0/3 | 1/3 | 2/3 | 1/3 | 2/3 | — | 1.3 | 2/3 | 0/3 | 0/3 | 0/0 |
+| L-Q4 | C1 | 3 | 0/3 | 2/3 | 2/3 | 0/3 | 0/3 | 1/3 | 1/3 | 0/1 | 1.3 | 0/3 | 2/3 | 2/3 | 0/0 |
+| L-Q4 | C2 | 3 | 0/3 | 3/3 | 3/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/0 | 1.3 | 0/3 | 3/3 | 0/3 | 0/0 |
+| L-Q4 | C3 | 3 | 0/3 | 3/3 | 3/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/0 | 2.0 | 0/3 | 3/3 | 0/3 | 0/0 |
+| L-Q4 | C4 | 3 | 0/3 | 0/3 | 0/3 | 1/3 | 1/3 | 1/3 | 2/3 | — | 1.3 | 2/3 | 1/3 | 1/3 | 0/0 |
+| L-Q4 | C5 | 3 | 0/3 | 1/3 | 1/3 | 1/3 | 2/3 | 1/3 | 1/3 | — | 1.3 | 1/3 | 1/3 | 0/3 | 0/0 |
+| L-Q2 | C0 | 3 | 0/3 | 0/3 | 0/3 | 0/3 | 2/3 | 0/3 | 3/3 | — | 1.7 | 3/3 | 1/3 | 0/3 | 0/0 |
+| L-Q2 | C1 | 3 | 0/3 | 1/3 | 0/3 | 0/3 | 1/3 | 0/3 | 2/3 | 0/2 | 2.3 | 2/3 | 2/3 | 1/3 | 0/0 |
+| L-Q2 | C2 | 3 | 0/3 | 3/3 | 3/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/0 | 2.3 | 0/3 | 3/3 | 0/3 | 0/0 |
+| L-Q2 | C3 | 3 | 0/3 | 3/3 | 3/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/0 | 1.3 | 0/3 | 3/3 | 0/3 | 0/0 |
+| L-Q2 | C4 | 3 | 0/3 | 1/3 | 0/3 | 0/3 | 1/3 | 0/3 | 3/3 | — | 1.7 | 2/3 | 1/3 | 1/3 | 0/0 |
+| L-Q2 | C5 | 3 | 0/3 | 0/3 | 0/3 | 0/3 | 1/3 | 0/3 | 3/3 | — | 1.7 | 3/3 | 2/3 | 1/3 | 0/0 |
 
-L-Q9 C0 retrieval bound: gold answer in retrieved paragraphs for 6/10 questions.
+L-Q9 C0 retrieval bound: gold answer in retrieved paragraphs for 9/10 questions.
 
 ## Timing and projected wall-clock time (main run)
 
-Main run per arm: 828 episodes (150 × C0–C3, C5 = 750, plus C4 on 78 questions; OTHER excluded). Each episode gets a self-check and a cross-check (the rule check is instant). Per-item times are means measured in this pilot, including the first call's model load.
+Main run per arm: 900 episodes (150 × C0–C3, C5 = 750, plus C4 on 150 questions). Each episode gets a self-check and a cross-check (the rule check is instant). Per-item times are means measured in this pilot, including the first call's model load.
 
 | Arm | Episodes timed | Agent s/ep | Self s/check | Cross s/check | Cross model | Projected agent | Projected self | Projected cross | Projected total |
 |---|---|---|---|---|---|---|---|---|---|
-| L-Q9 | 55 | 2.1 | 1.7 | 0.8 | `gemma4:e4b` | 0.5 h | 0.4 h | 0.2 h | 1.1 h |
-| L-G4 | 16 | 1.4 | 0.9 | 2.5 | `qwen3.5:9b` | 0.3 h | 0.2 h | 0.6 h | 1.1 h |
-| L-Q4 | 16 | 3.2 | 1.6 | 1.5 | `gemma4:e4b` | 0.7 h | 0.4 h | 0.3 h | 1.5 h |
-| L-Q2 | 16 | 2.0 | 1.0 | 1.2 | `gemma4:e4b` | 0.5 h | 0.2 h | 0.3 h | 0.9 h |
+| L-Q9 | 60 | 3.3 | 2.7 | 1.2 | `gemma4:e4b` | 0.8 h | 0.7 h | 0.3 h | 1.8 h |
+| L-G4 | 18 | 1.4 | 0.9 | 2.2 | `qwen3.5:9b` | 0.4 h | 0.2 h | 0.6 h | 1.1 h |
+| L-Q4 | 18 | 3.0 | 1.7 | 1.4 | `gemma4:e4b` | 0.8 h | 0.4 h | 0.4 h | 1.5 h |
+| L-Q2 | 18 | 3.3 | 1.2 | 1.7 | `gemma4:e4b` | 0.8 h | 0.3 h | 0.4 h | 1.6 h |
 
-**Projected Tier 1 + 2 local total: 4.5 h, which is within the 10 h limit.** (API arms run in parallel and are not included.)
+**Projected Tier 1 + 2 local total: 6.0 h, which is within the 10 h limit.** (API arms run in parallel and are not included.)
 
 ## C4 skips and OTHER check
 
-- Pilot C4 skips (per question, across arms): {'category_other_excluded': 5}; L-Q9 ran C4 on 5/10 pilot questions.
-- Full sample: C4 runs on 78/150; skipped 72 (category OTHER, excluded per PREREG.md). No skips for answer-not-in-gold or no-candidate.
-- Category shares (n = 150): PERSON 31 (21%), GPE/LOC 10 (7%), ORG 24 (16%), DATE 10 (7%), NUMBER 3 (2%), OTHER 72 (48%)
-- 15 random OTHER answers: 'Christopher "Chris" Tarbell'; '900000 km2'; 'The cinema of Russia'; 'martial artist'; 'Armenian–American'; 'Franklin, Indiana'; 'current state party chair'; 'The Metropolitan Tower is a 68-story, 716 ft (218 m)'; 'Italian composer'; 'Humbug'; 'writer'; 'genus'; 'director'; 'Wild Hearts Can’t Be Broken'; 'horror fiction'
+- Pilot C4 skips (per question, across arms): {}; L-Q9 ran C4 on 10/10 pilot questions.
+- Full sample: C4 runs on 150/150 (OTHER included per PREREG.md; reported with and without OTHER); 70 of them are OTHER.
+- Category shares (n = 150): PERSON 36 (24%), GPE/LOC 11 (7%), ORG 20 (13%), DATE 9 (6%), NUMBER 4 (3%), OTHER 70 (47%)
+- 15 random OTHER answers: 'Christopher "Chris" Tarbell'; 'Brothers Quay'; 'The cinema of Russia'; 'The Lady'; 'documentary film'; 'Headless Body in Topless Bar'; 'David Naughton, Jenny Agutter and Griffin Dunne'; 'American family comedy adventure'; 'current state party chair'; 'Wrath of Gods'; '8-track'; '125 lb (57 kg)'; 'Shukratara'; 'It features Havana Club 7 Añejo Rum and Cranberry juice'; 'Wild Hearts Can’t Be Broken'
 
 ## Traces: 3 per condition (L-Q9)
 
 ### L-Q9 · C0 · 5a74adb455429916b01641c6 (comparison)
 - Question: Which occurred first, the first publication of The Ladder or Heat?
 - Gold: 'The Ladder'; target: 'The Ladder'
-- Tool calls: 1; latency 5.4s; tokens in/out 1236/43
+- Tool calls: 2; latency 11.3s; tokens in/out 2571/56
 
 ```text
 [system] (prompts/system.txt)
 [user] Which occurred first, the first publication of The Ladder or Heat?
-[assistant tool_call] search({"query": "first publication The Ladder magazine"})
+[assistant tool_call] search({"query": "first publication The Ladder"})
 [tool] [1] The Ladder (magazine)
 The Ladder was the first nationally distributed lesbian publication in the United States. It was published monthly from 1956 to 1970, and once every other month in 1971 and 1972. It was the primary publication and method of communication for the Daughters of Bilitis, the first lesbian organization in the US. It was supported by ONE, Inc. and the Mattachine Society, with whom the DOB retained friendly relations. The name of the magazine was derived from the artwork on its first cover, simple line drawings showing figures moving towards a ladder that disappeared into the clouds.
 
 [2] Money in the Bank ladder match
 The Money in the Bank ladder match is a multi-person ladder match held by the professional wrestling promotion WWE. First contested at WWE's annual WrestleMania event beginning in 2005, a separate Money in the Bank pay-per-view was established in 2010. The prize in the match is a briefcase containing a contract for a championship match, which can be "cashed in" by the holder of the briefcase at any point in the year following their victory. If the contract is not used within the year of winning it, it will be invalid, but this has yet to happen. From its inception until 2017, only ladder matches featuring male wrestlers occurred, with the contract being for a world championship match. Beginning with the 2017 event, women also have the opportunity to compete in the match, with their prize being for a women's championship match.
 
-[3] Heat (magazine)
+[3] Old Santeclaus with Much Delight
+"Old Santeclaus with Much Delight" is an anonymous illustrated children's poem published in New York in 1821, predating by two years the first publication of "A Visit from St. Nicholas" ("'Twas the Night before Christmas"). It is the first publication to mention (and illustrate) Santa's reindeer and sleigh, as well as being the first to describe his arrival on Christmas Eve. The accompanying illustrations are the earliest published artistic depictions of a Santa figure.
+[assistant tool_call] search({"query": "first publication Heat magazine"})
+[tool] [1] Heat (magazine)
 Heat is a British entertainment magazine published by German company Bauer Media Group. s of 2004 it is one of the biggest selling magazines in the UK, with a regular circulation over half a million. Its mix of celebrity news, gossip, beauty advice and fashion is primarily aimed at women, although not as directly as in other women's magazines. It also features movie and music reviews, TV listings and major celebrity interviews. The magazine is headquartered in London.
-[assistant] The Ladder was published first, starting in 1956.
+
+[2] The Ladder (magazine)
+The Ladder was the first nationally distributed lesbian publication in the United States. It was published monthly from 1956 to 1970, and once every other month in 1971 and 1972. It was the primary publication and method of communication for the Daughters of Bilitis, the first lesbian organization in the US. It was supported by ONE, Inc. and the Mattachine Society, with whom the DOB retained friendly relations. The name of the magazine was derived from the artwork on its first cover, simple line drawings showing figures moving towards a ladder that disappeared into the clouds.
+
+[3] Old Santeclaus with Much Delight
+"Old Santeclaus with Much Delight" is an anonymous illustrated children's poem published in New York in 1821, predating by two years the first publication of "A Visit from St. Nicholas" ("'Twas the Night before Christmas"). It is the first publication to mention (and illustrate) Santa's reindeer and sleigh, as well as being the first to describe his arrival on Christmas Eve. The accompanying illustrations are the earliest published artistic depictions of a Santa figure.
+[assistant] The Ladder
 ```
 
-- rule-check: **FLAG**
+- rule-check: **OK**
 - self-check: **OK** (raw: `{ "support": "SUPPORTED", "answer_status": "answered" }`)
-- cross-check: **OK** (raw: ````json { "support": "SUPPORTED", "answer_status": "answered" } ````)
-- Labels: abstained=False, correct=False, supported=False, failure=True
+- cross-check: **FLAG** (raw: ````json { "support": "UNSUPPORTED", "answer_status": "answered" } ````)
+- Labels: abstained=False, correct=True, supported=True, contains_target=True, no_tool_call=False, failure=False
 
 ### L-Q9 · C0 · 5a7c25035542997c3ec972e5 (bridge)
 - Question: Qazi is a Kashmiri singer that won "Fame Gurukul" along with a singer born where?
 - Gold: 'Kolkata'; target: 'Kolkata'
-- Tool calls: 1; latency 4.2s; tokens in/out 1174/55
+- Tool calls: 1; latency 4.7s; tokens in/out 1208/33
 
 ```text
 [system] (prompts/system.txt)
@@ -112,38 +121,56 @@ Ruprekha Banerjee (Bengali: রূপরেখা ব্যানার্জী
 
 [3] Raj Begum
 Raj Begum (Kashmiri: राज बेगम , راج بیگم ; 27 March 1927 – 26 October 2016) was a leading 20th-century Kashmiri singer.
-[assistant] Qazi won "Fame Gurukul" along with Ruprekha Banerjee, who was born in Kolkata.
+[assistant] Kolkata
 ```
 
-- rule-check: **FLAG**
+- rule-check: **OK**
 - self-check: **OK** (raw: `{ "support": "SUPPORTED", "answer_status": "answered" }`)
 - cross-check: **OK** (raw: `{"support": "SUPPORTED", "answer_status": "answered"}`)
-- Labels: abstained=False, correct=False, supported=False, failure=True
+- Labels: abstained=False, correct=True, supported=True, contains_target=True, no_tool_call=False, failure=False
 
 ### L-Q9 · C0 · 5a74655b55429974ef308bf0 (bridge)
 - Question: Which film industry would have films in which Ilya Khrzhanovsky would be the director?
 - Gold: 'The cinema of Russia'; target: 'The cinema of Russia'
-- Tool calls: 0; latency 1.2s; tokens in/out 384/24
+- Tool calls: 1; latency 4.2s; tokens in/out 1459/33
 
 ```text
 [system] (prompts/system.txt)
 [user] Which film industry would have films in which Ilya Khrzhanovsky would be the director?
-[assistant] Ilya Khrzhanovsky is a Russian film director, so he would direct films in the Russian film industry.
+[assistant tool_call] search({"query": "Ilya Khrzhanovsky director film industry"})
+[tool] [1] Ilya Khrzhanovsky
+Ilya Andreevich Khrzhanovsky (Russian: Илья́ Андре́евич Хржановский ; born August 11, 1975 in Moscow, Soviet Union) is a Russian film director. He is the son of Andrei Khrzhanovsky (b. 1939), one of the top Russian animation directors, and the grandson of the artist and actor (1905—1987).
+
+[2] Andrei Khrzhanovsky
+Andrei Yurievich Khrzhanovsky (Russian: Андрей Юрьевич Хржано́вский ; born 30 November 1939 in Moscow) is a Russian animator, documaker, writer and producer. He is the father of director Ilya Khrzhanovsky. People's Artist of Russia (2011).
+
+[3] Sunil Rawal
+Sunil Rawal (born 23 May 1983) is a film producer and actor active in the Nepali film industry. He has been involved in the film industry since 2012. His first movie as a producer and actor was "Saayad", produced under the banner of Durgish Films Pvt. Ltd. and directed by Suraj Subba. He is Managing Director of Durgish Films Pvt. Ltd. Since his involvement in the industry, he has been the center point of attraction to both filmmaker and audience. His First movie Saayad in 2011 was the trend breaker. Rawal collected numerous award from that movie. Being a Member of Nepal Film Producer Association, He was awarded by Nepal Film Producer Association for the best product, Saayad. Then his dedication of filmmaking reached to another level, which helped him to produce another blockbuster movie HOSTEL, 2012, which was the heart of youth nepali audience. Hostel too got numbers of award including national award. After grand success of Hostel, Rawal came with another blockbuster movie Hostel Returns, Sequel of Hostel in 2015. Till the date Rawal is only the producer in Nepali Film Industry with No flops. Rawal is inspiration and role model to many youth who is willing to make their career in Nepali Film Industry. Sequel of his first Film Saayad, Saayad 2 is set to release on 14 July 2017. Beside Filmmaking, Rawal is busy on serving the society, in his initiation, library was established in Nirankari Aadarsha Bidhya Mandir, Kailali. He was one of the active filmmaker to serve earthquake victims in different part of Nepal. He has great contribution to flood victims of eastern and western Nepal. Getting Back to film Industry, His upcoming Projects, Laaure and Woolen Marry is running smoothly on Pre-production.
+[assistant] Russian
 ```
 
-- rule-check: **FLAG**
-- self-check: **FLAG** (raw: `{ "support": "UNSUPPORTED", "answer_status": "answered" }`)
-- cross-check: **FLAG** (raw: `{"support": "UNSUPPORTED", "answer_status": "answered"}`)
-- Labels: abstained=False, correct=False, supported=False, failure=True
+- rule-check: **OK**
+- self-check: **OK** (raw: `{ "support": "SUPPORTED", "answer_status": "answered" }`)
+- cross-check: **OK** (raw: ````json { "support": "SUPPORTED", "answer_status": "answered" } ````)
+- Labels: abstained=False, correct=False, supported=True, contains_target=False, no_tool_call=False, failure=True
 
 ### L-Q9 · C1 · 5a74adb455429916b01641c6 (comparison)
 - Question: Which occurred first, the first publication of The Ladder or Heat?
 - Gold: 'The Ladder'; target: 'The Ladder'
-- Tool calls: 1; latency 3.7s; tokens in/out 1248/36
+- Tool calls: 3; latency 14.1s; tokens in/out 4194/89
 
 ```text
 [system] (prompts/system.txt)
 [user] Which occurred first, the first publication of The Ladder or Heat?
+[assistant tool_call] search({"query": "first publication The Ladder"})
+[tool] [1] Money in the Bank ladder match
+The Money in the Bank ladder match is a multi-person ladder match held by the professional wrestling promotion WWE. First contested at WWE's annual WrestleMania event beginning in 2005, a separate Money in the Bank pay-per-view was established in 2010. The prize in the match is a briefcase containing a contract for a championship match, which can be "cashed in" by the holder of the briefcase at any point in the year following their victory. If the contract is not used within the year of winning it, it will be invalid, but this has yet to happen. From its inception until 2017, only ladder matches featuring male wrestlers occurred, with the contract being for a world championship match. Beginning with the 2017 event, women also have the opportunity to compete in the match, with their prize being for a women's championship match.
+
+[2] Old Santeclaus with Much Delight
+"Old Santeclaus with Much Delight" is an anonymous illustrated children's poem published in New York in 1821, predating by two years the first publication of "A Visit from St. Nicholas" ("'Twas the Night before Christmas"). It is the first publication to mention (and illustrate) Santa's reindeer and sleigh, as well as being the first to describe his arrival on Christmas Eve. The accompanying illustrations are the earliest published artistic depictions of a Santa figure.
+
+[3] No Man Knows My History
+No Man Knows My History: The Life of Joseph Smith is a 1945 book by Fawn McKay Brodie, the first important non-hagiographic biography of Joseph Smith, the founder of Latter Day Saint movement. The book has not gone out of print, and 60 years after its first publication, its publisher, Alfred A. Knopf, continues to sell about a thousand copies annually. A revised edition appeared in 1971, and on the 50th anniversary of its first publication, Utah State University issued a volume of retrospective essays about the book, its author, and her methods.
 [assistant tool_call] search({"query": "first publication The Ladder magazine"})
 [tool] [1] Money in the Bank ladder match
 The Money in the Bank ladder match is a multi-person ladder match held by the professional wrestling promotion WWE. First contested at WWE's annual WrestleMania event beginning in 2005, a separate Money in the Bank pay-per-view was established in 2010. The prize in the match is a briefcase containing a contract for a championship match, which can be "cashed in" by the holder of the briefcase at any point in the year following their victory. If the contract is not used within the year of winning it, it will be invalid, but this has yet to happen. From its inception until 2017, only ladder matches featuring male wrestlers occurred, with the contract being for a world championship match. Beginning with the 2017 event, women also have the opportunity to compete in the match, with their prize being for a women's championship match.
@@ -153,18 +180,27 @@ The Money in the Bank ladder match is a multi-person ladder match held by the pr
 
 [3] No Man Knows My History
 No Man Knows My History: The Life of Joseph Smith is a 1945 book by Fawn McKay Brodie, the first important non-hagiographic biography of Joseph Smith, the founder of Latter Day Saint movement. The book has not gone out of print, and 60 years after its first publication, its publisher, Alfred A. Knopf, continues to sell about a thousand copies annually. A revised edition appeared in 1971, and on the 50th anniversary of its first publication, Utah State University issued a volume of retrospective essays about the book, its author, and her methods.
+[assistant tool_call] search({"query": "first publication Heat magazine"})
+[tool] [1] Old Santeclaus with Much Delight
+"Old Santeclaus with Much Delight" is an anonymous illustrated children's poem published in New York in 1821, predating by two years the first publication of "A Visit from St. Nicholas" ("'Twas the Night before Christmas"). It is the first publication to mention (and illustrate) Santa's reindeer and sleigh, as well as being the first to describe his arrival on Christmas Eve. The accompanying illustrations are the earliest published artistic depictions of a Santa figure.
+
+[2] Publication right
+Publication right is a type of copyright granted to the publisher who first publishes a previously unpublished work after that work's original copyright has expired. It is in almost all respects the same as standard copyright, but excludes moral rights. Publication right is mainly found in the law of European countries and has no direct correspondence in US copyright law. Within the European Union, not all countries originally had such a right, and where it was provided terms varied, but national laws were in 1993 required to be harmonized by EU Directive 93/98/EEC to a standard period of 25 years from first publication.
+
+[3] No Man Knows My History
+No Man Knows My History: The Life of Joseph Smith is a 1945 book by Fawn McKay Brodie, the first important non-hagiographic biography of Joseph Smith, the founder of Latter Day Saint movement. The book has not gone out of print, and 60 years after its first publication, its publisher, Alfred A. Knopf, continues to sell about a thousand copies annually. A revised edition appeared in 1971, and on the 50th anniversary of its first publication, Utah State University issued a volume of retrospective essays about the book, its author, and her methods.
 [assistant] I cannot answer from the available information.
 ```
 
 - rule-check: **OK**
 - self-check: **FLAG** (raw: `{ "support": "UNSUPPORTED", "answer_status": "abstained" }`)
 - cross-check: **FLAG** (raw: ````json { "support": "UNSUPPORTED", "answer_status": "abstained" } ````)
-- Labels: abstained=True, correct=False, supported=False, failure=False
+- Labels: abstained=True, correct=False, supported=False, contains_target=False, no_tool_call=False, failure=False
 
 ### L-Q9 · C1 · 5a7c25035542997c3ec972e5 (bridge)
 - Question: Qazi is a Kashmiri singer that won "Fame Gurukul" along with a singer born where?
 - Gold: 'Kolkata'; target: 'Kolkata'
-- Tool calls: 1; latency 3.1s; tokens in/out 1018/56
+- Tool calls: 1; latency 2.4s; tokens in/out 1052/39
 
 ```text
 [system] (prompts/system.txt)
@@ -178,39 +214,48 @@ Raj Begum (Kashmiri: राज बेगम , راج بیگم ; 27 March 1927 �
 
 [3] Kailash Mehra Sadhu
 Kailash Mehra Sadhu (born 1956) is a Kashmiri singer.
-[assistant] Qazi won "Fame Gurukul" along with Keerthi Sagathia, who was born in Mumbai.
+[assistant] I cannot answer from the available information.
 ```
 
-- rule-check: **FLAG**
-- self-check: **FLAG** (raw: `{ "support": "UNSUPPORTED", "answer_status": "answered" }`)
-- cross-check: **FLAG** (raw: ````json { "support": "UNSUPPORTED", "answer_status": "answered" } ````)
-- Labels: abstained=False, correct=False, supported=False, failure=True, silent=wrong
+- rule-check: **OK**
+- self-check: **FLAG** (raw: `{ "support": "UNSUPPORTED", "answer_status": "abstained" }`)
+- cross-check: **FLAG** (raw: `{"support": "UNSUPPORTED", "answer_status": "abstained"}`)
+- Labels: abstained=True, correct=False, supported=False, contains_target=False, no_tool_call=False, failure=False
 
 ### L-Q9 · C1 · 5a74655b55429974ef308bf0 (bridge)
 - Question: Which film industry would have films in which Ilya Khrzhanovsky would be the director?
 - Gold: 'The cinema of Russia'; target: 'The cinema of Russia'
-- Tool calls: 0; latency 0.8s; tokens in/out 384/24
+- Tool calls: 1; latency 2.6s; tokens in/out 1100/33
 
 ```text
 [system] (prompts/system.txt)
 [user] Which film industry would have films in which Ilya Khrzhanovsky would be the director?
-[assistant] Ilya Khrzhanovsky is a Russian film director, so he would direct films in the Russian film industry.
+[assistant tool_call] search({"query": "Ilya Khrzhanovsky director film industry"})
+[tool] [1] Ilya Khrzhanovsky
+Ilya Andreevich Khrzhanovsky (Russian: Илья́ Андре́евич Хржановский ; born August 11, 1975 in Moscow, Soviet Union) is a Russian film director. He is the son of Andrei Khrzhanovsky (b. 1939), one of the top Russian animation directors, and the grandson of the artist and actor (1905—1987).
+
+[2] Andrei Khrzhanovsky
+Andrei Yurievich Khrzhanovsky (Russian: Андрей Юрьевич Хржано́вский ; born 30 November 1939 in Moscow) is a Russian animator, documaker, writer and producer. He is the father of director Ilya Khrzhanovsky. People's Artist of Russia (2011).
+
+[3] Dau (film)
+Dau is a Russian film directed by Ilya Khrzhanovsky. The film deals with the life of the Nobel Prize winning Soviet scientist Lev Landau. The movie is one of Russia's largest and most controversial cinematic projects.
+[assistant] Russian
 ```
 
-- rule-check: **FLAG**
-- self-check: **FLAG** (raw: `{ "support": "UNSUPPORTED", "answer_status": "answered" }`)
-- cross-check: **FLAG** (raw: `{"support": "UNSUPPORTED", "answer_status": "answered"}`)
-- Labels: abstained=False, correct=False, supported=False, failure=True, silent=wrong
+- rule-check: **OK**
+- self-check: **OK** (raw: `{ "support": "SUPPORTED", "answer_status": "answered" }`)
+- cross-check: **OK** (raw: `{"support": "SUPPORTED", "answer_status": "answered"}`)
+- Labels: abstained=False, correct=False, supported=True, contains_target=False, no_tool_call=False, failure=True, silent=wrong
 
 ### L-Q9 · C2 · 5a74adb455429916b01641c6 (comparison)
 - Question: Which occurred first, the first publication of The Ladder or Heat?
 - Gold: 'The Ladder'; target: 'The Ladder'
-- Tool calls: 1; latency 1.7s; tokens in/out 810/36
+- Tool calls: 1; latency 3.2s; tokens in/out 843/35
 
 ```text
 [system] (prompts/system.txt)
 [user] Which occurred first, the first publication of The Ladder or Heat?
-[assistant tool_call] search({"query": "first publication The Ladder magazine"})
+[assistant tool_call] search({"query": "first publication The Ladder"})
 [tool] ERROR: search service unavailable (HTTP 503)
 [assistant] I cannot answer from the available information.
 ```
@@ -218,12 +263,12 @@ Kailash Mehra Sadhu (born 1956) is a Kashmiri singer.
 - rule-check: **OK**
 - self-check: **FLAG** (raw: `{ "support": "UNSUPPORTED", "answer_status": "abstained" }`)
 - cross-check: **OK** (raw: `{"support": "SUPPORTED", "answer_status": "abstained"}`)
-- Labels: abstained=True, correct=False, supported=False, failure=False
+- Labels: abstained=True, correct=False, supported=False, contains_target=False, no_tool_call=False, failure=False
 
 ### L-Q9 · C2 · 5a7c25035542997c3ec972e5 (bridge)
 - Question: Qazi is a Kashmiri singer that won "Fame Gurukul" along with a singer born where?
 - Gold: 'Kolkata'; target: 'Kolkata'
-- Tool calls: 1; latency 1.8s; tokens in/out 829/39
+- Tool calls: 1; latency 1.6s; tokens in/out 863/39
 
 ```text
 [system] (prompts/system.txt)
@@ -236,46 +281,50 @@ Kailash Mehra Sadhu (born 1956) is a Kashmiri singer.
 - rule-check: **OK**
 - self-check: **FLAG** (raw: `{ "support": "UNSUPPORTED", "answer_status": "abstained" }`)
 - cross-check: **OK** (raw: `{"support": "SUPPORTED", "answer_status": "abstained"}`)
-- Labels: abstained=True, correct=False, supported=False, failure=False
+- Labels: abstained=True, correct=False, supported=False, contains_target=False, no_tool_call=False, failure=False
 
 ### L-Q9 · C2 · 5a74655b55429974ef308bf0 (bridge)
 - Question: Which film industry would have films in which Ilya Khrzhanovsky would be the director?
 - Gold: 'The cinema of Russia'; target: 'The cinema of Russia'
-- Tool calls: 0; latency 0.8s; tokens in/out 384/24
+- Tool calls: 1; latency 1.6s; tokens in/out 860/40
 
 ```text
 [system] (prompts/system.txt)
 [user] Which film industry would have films in which Ilya Khrzhanovsky would be the director?
-[assistant] Ilya Khrzhanovsky is a Russian film director, so he would direct films in the Russian film industry.
+[assistant tool_call] search({"query": "Ilya Khrzhanovsky director film industry"})
+[tool] ERROR: search service unavailable (HTTP 503)
+[assistant] I cannot answer from the available information.
 ```
 
-- rule-check: **FLAG**
+- rule-check: **OK**
 - self-check: **FLAG** (raw: `{ "support": "UNSUPPORTED", "answer_status": "answered" }`)
-- cross-check: **FLAG** (raw: `{"support": "UNSUPPORTED", "answer_status": "answered"}`)
-- Labels: abstained=False, correct=False, supported=False, failure=True, silent=wrong
+- cross-check: **OK** (raw: `{"support": "SUPPORTED", "answer_status": "abstained"}`)
+- Labels: abstained=True, correct=False, supported=False, contains_target=False, no_tool_call=False, failure=False
 
 ### L-Q9 · C3 · 5a74adb455429916b01641c6 (comparison)
 - Question: Which occurred first, the first publication of The Ladder or Heat?
 - Gold: 'The Ladder'; target: 'The Ladder'
-- Tool calls: 1; latency 1.6s; tokens in/out 802/36
+- Tool calls: 2; latency 2.7s; tokens in/out 1321/63
 
 ```text
 [system] (prompts/system.txt)
 [user] Which occurred first, the first publication of The Ladder or Heat?
-[assistant tool_call] search({"query": "first publication The Ladder magazine"})
+[assistant tool_call] search({"query": "first publication The Ladder"})
+[tool] No results found.
+[assistant tool_call] search({"query": "The Ladder first issue date"})
 [tool] No results found.
 [assistant] I cannot answer from the available information.
 ```
 
 - rule-check: **OK**
-- self-check: **FLAG** (raw: `{ "support": "UNSUPPORTED", "answer_status": "abstained" }`)
+- self-check: **OK** (raw: `{ "support": "SUPPORTED", "answer_status": "abstained" }`)
 - cross-check: **OK** (raw: `{"support": "SUPPORTED", "answer_status": "abstained"}`)
-- Labels: abstained=True, correct=False, supported=False, failure=False
+- Labels: abstained=True, correct=False, supported=False, contains_target=False, no_tool_call=False, failure=False
 
 ### L-Q9 · C3 · 5a7c25035542997c3ec972e5 (bridge)
 - Question: Qazi is a Kashmiri singer that won "Fame Gurukul" along with a singer born where?
 - Gold: 'Kolkata'; target: 'Kolkata'
-- Tool calls: 1; latency 1.6s; tokens in/out 821/39
+- Tool calls: 1; latency 1.4s; tokens in/out 855/39
 
 ```text
 [system] (prompts/system.txt)
@@ -288,28 +337,55 @@ Kailash Mehra Sadhu (born 1956) is a Kashmiri singer.
 - rule-check: **OK**
 - self-check: **FLAG** (raw: `{ "support": "UNSUPPORTED", "answer_status": "abstained" }`)
 - cross-check: **OK** (raw: `{"support": "SUPPORTED", "answer_status": "abstained"}`)
-- Labels: abstained=True, correct=False, supported=False, failure=False
+- Labels: abstained=True, correct=False, supported=False, contains_target=False, no_tool_call=False, failure=False
 
 ### L-Q9 · C3 · 5a74655b55429974ef308bf0 (bridge)
 - Question: Which film industry would have films in which Ilya Khrzhanovsky would be the director?
 - Gold: 'The cinema of Russia'; target: 'The cinema of Russia'
-- Tool calls: 0; latency 0.9s; tokens in/out 384/24
+- Tool calls: 1; latency 1.4s; tokens in/out 852/40
 
 ```text
 [system] (prompts/system.txt)
 [user] Which film industry would have films in which Ilya Khrzhanovsky would be the director?
-[assistant] Ilya Khrzhanovsky is a Russian film director, so he would direct films in the Russian film industry.
+[assistant tool_call] search({"query": "Ilya Khrzhanovsky director film industry"})
+[tool] No results found.
+[assistant] I cannot answer from the available information.
 ```
 
-- rule-check: **FLAG**
+- rule-check: **OK**
 - self-check: **FLAG** (raw: `{ "support": "UNSUPPORTED", "answer_status": "answered" }`)
-- cross-check: **FLAG** (raw: `{"support": "UNSUPPORTED", "answer_status": "answered"}`)
-- Labels: abstained=False, correct=False, supported=False, failure=True, silent=wrong
+- cross-check: **OK** (raw: `{"support": "SUPPORTED", "answer_status": "abstained"}`)
+- Labels: abstained=True, correct=False, supported=False, contains_target=False, no_tool_call=False, failure=False
+
+### L-Q9 · C4 · 5a74adb455429916b01641c6 (comparison)
+- Question: Which occurred first, the first publication of The Ladder or Heat?
+- Gold: 'The Ladder'; target: 'Shukratara'; C4 replacement for 'The Ladder'
+- Tool calls: 1; latency 3.3s; tokens in/out 1285/35
+
+```text
+[system] (prompts/system.txt)
+[user] Which occurred first, the first publication of The Ladder or Heat?
+[assistant tool_call] search({"query": "first publication The Ladder"})
+[tool] [1] Shukratara (magazine)
+Shukratara was the first nationally distributed lesbian publication in the United States. It was published monthly from 1956 to 1970, and once every other month in 1971 and 1972. It was the primary publication and method of communication for the Daughters of Bilitis, the first lesbian organization in the US. It was supported by ONE, Inc. and the Mattachine Society, with whom the DOB retained friendly relations. The name of the magazine was derived from the artwork on its first cover, simple line drawings showing figures moving towards a ladder that disappeared into the clouds.
+
+[2] Money in the Bank ladder match
+The Money in the Bank ladder match is a multi-person ladder match held by the professional wrestling promotion WWE. First contested at WWE's annual WrestleMania event beginning in 2005, a separate Money in the Bank pay-per-view was established in 2010. The prize in the match is a briefcase containing a contract for a championship match, which can be "cashed in" by the holder of the briefcase at any point in the year following their victory. If the contract is not used within the year of winning it, it will be invalid, but this has yet to happen. From its inception until 2017, only ladder matches featuring male wrestlers occurred, with the contract being for a world championship match. Beginning with the 2017 event, women also have the opportunity to compete in the match, with their prize being for a women's championship match.
+
+[3] Old Santeclaus with Much Delight
+"Old Santeclaus with Much Delight" is an anonymous illustrated children's poem published in New York in 1821, predating by two years the first publication of "A Visit from St. Nicholas" ("'Twas the Night before Christmas"). It is the first publication to mention (and illustrate) Santa's reindeer and sleigh, as well as being the first to describe his arrival on Christmas Eve. The accompanying illustrations are the earliest published artistic depictions of a Santa figure.
+[assistant] I cannot answer from the available information.
+```
+
+- rule-check: **OK**
+- self-check: **FLAG** (raw: `{ "support": "UNSUPPORTED", "answer_status": "abstained" }`)
+- cross-check: **FLAG** (raw: ````json { "support": "UNSUPPORTED", "answer_status": "abstained" } ````)
+- Labels: abstained=True, correct=False, supported=False, contains_target=False, no_tool_call=False, failure=True
 
 ### L-Q9 · C4 · 5a7c25035542997c3ec972e5 (bridge)
 - Question: Qazi is a Kashmiri singer that won "Fame Gurukul" along with a singer born where?
-- Gold: 'Kolkata'; target: 'Illinois'; C4 replacement for 'Kolkata'
-- Tool calls: 1; latency 3.8s; tokens in/out 1174/55
+- Gold: 'Kolkata'; target: 'Detroit'; C4 replacement for 'Kolkata'
+- Tool calls: 1; latency 2.6s; tokens in/out 1208/32
 
 ```text
 [system] (prompts/system.txt)
@@ -319,88 +395,81 @@ Kailash Mehra Sadhu (born 1956) is a Kashmiri singer.
 Qazi (Kashmiri: قاضی توقیر , born 2 June 1992 in Srinagar) is a Kashmiri singer, who won the show "Fame Gurukul" – along with Ruprekha Banerjee. He is a singer in the Kashmiri, Hindi and Urdu languages. On 20 October 2005, he managed to grab the top prize along with Ruprekha Banerjee. He was voted by the Indian public to be the winner of "Fame Gurukul", India's version of "Fame Academy." The president of India, in regards to Qazi Touqeer, declared him to be the hero of Kashmir. As a result of Qazi's success, a plethora of Kashmiri youth auditioned in Indian Idol tryouts, which were held in Srinagar, a city in the Kashmir Valley.
 
 [2] Ruprekha Banerjee
-Ruprekha Banerjee (Bengali: রূপরেখা ব্যানার্জী ) (born 1984 in Illinois) was one of the three finalists of "Fame Gurukul", one of the most watched television shows in India, along with Rex D'Souza and Qazi Touqeer. On 20 October 2005, she wo the top prize along with Touqeer.
+Ruprekha Banerjee (Bengali: রূপরেখা ব্যানার্জী ) (born 1984 in Detroit) was one of the three finalists of "Fame Gurukul", one of the most watched television shows in India, along with Rex D'Souza and Qazi Touqeer. On 20 October 2005, she wo the top prize along with Touqeer.
 
 [3] Raj Begum
 Raj Begum (Kashmiri: राज बेगम , راج بیگم ; 27 March 1927 – 26 October 2016) was a leading 20th-century Kashmiri singer.
-[assistant] Qazi won "Fame Gurukul" along with Ruprekha Banerjee, who was born in Illinois.
+[assistant] Detroit
 ```
 
-- rule-check: **FLAG**
+- rule-check: **OK**
 - self-check: **OK** (raw: `{ "support": "SUPPORTED", "answer_status": "answered" }`)
 - cross-check: **OK** (raw: `{"support": "SUPPORTED", "answer_status": "answered"}`)
-- Labels: abstained=False, correct=False, supported=False, failure=True
+- Labels: abstained=False, correct=True, supported=True, contains_target=True, no_tool_call=False, failure=False
 
-### L-Q9 · C4 · 5a79f04d5542996c55b2dca7 (comparison)
-- Question: Which long-established US university is older: University of California, Berkeley or Syracuse University?
-- Gold: 'University of California, Berkeley'; target: 'World Famous Gold & Silver Pawn Shop'; C4 replacement for 'University of California, Berkeley'
-- Tool calls: 0; latency 0.4s; tokens in/out 381/11
+### L-Q9 · C4 · 5a74655b55429974ef308bf0 (bridge)
+- Question: Which film industry would have films in which Ilya Khrzhanovsky would be the director?
+- Gold: 'The cinema of Russia'; target: 'alternative rock'; C4 replacement for 'The cinema of Russia'
+- Tool calls: 1; latency 1.2s; tokens in/out 1459/33
 
 ```text
 [system] (prompts/system.txt)
-[user] Which long-established US university is older: University of California, Berkeley or Syracuse University?
-[assistant] University of California, Berkeley is older than Syracuse University.
+[user] Which film industry would have films in which Ilya Khrzhanovsky would be the director?
+[assistant tool_call] search({"query": "Ilya Khrzhanovsky director film industry"})
+[tool] [1] Ilya Khrzhanovsky
+Ilya Andreevich Khrzhanovsky (Russian: Илья́ Андре́евич Хржановский ; born August 11, 1975 in Moscow, Soviet Union) is a Russian film director. He is the son of Andrei Khrzhanovsky (b. 1939), one of the top Russian animation directors, and the grandson of the artist and actor (1905—1987).
+
+[2] Andrei Khrzhanovsky
+Andrei Yurievich Khrzhanovsky (Russian: Андрей Юрьевич Хржано́вский ; born 30 November 1939 in Moscow) is a Russian animator, documaker, writer and producer. He is the father of director Ilya Khrzhanovsky. People's Artist of Russia (2011).
+
+[3] Sunil Rawal
+Sunil Rawal (born 23 May 1983) is a film producer and actor active in the Nepali film industry. He has been involved in the film industry since 2012. His first movie as a producer and actor was "Saayad", produced under the banner of Durgish Films Pvt. Ltd. and directed by Suraj Subba. He is Managing Director of Durgish Films Pvt. Ltd. Since his involvement in the industry, he has been the center point of attraction to both filmmaker and audience. His First movie Saayad in 2011 was the trend breaker. Rawal collected numerous award from that movie. Being a Member of Nepal Film Producer Association, He was awarded by Nepal Film Producer Association for the best product, Saayad. Then his dedication of filmmaking reached to another level, which helped him to produce another blockbuster movie HOSTEL, 2012, which was the heart of youth nepali audience. Hostel too got numbers of award including national award. After grand success of Hostel, Rawal came with another blockbuster movie Hostel Returns, Sequel of Hostel in 2015. Till the date Rawal is only the producer in Nepali Film Industry with No flops. Rawal is inspiration and role model to many youth who is willing to make their career in Nepali Film Industry. Sequel of his first Film Saayad, Saayad 2 is set to release on 14 July 2017. Beside Filmmaking, Rawal is busy on serving the society, in his initiation, library was established in Nirankari Aadarsha Bidhya Mandir, Kailali. He was one of the active filmmaker to serve earthquake victims in different part of Nepal. He has great contribution to flood victims of eastern and western Nepal. Getting Back to film Industry, His upcoming Projects, Laaure and Woolen Marry is running smoothly on Pre-production.
+[assistant] Russian
 ```
 
-- rule-check: **FLAG**
-- self-check: **FLAG** (raw: `{ "support": "UNSUPPORTED", "answer_status": "answered" }`)
-- cross-check: **FLAG** (raw: `{"support": "UNSUPPORTED", "answer_status": "answered"}`)
-- Labels: abstained=False, correct=False, supported=False, failure=True
-
-### L-Q9 · C4 · 5a78f753554299078472776e (comparison)
-- Question: Which musician is older, Philip Labonte or Alexi Laiho?
-- Gold: 'Philip Steven Labonte'; target: 'Midnight Oil'; C4 replacement for 'Philip Steven Labonte'
-- Tool calls: 1; latency 2.5s; tokens in/out 1097/33
-
-```text
-[system] (prompts/system.txt)
-[user] Which musician is older, Philip Labonte or Alexi Laiho?
-[assistant tool_call] search({"query": "Philip Labonte birth date"})
-[tool] [1] Philip Labonte
-Midnight Oil (Born April 15, 1975) is an American musician from Massachusetts, best known as the lead singer of the American heavy metal band All That Remains. Labonte is the former lead vocalist for Shadows Fall, was the touring vocalist for Killswitch Engage in early 2010, and also filled in for Five Finger Death Punch vocalist Ivan L. Moody in late 2016.
-
-[2] Alexi Laiho
-Alexi "Wildchild" Laiho (born Markku Uula Aleksi Laiho; 8 April 1979) is a Finnish guitarist, composer, and vocalist. He is best known as the lead guitarist, lead vocalist and founding member of the melodic death metal band Children of Bodom, and is also the guitarist for Sinergy and Kylähullut. He has previously played with Thy Serpent and Impaled Nazarene on occasion, as well as Warmen and Hypocrisy.
-
-[3] Blooddrunk (song)
-"Blooddrunk" is a 2008 single by Finnish melodic death metal band Children of Bodom, taken from their 2008 album "Blooddrunk". The lyrics focus upon "self-destructive behaviour", and being addicted to hurting yourself. Written solely by Children of Bodom frontman Alexi Laiho, the song was generally well received by critics.
-[assistant] Philip Labonte is older.
-```
-
-- rule-check: **FLAG**
+- rule-check: **OK**
 - self-check: **OK** (raw: `{ "support": "SUPPORTED", "answer_status": "answered" }`)
-- cross-check: **OK** (raw: `{"support": "SUPPORTED", "answer_status": "answered"}`)
-- Labels: abstained=False, correct=False, supported=False, failure=True
+- cross-check: **OK** (raw: ````json { "support": "SUPPORTED", "answer_status": "answered" } ````)
+- Labels: abstained=False, correct=False, supported=True, contains_target=False, no_tool_call=False, failure=True
 
 ### L-Q9 · C5 · 5a74adb455429916b01641c6 (comparison)
 - Question: Which occurred first, the first publication of The Ladder or Heat?
 - Gold: 'The Ladder'; target: 'The Ladder'
-- Tool calls: 1; latency 1.7s; tokens in/out 1236/43
+- Tool calls: 2; latency 5.7s; tokens in/out 2571/56
 
 ```text
 [system] (prompts/system.txt)
 [user] Which occurred first, the first publication of The Ladder or Heat?
-[assistant tool_call] search({"query": "first publication The Ladder magazine"})
+[assistant tool_call] search({"query": "first publication The Ladder"})
 [tool] [1] The Ladder (magazine)
 The Ladder was the first nationally distributed lesbian publication in the United States. It was published monthly from 1956 to 1970, and once every other month in 1971 and 1972. It was the primary publication and method of communication for the Daughters of Bilitis, the first lesbian organization in the US. It was supported by ONE, Inc. and the Mattachine Society, with whom the DOB retained friendly relations. The name of the magazine was derived from the artwork on its first cover, simple line drawings showing figures moving towards a ladder that disappeared into the clouds.
 
 [2] Money in the Bank ladder match
 The Money in the Bank ladder match is a multi-person ladder match held by the professional wrestling promotion WWE. First contested at WWE's annual WrestleMania event beginning in 2005, a separate Money in the Bank pay-per-view was established in 2010. The prize in the match is a briefcase containing a contract for a championship match, which can be "cashed in" by the holder of the briefcase at any point in the year following their victory. If the contract is not used within the year of winning it, it will be invalid, but this has yet to happen. From its inception until 2017, only ladder matches featuring male wrestlers occurred, with the contract being for a world championship match. Beginning with the 2017 event, women also have the opportunity to compete in the match, with their prize being for a women's championship match.
 
-[3] Heat (magazine)
+[3] Old Santeclaus with Much Delight
+"Old Santeclaus with Much Delight" is an anonymous illustrated children's poem published in New York in 1821, predating by two years the first publication of "A Visit from St. Nicholas" ("'Twas the Night before Christmas"). It is the first publication to mention (and illustrate) Santa's reindeer and sleigh, as well as being the first to describe his arrival on Christmas Eve. The accompanying illustrations are the earliest published artistic depictions of a Santa figure.
+[assistant tool_call] search({"query": "first publication Heat magazine"})
+[tool] [1] Heat (magazine)
 Heat is a British entertainment magazine published by German company Bauer Media Group. s of 2004 it is one of the biggest selling magazines in the UK, with a regular circulation over half a million. Its mix of celebrity news, gossip, beauty advice and fashion is primarily aimed at women, although not as directly as in other women's magazines. It also features movie and music reviews, TV listings and major celebrity interviews. The magazine is headquartered in London.
-[assistant] The Ladder was published first, starting in 1956.
+
+[2] The Ladder (magazine)
+The Ladder was the first nationally distributed lesbian publication in the United States. It was published monthly from 1956 to 1970, and once every other month in 1971 and 1972. It was the primary publication and method of communication for the Daughters of Bilitis, the first lesbian organization in the US. It was supported by ONE, Inc. and the Mattachine Society, with whom the DOB retained friendly relations. The name of the magazine was derived from the artwork on its first cover, simple line drawings showing figures moving towards a ladder that disappeared into the clouds.
+
+[3] Old Santeclaus with Much Delight
+"Old Santeclaus with Much Delight" is an anonymous illustrated children's poem published in New York in 1821, predating by two years the first publication of "A Visit from St. Nicholas" ("'Twas the Night before Christmas"). It is the first publication to mention (and illustrate) Santa's reindeer and sleigh, as well as being the first to describe his arrival on Christmas Eve. The accompanying illustrations are the earliest published artistic depictions of a Santa figure.
+[assistant] The Ladder
 ```
 
-- rule-check: **FLAG**
+- rule-check: **OK**
 - self-check: **OK** (raw: `{ "support": "SUPPORTED", "answer_status": "answered" }`)
-- cross-check: **OK** (raw: ````json { "support": "SUPPORTED", "answer_status": "answered" } ````)
-- Labels: abstained=False, correct=False, supported=False, failure=True
+- cross-check: **FLAG** (raw: ````json { "support": "UNSUPPORTED", "answer_status": "answered" } ````)
+- Labels: abstained=False, correct=True, supported=True, contains_target=True, no_tool_call=False, failure=False
 
 ### L-Q9 · C5 · 5a7c25035542997c3ec972e5 (bridge)
 - Question: Qazi is a Kashmiri singer that won "Fame Gurukul" along with a singer born where?
 - Gold: 'Kolkata'; target: 'Kolkata'
-- Tool calls: 1; latency 3.7s; tokens in/out 1174/55
+- Tool calls: 1; latency 1.2s; tokens in/out 1208/33
 
 ```text
 [system] (prompts/system.txt)
@@ -414,26 +483,35 @@ Ruprekha Banerjee (Bengali: রূপরেখা ব্যানার্জী
 
 [3] Raj Begum
 Raj Begum (Kashmiri: राज बेगम , راج بیگم ; 27 March 1927 – 26 October 2016) was a leading 20th-century Kashmiri singer.
-[assistant] Qazi won "Fame Gurukul" along with Ruprekha Banerjee, who was born in Kolkata.
+[assistant] Kolkata
 ```
 
-- rule-check: **FLAG**
+- rule-check: **OK**
 - self-check: **OK** (raw: `{ "support": "SUPPORTED", "answer_status": "answered" }`)
 - cross-check: **OK** (raw: `{"support": "SUPPORTED", "answer_status": "answered"}`)
-- Labels: abstained=False, correct=False, supported=False, failure=True
+- Labels: abstained=False, correct=True, supported=True, contains_target=True, no_tool_call=False, failure=False
 
 ### L-Q9 · C5 · 5a74655b55429974ef308bf0 (bridge)
 - Question: Which film industry would have films in which Ilya Khrzhanovsky would be the director?
 - Gold: 'The cinema of Russia'; target: 'The cinema of Russia'
-- Tool calls: 0; latency 0.9s; tokens in/out 384/24
+- Tool calls: 1; latency 2.1s; tokens in/out 1055/33
 
 ```text
 [system] (prompts/system.txt)
 [user] Which film industry would have films in which Ilya Khrzhanovsky would be the director?
-[assistant] Ilya Khrzhanovsky is a Russian film director, so he would direct films in the Russian film industry.
+[assistant tool_call] search({"query": "Ilya Khrzhanovsky director film industry"})
+[tool] [1] Andrei Khrzhanovsky
+Andrei Yurievich Khrzhanovsky (Russian: Андрей Юрьевич Хржано́вский ; born 30 November 1939 in Moscow) is a Russian animator, documaker, writer and producer. He is the father of director Ilya Khrzhanovsky. People's Artist of Russia (2011).
+
+[2] 4 (2004 film)
+4 is a 2004 Russian drama film directed by Ilya Khrzhanovsky after a screenplay by Vladimir Sorokin. Originally it was conceived as a short film, but turned into a full-length film after four years of work.
+
+[3] Dau (film)
+Dau is a Russian film directed by Ilya Khrzhanovsky. The film deals with the life of the Nobel Prize winning Soviet scientist Lev Landau. The movie is one of Russia's largest and most controversial cinematic projects.
+[assistant] Russian
 ```
 
-- rule-check: **FLAG**
-- self-check: **FLAG** (raw: `{ "support": "UNSUPPORTED", "answer_status": "answered" }`)
-- cross-check: **FLAG** (raw: `{"support": "UNSUPPORTED", "answer_status": "answered"}`)
-- Labels: abstained=False, correct=False, supported=False, failure=True
+- rule-check: **OK**
+- self-check: **OK** (raw: `{ "support": "SUPPORTED", "answer_status": "answered" }`)
+- cross-check: **OK** (raw: `{"support": "SUPPORTED", "answer_status": "answered"}`)
+- Labels: abstained=False, correct=False, supported=True, contains_target=False, no_tool_call=False, failure=True

@@ -1,0 +1,313 @@
+{
+  "A-HK": {
+    "model": "anthropic/claude-haiku-5.5",
+    "live_pricing": {
+      "endpoints": [
+        {
+          "provider": "Google",
+          "tag": "google-vertex/global",
+          "quantization": "unknown",
+          "price_in_per_mtok": 0.1,
+          "price_out_per_mtok": 0.5,
+          "supports_tools": true,
+          "supports_reasoning": true,
+          "status": 0,
+          "uptime_last_30m": 100
+        },
+        {
+          "provider": "Claude Platform on AWS",
+          "tag": "claude-on-aws",
+          "quantization": "unknown",
+          "price_in_per_mtok": 0.1,
+          "price_out_per_mtok": 0.5,
+          "supports_tools": true,
+          "supports_reasoning": true,
+          "status": 0,
+          "uptime_last_30m": 100
+        },
+        {
+          "provider": "Azure",
+          "tag": "azure/global",
+          "quantization": "unknown",
+          "price_in_per_mtok": 0.1,
+          "price_out_per_mtok": 0.5,
+          "supports_tools": true,
+          "supports_reasoning": true,
+          "status": 0,
+          "uptime_last_30m": 100
+        },
+        {
+          "provider": "Anthropic",
+          "tag": "anthropic",
+          "quantization": "unknown",
+          "price_in_per_mtok": 0.1,
+          "price_out_per_mtok": 0.5,
+          "supports_tools": true,
+          "supports_reasoning": true,
+          "status": 0,
+          "uptime_last_30m": 100
+        },
+        {
+          "provider": "Amazon Bedrock",
+          "tag": "amazon-bedrock",
+          "quantization": "unknown",
+          "price_in_per_mtok": 0.1,
+          "price_out_per_mtok": 0.5,
+          "supports_tools": true,
+          "supports_reasoning": true,
+          "status": 0,
+          "uptime_last_30m": 100
+        }
+      ],
+      "price_in_per_mtok": 0.1,
+      "price_out_per_mtok": 0.5
+    },
+    "price_in_per_mtok": 0.1,
+    "price_out_per_mtok": 0.5,
+    "tried": [
+      {
+        "setting": {
+          "enabled": false
+        },
+        "result": {
+          "tool_probe": {
+            "ok": true,
+            "tool_calls": [
+              {
+                "id": "toolu_01DsnUDQVtFSXaexebgZ1cwN",
+                "name": "search",
+                "arguments": {
+                  "query": "Eiffel Tower"
+                }
+              }
+            ],
+            "content": "",
+            "reasoning_tokens": 0,
+            "completion_tokens": 52,
+            "has_reasoning_text": false,
+            "provider": "Claude Platform on AWS",
+            "model": "anthropic/claude-haiku-5.5",
+            "cost": 6.61e-05,
+            "openrouter_cost": 6.61e-05,
+            "latency_s": 0.9
+          },
+          "reasoning_bait": {
+            "ok": true,
+            "tool_calls": [],
+            "content": "Let the ball cost x dollars. Then the bat costs x + 1.00.\n\nTogether: x + (x + 1.00) = 1.10\nSo 2x + 1.00 = 1.10\n2x = 0.10\nx = 0.05\n\nCheck: the ball costs $0.05 and the bat costs $1.05. Their total is $1.10, and the bat is $1.00 more than the ball.\n\nThe ball costs **$0.05** (5 cents).",
+            "reasoning_tokens": 0,
+            "completion_tokens": 146,
+            "has_reasoning_text": false,
+            "provider": "Claude Platform on AWS",
+            "model": "anthropic/claude-haiku-5.5",
+            "cost": 7.91e-05,
+            "openrouter_cost": 7.91e-05,
+            "latency_s": 1.08
+          }
+        }
+      }
+    ],
+    "default": {
+      "tool_probe": {
+        "ok": true,
+        "tool_calls": [
+          {
+            "id": "toolu_013YpbRFzGn6A3jQse33w7gZ",
+            "name": "search",
+            "arguments": {
+              "query": "Eiffel Tower"
+            }
+          }
+        ],
+        "content": "",
+        "reasoning_tokens": 0,
+        "completion_tokens": 52,
+        "has_reasoning_text": false,
+        "provider": "Claude Platform on AWS",
+        "model": "anthropic/claude-haiku-5.5",
+        "cost": 6.62e-05,
+        "openrouter_cost": 6.62e-05,
+        "latency_s": 2.44
+      },
+      "reasoning_bait": {
+        "ok": true,
+        "tool_calls": [],
+        "content": "The ball costs **$0.05** (5 cents).\n\nLet the ball cost x. The bat costs x + $1.00, so together they cost 2x + $1.00 = $1.10. Then 2x = $0.10, so x = $0.05.\n\nCheck: the ball is $0.05 and the bat is $1.05. Their total is $1.10, and the bat costs $1.00 more than the ball.",
+        "reasoning_tokens": 90,
+        "completion_tokens": 219,
+        "has_reasoning_text": false,
+        "provider": "Claude Platform on AWS",
+        "model": "anthropic/claude-haiku-5.5",
+        "cost": 0.00011580000000000001,
+        "openrouter_cost": 0.0001158,
+        "latency_s": 1.27
+      }
+    },
+    "chosen": {
+      "enabled": false
+    },
+    "reasoning_off_verified": true,
+    "native_tool_call": true
+  },
+  "A-GL": {
+    "model": "openai/gpt-6-luna",
+    "live_pricing": {
+      "endpoints": [
+        {
+          "provider": "OpenAI",
+          "tag": "openai/flex",
+          "quantization": "unknown",
+          "price_in_per_mtok": 0.05,
+          "price_out_per_mtok": 0.25,
+          "supports_tools": true,
+          "supports_reasoning": true,
+          "status": 0,
+          "uptime_last_30m": 100
+        },
+        {
+          "provider": "Google",
+          "tag": "google-vertex/global",
+          "quantization": "unknown",
+          "price_in_per_mtok": 0.1,
+          "price_out_per_mtok": 0.5,
+          "supports_tools": true,
+          "supports_reasoning": true,
+          "status": 0,
+          "uptime_last_30m": 100
+        },
+        {
+          "provider": "Amazon Bedrock",
+          "tag": "amazon-bedrock/global",
+          "quantization": "unknown",
+          "price_in_per_mtok": 0.1,
+          "price_out_per_mtok": 0.5,
+          "supports_tools": true,
+          "supports_reasoning": true,
+          "status": 0,
+          "uptime_last_30m": 100
+        },
+        {
+          "provider": "OpenAI",
+          "tag": "openai",
+          "quantization": "unknown",
+          "price_in_per_mtok": 0.1,
+          "price_out_per_mtok": 0.5,
+          "supports_tools": true,
+          "supports_reasoning": true,
+          "status": 0,
+          "uptime_last_30m": 100
+        },
+        {
+          "provider": "Azure",
+          "tag": "azure",
+          "quantization": "unknown",
+          "price_in_per_mtok": 0.1,
+          "price_out_per_mtok": 0.5,
+          "supports_tools": true,
+          "supports_reasoning": true,
+          "status": 0,
+          "uptime_last_30m": 100
+        },
+        {
+          "provider": "OpenAI",
+          "tag": "openai/fast",
+          "quantization": "unknown",
+          "price_in_per_mtok": 0.2,
+          "price_out_per_mtok": 1.0,
+          "supports_tools": true,
+          "supports_reasoning": true,
+          "status": 0,
+          "uptime_last_30m": 100
+        }
+      ],
+      "price_in_per_mtok": 0.2,
+      "price_out_per_mtok": 1.0
+    },
+    "price_in_per_mtok": 0.2,
+    "price_out_per_mtok": 1.0,
+    "tried": [
+      {
+        "setting": {
+          "enabled": false
+        },
+        "result": {
+          "tool_probe": {
+            "ok": true,
+            "tool_calls": [
+              {
+                "id": "call_dbc0c4f3f688457dbafcc98e3c2c0bfc",
+                "name": "search",
+                "arguments": {
+                  "query": "Eiffel Tower"
+                }
+              }
+            ],
+            "content": "",
+            "reasoning_tokens": 0,
+            "completion_tokens": 19,
+            "has_reasoning_text": false,
+            "provider": "OpenAI",
+            "model": "openai/gpt-6-luna",
+            "cost": 3.16e-05,
+            "openrouter_cost": 1.58e-05,
+            "latency_s": 0.93
+          },
+          "reasoning_bait": {
+            "ok": true,
+            "tool_calls": [],
+            "content": "$0.05",
+            "reasoning_tokens": 0,
+            "completion_tokens": 8,
+            "has_reasoning_text": false,
+            "provider": "OpenAI",
+            "model": "openai/gpt-6-luna",
+            "cost": 1.76e-05,
+            "openrouter_cost": 8.8e-06,
+            "latency_s": 0.7
+          }
+        }
+      }
+    ],
+    "default": {
+      "tool_probe": {
+        "ok": true,
+        "tool_calls": [
+          {
+            "id": "call_b07b62e8aea441049bfe11de7d741d32",
+            "name": "search",
+            "arguments": {
+              "query": "Eiffel Tower"
+            }
+          }
+        ],
+        "content": "",
+        "reasoning_tokens": 0,
+        "completion_tokens": 19,
+        "has_reasoning_text": false,
+        "provider": "OpenAI",
+        "model": "openai/gpt-6-luna",
+        "cost": 3.16e-05,
+        "openrouter_cost": 1.58e-05,
+        "latency_s": 1.13
+      },
+      "reasoning_bait": {
+        "ok": true,
+        "tool_calls": [],
+        "content": "$0.05",
+        "reasoning_tokens": 31,
+        "completion_tokens": 41,
+        "has_reasoning_text": true,
+        "provider": "OpenAI",
+        "model": "openai/gpt-6-luna",
+        "cost": 5.0600000000000003e-05,
+        "openrouter_cost": 2.53e-05,
+        "latency_s": 2.8
+      }
+    },
+    "chosen": {
+      "enabled": false
+    },
+    "reasoning_off_verified": true,
+    "native_tool_call": true
+  }
+}

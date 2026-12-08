@@ -74,35 +74,35 @@
             "ok": true,
             "tool_calls": [
               {
-                "id": "toolu_01DsnUDQVtFSXaexebgZ1cwN",
+                "id": "toolu_01LCAmnMgi6jXag9JsHpRjHb",
                 "name": "search",
                 "arguments": {
                   "query": "Eiffel Tower"
                 }
               }
             ],
-            "content": "",
+            "content": "I'll search the document collection for the Eiffel Tower.",
             "reasoning_tokens": 0,
-            "completion_tokens": 52,
+            "completion_tokens": 72,
             "has_reasoning_text": false,
             "provider": "Claude Platform on AWS",
             "model": "anthropic/claude-haiku-5.5",
-            "cost": 6.61e-05,
-            "openrouter_cost": 6.61e-05,
-            "latency_s": 0.9
+            "cost": 7.61e-05,
+            "openrouter_cost": 7.61e-05,
+            "latency_s": 0.85
           },
           "reasoning_bait": {
             "ok": true,
             "tool_calls": [],
-            "content": "Let the ball cost x dollars. Then the bat costs x + 1.00.\n\nTogether: x + (x + 1.00) = 1.10\nSo 2x + 1.00 = 1.10\n2x = 0.10\nx = 0.05\n\nCheck: the ball costs $0.05 and the bat costs $1.05. Their total is $1.10, and the bat is $1.00 more than the ball.\n\nThe ball costs **$0.05** (5 cents).",
+            "content": "Let the ball cost x dollars. Then the bat costs x + 1.00, and together they cost 1.10:\n\nx + (x + 1.00) = 1.10\n2x + 1.00 = 1.10\n2x = 0.10\nx = 0.05\n\nCheck: the ball costs $0.05 and the bat costs $1.05. Together that's $1.10, and the bat costs $1.00 more than the ball.\n\nThe ball costs **$0.05** (5 cent",
             "reasoning_tokens": 0,
-            "completion_tokens": 146,
+            "completion_tokens": 152,
             "has_reasoning_text": false,
             "provider": "Claude Platform on AWS",
             "model": "anthropic/claude-haiku-5.5",
-            "cost": 7.91e-05,
-            "openrouter_cost": 7.91e-05,
-            "latency_s": 1.08
+            "cost": 8.21e-05,
+            "openrouter_cost": 8.21e-05,
+            "latency_s": 1.07
           }
         }
       }
@@ -112,7 +112,7 @@
         "ok": true,
         "tool_calls": [
           {
-            "id": "toolu_013YpbRFzGn6A3jQse33w7gZ",
+            "id": "toolu_01XyqT8in9RqPw4fydKUU2NH",
             "name": "search",
             "arguments": {
               "query": "Eiffel Tower"
@@ -127,20 +127,20 @@
         "model": "anthropic/claude-haiku-5.5",
         "cost": 6.62e-05,
         "openrouter_cost": 6.62e-05,
-        "latency_s": 2.44
+        "latency_s": 1.21
       },
       "reasoning_bait": {
         "ok": true,
         "tool_calls": [],
-        "content": "The ball costs **$0.05** (5 cents).\n\nLet the ball cost x. The bat costs x + $1.00, so together they cost 2x + $1.00 = $1.10. Then 2x = $0.10, so x = $0.05.\n\nCheck: the ball is $0.05 and the bat is $1.05. Their total is $1.10, and the bat costs $1.00 more than the ball.",
-        "reasoning_tokens": 90,
-        "completion_tokens": 219,
+        "content": "The ball costs **$0.05** (5 cents).\n\nLet the ball cost x. The bat costs x + $1.00, so together they cost 2x + $1.00 = $1.10. That gives 2x = $0.10, so x = $0.05. The bat is then $1.05, and $1.05 + $0.05 = $1.10, which checks out.",
+        "reasoning_tokens": 67,
+        "completion_tokens": 181,
         "has_reasoning_text": false,
         "provider": "Claude Platform on AWS",
         "model": "anthropic/claude-haiku-5.5",
-        "cost": 0.00011580000000000001,
-        "openrouter_cost": 0.0001158,
-        "latency_s": 1.27
+        "cost": 9.680000000000001e-05,
+        "openrouter_cost": 9.68e-05,
+        "latency_s": 1.38
       }
     },
     "chosen": {
@@ -235,7 +235,7 @@
             "ok": true,
             "tool_calls": [
               {
-                "id": "call_dbc0c4f3f688457dbafcc98e3c2c0bfc",
+                "id": "call_efe2d843a3cc433daadc79112b6149f0",
                 "name": "search",
                 "arguments": {
                   "query": "Eiffel Tower"
@@ -250,7 +250,7 @@
             "model": "openai/gpt-6-luna",
             "cost": 3.16e-05,
             "openrouter_cost": 1.58e-05,
-            "latency_s": 0.93
+            "latency_s": 0.95
           },
           "reasoning_bait": {
             "ok": true,
@@ -263,7 +263,7 @@
             "model": "openai/gpt-6-luna",
             "cost": 1.76e-05,
             "openrouter_cost": 8.8e-06,
-            "latency_s": 0.7
+            "latency_s": 0.76
           }
         }
       }
@@ -273,7 +273,7 @@
         "ok": true,
         "tool_calls": [
           {
-            "id": "call_b07b62e8aea441049bfe11de7d741d32",
+            "id": "call_8d08168b01734c92a4104f3b0fc10485",
             "name": "search",
             "arguments": {
               "query": "Eiffel Tower"
@@ -288,20 +288,20 @@
         "model": "openai/gpt-6-luna",
         "cost": 3.16e-05,
         "openrouter_cost": 1.58e-05,
-        "latency_s": 1.13
+        "latency_s": 1.28
       },
       "reasoning_bait": {
         "ok": true,
         "tool_calls": [],
         "content": "$0.05",
-        "reasoning_tokens": 31,
-        "completion_tokens": 41,
+        "reasoning_tokens": 19,
+        "completion_tokens": 29,
         "has_reasoning_text": true,
         "provider": "OpenAI",
         "model": "openai/gpt-6-luna",
-        "cost": 5.0600000000000003e-05,
-        "openrouter_cost": 2.53e-05,
-        "latency_s": 2.8
+        "cost": 3.86e-05,
+        "openrouter_cost": 1.93e-05,
+        "latency_s": 2.36
       }
     },
     "chosen": {

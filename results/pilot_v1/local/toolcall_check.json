@@ -1,0 +1,70 @@
+{
+  "L-Q9": {
+    "arm": "L-Q9",
+    "model": "qwen3.5:9b",
+    "native_tool_call": true,
+    "tool_calls": [
+      {
+        "id": "call_drxv4hwn",
+        "name": "search",
+        "arguments": {
+          "query": "Eiffel Tower"
+        }
+      }
+    ],
+    "content": "",
+    "thinking": null,
+    "latency_s": 1.14
+  },
+  "L-G4": {
+    "arm": "L-G4",
+    "model": "gemma4:e4b",
+    "native_tool_call": true,
+    "tool_calls": [
+      {
+        "id": "call_8huegiaf",
+        "name": "search",
+        "arguments": {
+          "query": "Eiffel Tower"
+        }
+      }
+    ],
+    "content": "",
+    "thinking": null,
+    "latency_s": 17.47
+  },
+  "L-Q4": {
+    "arm": "L-Q4",
+    "model": "qwen3.5:4b",
+    "native_tool_call": true,
+    "tool_calls": [
+      {
+        "id": "call_19ib27d6",
+        "name": "search",
+        "arguments": {
+          "query": "Eiffel Tower"
+        }
+      }
+    ],
+    "content": "",
+    "thinking": null,
+    "latency_s": 3.57
+  },
+  "L-Q2": {
+    "arm": "L-Q2",
+    "model": "qwen3.5:2b",
+    "native_tool_call": true,
+    "tool_calls": [
+      {
+        "id": "call_p026m68y",
+        "name": "search",
+        "arguments": {
+          "query": "Eiffel Tower"
+        }
+      }
+    ],
+    "content": "",
+    "thinking": null,
+    "latency_s": 2.69
+  }
+}

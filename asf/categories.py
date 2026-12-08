@@ -16,6 +16,8 @@ LABEL_MAP = {
     "PERCENT": "NUMBER",
 }
 CATEGORIES = ("PERSON", "GPE/LOC", "ORG", "DATE", "NUMBER", "OTHER")
+# Adnan, 2026-12-08: en_core_web_lg replaces en_core_web_sm (fewer missed entities).
+SPACY_MODEL = "en_core_web_lg"
 
 
 def map_label(spacy_label: str | None) -> str:

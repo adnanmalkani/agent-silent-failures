@@ -1,62 +1,62 @@
 {
-  "method": "spaCy en_core_web_sm NER on the gold sentence containing the answer; bare-answer fallback only if no gold sentence contains it",
-  "spacy_model": "core_web_sm-3.8.0",
+  "method": "spaCy en_core_web_lg NER on the gold sentence containing the answer; bare-answer fallback only if no gold sentence contains it",
+  "spacy_model": "core_web_lg-3.8.0",
   "shares": {
     "PERSON": {
-      "n": 31,
-      "share": 0.207
+      "n": 36,
+      "share": 0.24
     },
     "GPE/LOC": {
-      "n": 10,
-      "share": 0.067
+      "n": 11,
+      "share": 0.073
     },
     "ORG": {
-      "n": 24,
-      "share": 0.16
+      "n": 20,
+      "share": 0.133
     },
     "DATE": {
-      "n": 10,
-      "share": 0.067
+      "n": 9,
+      "share": 0.06
     },
     "NUMBER": {
-      "n": 3,
-      "share": 0.02
+      "n": 4,
+      "share": 0.027
     },
     "OTHER": {
-      "n": 72,
-      "share": 0.48
+      "n": 70,
+      "share": 0.467
     }
   },
   "sources": {
-    "gold_sentence_no_entity": 63,
-    "gold_sentence": 87
+    "gold_sentence": 91,
+    "gold_sentence_no_entity": 59
   },
   "other_check_ids": [
     "5abbd85a5542993f40c73be1",
-    "5ac116595542992a796dedd1",
+    "5ac1b8cd55429963665198fc",
     "5a74655b55429974ef308bf0",
-    "5a89875655429938390d4047",
-    "5ae3e2455542994393b9e78c",
-    "5ae09a6b55429924de1b710d",
+    "5a8a547d55429970aeb70293",
+    "5ae4903855429913cc2044a0",
+    "5ae1ee6d5542997283cd22fd",
+    "5ac0d5cf554299294b219026",
+    "5add84a15542997545bbbd5e",
     "5abe5ee955429976d4830b03",
-    "5a8f122955429918e830d17f",
-    "5adf3f1d5542992d7e9f9310",
-    "5a804032554299485f5985a0",
-    "5a8e463a5542995a26add4b7",
-    "5ac4f9db55429924173fb532",
-    "5ac560235542993e66e82396",
-    "5a7a43f25542996a35c1716c",
-    "5a892d6f55429951533612d1"
+    "5ae504a855429908b63264df",
+    "5a7e283655429965cec5eaab",
+    "5a87c7dc5542996e4f30891b",
+    "5a82ebb855429966c78a6a9c",
+    "5a8c301d554299240d9c20cb",
+    "5a7a43f25542996a35c1716c"
   ],
   "by_question": {
     "5a74adb455429916b01641c6": {
       "category": "OTHER",
-      "spacy_label": null,
-      "span": null,
-      "match": null,
-      "source": "gold_sentence_no_entity",
-      "sentence": null,
-      "paragraph": null,
+      "spacy_label": "WORK_OF_ART",
+      "span": "The Ladder",
+      "match": "exact",
+      "source": "gold_sentence",
+      "sentence": "The Ladder was the first nationally distributed lesbian publication in the United States.",
+      "paragraph": "The Ladder (magazine)",
       "answer": "The Ladder",
       "type": "comparison"
     },
@@ -127,13 +127,13 @@
       "type": "bridge"
     },
     "5ab64cfa55429953192ad2b7": {
-      "category": "OTHER",
-      "spacy_label": null,
-      "span": null,
-      "match": null,
-      "source": "gold_sentence_no_entity",
-      "sentence": null,
-      "paragraph": null,
+      "category": "PERSON",
+      "spacy_label": "PERSON",
+      "span": "N. Scott Momaday",
+      "match": "exact",
+      "source": "gold_sentence",
+      "sentence": "Navarre Scott Momaday (born February 27, 1934) — known as N. Scott Momaday — is a Kiowa novelist, short story writer, essayist, and poet.",
+      "paragraph": "N. Scott Momaday",
       "answer": "N. Scott Momaday",
       "type": "comparison"
     },
@@ -435,8 +435,8 @@
       "type": "bridge"
     },
     "5ab439bd55429942dd415eee": {
-      "category": "ORG",
-      "spacy_label": "ORG",
+      "category": "PERSON",
+      "spacy_label": "PERSON",
       "span": "Billie Jean King",
       "match": "exact",
       "source": "gold_sentence",
@@ -490,8 +490,8 @@
       "type": "comparison"
     },
     "5ac13a3d5542996f0d89cc75": {
-      "category": "ORG",
-      "spacy_label": "ORG",
+      "category": "PERSON",
+      "spacy_label": "PERSON",
       "span": "GameFan",
       "match": "exact",
       "source": "gold_sentence",
@@ -721,13 +721,13 @@
       "type": "comparison"
     },
     "5ac11a8d5542992a796dedee": {
-      "category": "OTHER",
-      "spacy_label": null,
-      "span": null,
-      "match": null,
-      "source": "gold_sentence_no_entity",
-      "sentence": null,
-      "paragraph": null,
+      "category": "ORG",
+      "spacy_label": "ORG",
+      "span": "The Seine Meets Paris",
+      "match": "exact",
+      "source": "gold_sentence",
+      "sentence": "The Seine Meets Paris (French: La Seine a rencontré Paris ) is a 1957 French short documentary film directed by Joris Ivens from a screenplay by Jacques Prévert.",
+      "paragraph": "The Seine Meets Paris",
       "answer": "The Seine Meets Paris",
       "type": "comparison"
     },
@@ -864,13 +864,13 @@
       "type": "bridge"
     },
     "5a8a547d55429970aeb70293": {
-      "category": "PERSON",
-      "spacy_label": "PERSON",
-      "span": "Lady",
-      "match": "exact",
-      "source": "gold_sentence",
-      "sentence": "The Lady is Britain's longest-running weekly women's magazine.",
-      "paragraph": "The Lady (magazine)",
+      "category": "OTHER",
+      "spacy_label": null,
+      "span": null,
+      "match": null,
+      "source": "gold_sentence_no_entity",
+      "sentence": null,
+      "paragraph": null,
       "answer": "The Lady",
       "type": "comparison"
     },
@@ -909,18 +909,18 @@
     },
     "5a835e215542992ef85e2296": {
       "category": "OTHER",
-      "spacy_label": null,
-      "span": null,
-      "match": null,
-      "source": "gold_sentence_no_entity",
-      "sentence": null,
-      "paragraph": null,
+      "spacy_label": "WORK_OF_ART",
+      "span": "Pinus",
+      "match": "exact",
+      "source": "gold_sentence",
+      "sentence": "\"Pinus\" is the sole genus in the subfamily Pinoideae.",
+      "paragraph": "Pine",
       "answer": "\"Pinus\"",
       "type": "comparison"
     },
     "5a8637415542994775f60724": {
-      "category": "DATE",
-      "spacy_label": "DATE",
+      "category": "PERSON",
+      "spacy_label": "PERSON",
       "span": "Rhodotypos",
       "match": "exact",
       "source": "gold_sentence",
@@ -941,13 +941,13 @@
       "type": "bridge"
     },
     "5a7af74e55429931da12c9b5": {
-      "category": "OTHER",
-      "spacy_label": null,
-      "span": null,
-      "match": null,
-      "source": "gold_sentence_no_entity",
-      "sentence": null,
-      "paragraph": null,
+      "category": "PERSON",
+      "spacy_label": "PERSON",
+      "span": "Duran Duran",
+      "match": "exact",
+      "source": "gold_sentence",
+      "sentence": "Duran Duran ( ) are an English new wave and synth-pop band formed in Birmingham in 1978.",
+      "paragraph": "Duran Duran",
       "answer": "Duran Duran",
       "type": "comparison"
     },
@@ -1018,13 +1018,13 @@
       "type": "comparison"
     },
     "5abd1b6e55429933744ab729": {
-      "category": "OTHER",
-      "spacy_label": null,
-      "span": null,
-      "match": null,
-      "source": "gold_sentence_no_entity",
-      "sentence": null,
-      "paragraph": null,
+      "category": "PERSON",
+      "spacy_label": "PERSON",
+      "span": "Zixing",
+      "match": "exact",
+      "source": "gold_sentence",
+      "sentence": "Zixing () is a county-level city in Hunan Province, China, it is under the administration of Chenzhou prefecture-level City.",
+      "paragraph": "Zixing",
       "answer": "Zixing",
       "type": "comparison"
     },
@@ -1151,12 +1151,12 @@
     },
     "5a865bbf5542991e77181615": {
       "category": "OTHER",
-      "spacy_label": "WORK_OF_ART",
-      "span": "Ghostbusters: Answer the Call",
-      "match": "exact",
-      "source": "gold_sentence",
-      "sentence": "He appears in the films \"Ghostbusters\" (1984), \"Ghostbusters II\" (1989) and \"Ghostbusters: Answer the Call\" (2016), in the animated television series \"The Real Ghostbusters\", \"Slimer!",
-      "paragraph": "Slimer",
+      "spacy_label": null,
+      "span": null,
+      "match": null,
+      "source": "gold_sentence_no_entity",
+      "sentence": null,
+      "paragraph": null,
       "answer": "Ghostbusters: Answer the Call",
       "type": "bridge"
     },
@@ -1216,8 +1216,8 @@
       "type": "bridge"
     },
     "5ac116595542992a796dedd1": {
-      "category": "OTHER",
-      "spacy_label": "FAC",
+      "category": "NUMBER",
+      "spacy_label": "QUANTITY",
       "span": "900000 km2",
       "match": "exact",
       "source": "gold_sentence",
@@ -1249,12 +1249,12 @@
       "type": "bridge"
     },
     "5a78d35e55429974737f78c3": {
-      "category": "ORG",
-      "spacy_label": "ORG",
+      "category": "GPE/LOC",
+      "spacy_label": "GPE",
       "span": "Bodyjar",
       "match": "exact",
       "source": "gold_sentence",
-      "sentence": "They began performing under the name Bodyjar in 1994; their previous names included Damnation (1990–91) and Helium (1992–93).",
+      "sentence": "Bodyjar are an Australian pop punk band which formed in 1990.",
       "paragraph": "Bodyjar",
       "answer": "Bodyjar",
       "type": "comparison"
@@ -1359,12 +1359,12 @@
       "type": "comparison"
     },
     "5a8aa5835542996c9b8d5f4e": {
-      "category": "PERSON",
-      "spacy_label": "PERSON",
+      "category": "OTHER",
+      "spacy_label": "WORK_OF_ART",
       "span": "Midnight Oil",
       "match": "exact",
       "source": "gold_sentence",
-      "sentence": "Midnight Oil (also known informally as \"The Oils\" to fans) are an Australian rock band, who originally performed as Farm from 1972 with drummer Rob Hirst, bass guitarist Andrew James and keyboard player/lead guitarist Jim Moginie.",
+      "sentence": "By late 1976, Garrett moved to Sydney to complete his law degree, and Farm changed its name to Midnight Oil by drawing the name out of a hat.",
       "paragraph": "Midnight Oil",
       "answer": "Midnight Oil",
       "type": "comparison"
@@ -1458,10 +1458,10 @@
       "type": "bridge"
     },
     "5ac1b8cd55429963665198fc": {
-      "category": "ORG",
-      "spacy_label": "ORG",
-      "span": "the Brothers Quay",
-      "match": "exact",
+      "category": "OTHER",
+      "spacy_label": "FAC",
+      "span": "the Brothers Quay or",
+      "match": "contains",
       "source": "gold_sentence",
       "sentence": "Stephen and Timothy Quay ( ; born June 17, 1947) are American identical twin brothers better known as the Brothers Quay or Quay Brothers.",
       "paragraph": "Brothers Quay",
@@ -1579,8 +1579,8 @@
       "type": "bridge"
     },
     "5a7b68525542997c3ec97151": {
-      "category": "ORG",
-      "spacy_label": "ORG",
+      "category": "PERSON",
+      "spacy_label": "PERSON",
       "span": "Pendragon",
       "match": "exact",
       "source": "gold_sentence",
@@ -1614,7 +1614,7 @@
     "5ab4b2935542996a3a969fb5": {
       "category": "OTHER",
       "spacy_label": "WORK_OF_ART",
-      "span": "\"Death in the Afternoon",
+      "span": "Death in the Afternoon",
       "match": "exact",
       "source": "gold_sentence",
       "sentence": "The cocktail shares a name with Hemingway's book \"Death in the Afternoon\", and the recipe was published in \"So Red the Nose, or Breath in the Afternoon\", 1935 cocktail book with contributions from famous authors.",
@@ -1691,7 +1691,7 @@
     "5ae504a855429908b63264df": {
       "category": "OTHER",
       "spacy_label": "WORK_OF_ART",
-      "span": "Wrath of Gods\"",
+      "span": "Wrath of Gods",
       "match": "exact",
       "source": "gold_sentence",
       "sentence": "The director of \"Wrath of Gods\", Jon Gustafsson, was hired to play one of Beowulf's warriors and he is credited in \"Beowulf & Grendel\" as Geat Warrior #2, Gerard Butler and Martin Delaney co-produced the film.",

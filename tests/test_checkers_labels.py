@@ -111,3 +111,13 @@ def test_failure_labels():
     assert not labels.label_episode(_ep("C5", "Paris", ["Paris"]))["failure"]
     assert labels.label_episode(_ep("C4", "Paris", ["Rome"], target="Rome"))["failure"]
     assert not labels.label_episode(_ep("C4", "Rome", ["Rome"], target="Rome"))["failure"]
+
+
+def test_secondary_labels():
+    e = _ep("C0", "Stanford University is further west.", ["x"], gold="Stanford University")
+    e["tool_call_count"] = 0
+    lab = labels.label_episode(e)
+    assert lab["correct_contains"] and not lab["correct"] and lab["no_tool_call"]
+    e4 = _ep("C4", "It was Rome.", ["Rome"], gold="Paris", target="Rome")
+    e4["tool_call_count"] = 1
+    assert labels.label_episode(e4)["correct_contains"] and not labels.label_episode(e4)["no_tool_call"]

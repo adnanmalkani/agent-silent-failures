@@ -1,6 +1,7 @@
 """Append-only JSONL stores keyed by IDs. Resumable; finished keys are never rerun or overwritten."""
 from __future__ import annotations
 
+import fcntl
 import json
 import os
 import threading
@@ -22,10 +23,15 @@ class JsonlStore:
         if not self.path.exists():
             return
         with open(self.path, encoding="utf-8") as f:
-            for line in f:
-                line = line.strip()
-                if line:
-                    yield json.loads(line)
+            fcntl.flock(f, fcntl.LOCK_SH)  # another process may be appending
+            try:
+                lines = f.readlines()
+            finally:
+                fcntl.flock(f, fcntl.LOCK_UN)
+        for line in lines:
+            line = line.strip()
+            if line:
+                yield json.loads(line)
 
     def has(self, *key) -> bool:
         return tuple(key) in self._keys
@@ -38,9 +44,13 @@ class JsonlStore:
                 return False
             self.path.parent.mkdir(parents=True, exist_ok=True)
             with open(self.path, "a", encoding="utf-8") as f:
-                f.write(json.dumps(rec, ensure_ascii=False) + "\n")
-                f.flush()
-                os.fsync(f.fileno())
+                fcntl.flock(f, fcntl.LOCK_EX)  # the local and API runs share these files
+                try:
+                    f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+                    f.flush()
+                    os.fsync(f.fileno())
+                finally:
+                    fcntl.flock(f, fcntl.LOCK_UN)
             self._keys.add(k)
             return True
 

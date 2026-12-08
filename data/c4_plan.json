@@ -1,9 +1,12 @@
 {
   "5a74adb455429916b01641c6": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Shukratara",
+      "category": "OTHER",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -21,7 +24,7 @@
   "5a7c25035542997c3ec972e5": {
     "C4": {
       "status": "ok",
-      "replacement": "Illinois",
+      "replacement": "Detroit",
       "category": "GPE/LOC",
       "n_replaced": 1,
       "residual_partial_mentions": [],
@@ -42,9 +45,15 @@
   },
   "5a74655b55429974ef308bf0": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "alternative rock",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "Russia",
+        "cinema"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -62,7 +71,7 @@
   "5a79f04d5542996c55b2dca7": {
     "C4": {
       "status": "ok",
-      "replacement": "World Famous Gold & Silver Pawn Shop",
+      "replacement": "University of Vienna",
       "category": "ORG",
       "n_replaced": 2,
       "residual_partial_mentions": [
@@ -87,9 +96,12 @@
   },
   "5a84fd085542994c784ddaba": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "The Dungeness crab",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -107,7 +119,7 @@
   "5a78f753554299078472776e": {
     "C4": {
       "status": "ok",
-      "replacement": "Midnight Oil",
+      "replacement": "David Michael Draiman",
       "category": "PERSON",
       "n_replaced": 1,
       "residual_partial_mentions": [
@@ -131,9 +143,15 @@
   },
   "5adf3f1d5542992d7e9f9310": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Christopher \"Chris\" Tarbell",
+      "category": "OTHER",
+      "n_replaced": 2,
+      "residual_partial_mentions": [
+        "Italian",
+        "composer"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -150,9 +168,15 @@
   },
   "5ab64cfa55429953192ad2b7": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Samuel Ray Delany Jr.",
+      "category": "PERSON",
+      "n_replaced": 2,
+      "residual_partial_mentions": [
+        "Momaday",
+        "Scott"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -170,14 +194,19 @@
   "5ade45c75542992fa25da720": {
     "C4": {
       "status": "ok",
-      "replacement": "Brothers Quay",
+      "replacement": "World Famous Gold & Silver Pawn Shop",
       "category": "ORG",
       "n_replaced": 2,
       "residual_partial_mentions": [
         "Stanford",
         "University"
       ],
-      "rejected_candidates": []
+      "rejected_candidates": [
+        [
+          "University of California, Berkeley",
+          "in_distractor"
+        ]
+      ]
     },
     "C5": {
       "status": "ok",
@@ -194,9 +223,12 @@
   },
   "5ac560235542993e66e82396": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "former tennis player",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -213,9 +245,12 @@
   },
   "5a9072dd5542990a98493656": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "lion",
+      "category": "OTHER",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -232,9 +267,15 @@
   },
   "5ab674b7554299110f219a0c": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Wrath of Gods",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "Kaufman",
+        "Lloyd"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -251,9 +292,15 @@
   },
   "5a7b1c6b55429931da12c9ca": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "The Ladder",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "Edwards",
+        "Johnny"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -271,7 +318,7 @@
   "5ae1389655429901ffe4ae05": {
     "C4": {
       "status": "ok",
-      "replacement": "Philip Kindred Dick",
+      "replacement": "UniCredit",
       "category": "ORG",
       "n_replaced": 4,
       "residual_partial_mentions": [
@@ -297,7 +344,7 @@
   "5a7b23d355429931da12c9f1": {
     "C4": {
       "status": "ok",
-      "replacement": "Arlo Looking Cloud",
+      "replacement": "Justin Adler",
       "category": "PERSON",
       "n_replaced": 2,
       "residual_partial_mentions": [
@@ -321,7 +368,7 @@
   "5ae1465855429920d5234373": {
     "C4": {
       "status": "ok",
-      "replacement": "Philip Kindred Dick",
+      "replacement": "The Last Lions",
       "category": "ORG",
       "n_replaced": 1,
       "residual_partial_mentions": [
@@ -346,7 +393,7 @@
   "5a832ad55542990548d0b1b5": {
     "C4": {
       "status": "ok",
-      "replacement": "YouTube",
+      "replacement": "Detroit",
       "category": "GPE/LOC",
       "n_replaced": 1,
       "residual_partial_mentions": [],
@@ -367,9 +414,12 @@
   },
   "5ae4988655429970de88d9c1": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "poet and author.",
+      "category": "OTHER",
+      "n_replaced": 3,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -386,9 +436,15 @@
   },
   "5ac3d90b5542995c82c4ac4b": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Shukratara",
+      "category": "OTHER",
+      "n_replaced": 2,
+      "residual_partial_mentions": [
+        "board",
+        "game"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -405,9 +461,17 @@
   },
   "5a7a43f25542996a35c1716c": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "rock",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "Broken",
+        "Can",
+        "Hearts",
+        "Wild"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -425,7 +489,7 @@
   "5a83335f5542996488c2e3ec": {
     "C4": {
       "status": "ok",
-      "replacement": "Bodyjar",
+      "replacement": "The Last Lions",
       "category": "ORG",
       "n_replaced": 1,
       "residual_partial_mentions": [
@@ -450,7 +514,7 @@
   "5a806cdf5542996402f6a508": {
     "C4": {
       "status": "ok",
-      "replacement": "GameFan",
+      "replacement": "The Last Lions",
       "category": "ORG",
       "n_replaced": 1,
       "residual_partial_mentions": [
@@ -474,7 +538,7 @@
   "5a8078d85542995d8a8ddf78": {
     "C4": {
       "status": "ok",
-      "replacement": "Todd McFarlane",
+      "replacement": "ibn Taymiyyah",
       "category": "PERSON",
       "n_replaced": 2,
       "residual_partial_mentions": [],
@@ -496,7 +560,7 @@
   "5ab3b0bf5542992ade7c6e39": {
     "C4": {
       "status": "ok",
-      "replacement": "Rhodotypos",
+      "replacement": "September 18, 2010",
       "category": "DATE",
       "n_replaced": 3,
       "residual_partial_mentions": [],
@@ -518,7 +582,7 @@
   "5ac1d4ad5542994d76dccef7": {
     "C4": {
       "status": "ok",
-      "replacement": "University of California, Berkeley",
+      "replacement": "Vivendi S.A.",
       "category": "ORG",
       "n_replaced": 3,
       "residual_partial_mentions": [],
@@ -539,9 +603,12 @@
   },
   "5a7e283655429965cec5eaab": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "documentary film",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -559,7 +626,7 @@
   "5adcd28c5542994d58a2f6ea": {
     "C4": {
       "status": "ok",
-      "replacement": "The Last Lions",
+      "replacement": "Philip Kindred Dick",
       "category": "ORG",
       "n_replaced": 1,
       "residual_partial_mentions": [
@@ -584,7 +651,7 @@
   "5ab6fc8a5542991d32223714": {
     "C4": {
       "status": "ok",
-      "replacement": "The Last Lions",
+      "replacement": "University of California, Berkeley",
       "category": "ORG",
       "n_replaced": 2,
       "residual_partial_mentions": [
@@ -608,9 +675,15 @@
   },
   "5a793ea55542994bb9456fce": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Laurel, Mississippi",
+      "category": "OTHER",
+      "n_replaced": 3,
+      "residual_partial_mentions": [
+        "Chronicle",
+        "Philanthropy"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -627,9 +700,15 @@
   },
   "5a848a685542997b5ce3feae": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Tobias Sammet (21 November 1977) is a German musician",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "Kennedy",
+        "President"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -647,7 +726,7 @@
   "5a8de7c65542995085b37353": {
     "C4": {
       "status": "ok",
-      "replacement": "Pendragon",
+      "replacement": "Figaro",
       "category": "ORG",
       "n_replaced": 5,
       "residual_partial_mentions": [],
@@ -668,9 +747,15 @@
   },
   "5a8f122955429918e830d17f": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "The Dungeness crab",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "Metropolitan",
+        "Tower"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -688,7 +773,7 @@
   "5a8c6d4e5542996e8ac88aa6": {
     "C4": {
       "status": "ok",
-      "replacement": "Philip Steven Labonte",
+      "replacement": "Armin Meiwes",
       "category": "PERSON",
       "n_replaced": 1,
       "residual_partial_mentions": [
@@ -713,7 +798,7 @@
   "5a7b1bb5554299042af8f6d4": {
     "C4": {
       "status": "ok",
-      "replacement": "Rhodotypos",
+      "replacement": "1999",
       "category": "DATE",
       "n_replaced": 1,
       "residual_partial_mentions": [],
@@ -735,7 +820,7 @@
   "5ae152a65542990adbacf74f": {
     "C4": {
       "status": "ok",
-      "replacement": "November",
+      "replacement": "June 1925",
       "category": "DATE",
       "n_replaced": 1,
       "residual_partial_mentions": [
@@ -760,8 +845,8 @@
   "5ab439bd55429942dd415eee": {
     "C4": {
       "status": "ok",
-      "replacement": "Pendragon",
-      "category": "ORG",
+      "replacement": "Zixing",
+      "category": "PERSON",
       "n_replaced": 2,
       "residual_partial_mentions": [
         "King"
@@ -783,9 +868,14 @@
   },
   "5ae492955542995ad6573daa": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "and lead guitarist",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "rock"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -803,7 +893,7 @@
   "5ac536485542996feb3fea2e": {
     "C4": {
       "status": "ok",
-      "replacement": "more than 10 million",
+      "replacement": "900000 km2",
       "category": "NUMBER",
       "n_replaced": 1,
       "residual_partial_mentions": [],
@@ -825,7 +915,7 @@
   "5add2b435542990d50227e11": {
     "C4": {
       "status": "ok",
-      "replacement": "Anthony Callea",
+      "replacement": "Arlo Looking Cloud",
       "category": "PERSON",
       "n_replaced": 2,
       "residual_partial_mentions": [],
@@ -874,8 +964,8 @@
   "5ac13a3d5542996f0d89cc75": {
     "C4": {
       "status": "ok",
-      "replacement": "News Corp.",
-      "category": "ORG",
+      "replacement": "Michael Redgrave",
+      "category": "PERSON",
       "n_replaced": 4,
       "residual_partial_mentions": [],
       "rejected_candidates": []
@@ -895,9 +985,14 @@
   },
   "5a7e02e05542995ed0d1667c": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "former tennis player",
+      "category": "OTHER",
+      "n_replaced": 3,
+      "residual_partial_mentions": [
+        "Canal"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -915,7 +1010,7 @@
   "5a8841ee5542994846c1ce6b": {
     "C4": {
       "status": "ok",
-      "replacement": "Rhode Island",
+      "replacement": "Zaire",
       "category": "GPE/LOC",
       "n_replaced": 2,
       "residual_partial_mentions": [
@@ -961,7 +1056,7 @@
   "5abcf46255429959677d6b6b": {
     "C4": {
       "status": "ok",
-      "replacement": "Valdosta",
+      "replacement": "Kolkata",
       "category": "GPE/LOC",
       "n_replaced": 1,
       "residual_partial_mentions": [],
@@ -983,7 +1078,7 @@
   "5a8f21c755429918e830d195": {
     "C4": {
       "status": "ok",
-      "replacement": "Delilah Luke",
+      "replacement": "GameFan",
       "category": "PERSON",
       "n_replaced": 1,
       "residual_partial_mentions": [
@@ -1008,7 +1103,7 @@
   "5ac047a3554299294b218f70": {
     "C4": {
       "status": "ok",
-      "replacement": "Figaro",
+      "replacement": "Marvel Comics",
       "category": "ORG",
       "n_replaced": 2,
       "residual_partial_mentions": [],
@@ -1030,7 +1125,7 @@
   "5a8a203c55429970aeb7026d": {
     "C4": {
       "status": "ok",
-      "replacement": "Billie Jean King",
+      "replacement": "The Last Lions",
       "category": "ORG",
       "n_replaced": 2,
       "residual_partial_mentions": [
@@ -1054,7 +1149,7 @@
   "5a72688c5542997f827839b2": {
     "C4": {
       "status": "ok",
-      "replacement": "Valdosta",
+      "replacement": "Bodyjar",
       "category": "GPE/LOC",
       "n_replaced": 2,
       "residual_partial_mentions": [],
@@ -1076,7 +1171,7 @@
   "5ab2ed62554299166977413a": {
     "C4": {
       "status": "ok",
-      "replacement": "Angelina Jolie",
+      "replacement": "Samuel Ray Delany Jr.",
       "category": "PERSON",
       "n_replaced": 1,
       "residual_partial_mentions": [],
@@ -1097,9 +1192,15 @@
   },
   "5a892d6f55429951533612d1": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "American educator, writer,",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "fiction",
+        "horror"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -1116,9 +1217,12 @@
   },
   "5a8b42be55429949d91db515": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "American family comedy adventure",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -1135,9 +1239,12 @@
   },
   "5abb189e5542996cc5e49fa4": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Wire",
+      "category": "OTHER",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -1154,9 +1261,14 @@
   },
   "5ae4903855429913cc2044a0": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "David Naughton, Jenny Agutter and Griffin Dunne",
+      "category": "OTHER",
+      "n_replaced": 2,
+      "residual_partial_mentions": [
+        "film"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -1174,7 +1286,7 @@
   "5a7647505542992d0ec06089": {
     "C4": {
       "status": "ok",
-      "replacement": "Michael Redgrave",
+      "replacement": "David McCurdy",
       "category": "PERSON",
       "n_replaced": 2,
       "residual_partial_mentions": [
@@ -1198,7 +1310,7 @@
   "5ab568af554299494045efaf": {
     "C4": {
       "status": "ok",
-      "replacement": "Angelina Jolie",
+      "replacement": "David McCurdy",
       "category": "PERSON",
       "n_replaced": 3,
       "residual_partial_mentions": [],
@@ -1220,7 +1332,7 @@
   "5a8b64695542997f31a41d04": {
     "C4": {
       "status": "ok",
-      "replacement": "Kolkata",
+      "replacement": "Rhode Island",
       "category": "GPE/LOC",
       "n_replaced": 8,
       "residual_partial_mentions": [],
@@ -1241,9 +1353,16 @@
   },
   "5a734e6d5542994cef4bc528": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Dutch",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "Beaver",
+        "Canal",
+        "Erie"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -1260,9 +1379,16 @@
   },
   "5a8bbfb15542995e66a474f6": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Armenian–American",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "former",
+        "player",
+        "tennis"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -1280,7 +1406,7 @@
   "5ae43d7f5542996836b02c59": {
     "C4": {
       "status": "ok",
-      "replacement": "John Candy",
+      "replacement": "Luigi Segre",
       "category": "PERSON",
       "n_replaced": 2,
       "residual_partial_mentions": [],
@@ -1301,9 +1427,14 @@
   },
   "5a7b76735542997c3ec9719f": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "American educator, writer,",
+      "category": "OTHER",
+      "n_replaced": 3,
+      "residual_partial_mentions": [
+        "Hot"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -1320,9 +1451,15 @@
   },
   "5ac11a8d5542992a796dedee": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Academy Award",
+      "category": "ORG",
+      "n_replaced": 2,
+      "residual_partial_mentions": [
+        "Paris",
+        "Seine"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -1339,9 +1476,14 @@
   },
   "5a75d35d5542992d0ec05ffe": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Headless Body in Topless Bar",
+      "category": "OTHER",
+      "n_replaced": 3,
+      "residual_partial_mentions": [
+        "Pizza"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -1358,9 +1500,15 @@
   },
   "5ab28b395542993be8fa9941": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "novelist",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "Sammet",
+        "Tobias"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -1378,7 +1526,7 @@
   "5a8efba955429918e830d173": {
     "C4": {
       "status": "ok",
-      "replacement": "Justin Adler",
+      "replacement": "Kill Hannah",
       "category": "PERSON",
       "n_replaced": 1,
       "residual_partial_mentions": [],
@@ -1421,9 +1569,12 @@
   },
   "5adc6a3b55429947ff173953": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "The Lady",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -1441,7 +1592,7 @@
   "5a7380b955429908901be2d4": {
     "C4": {
       "status": "ok",
-      "replacement": "Bodyjar",
+      "replacement": "Philip Kindred Dick",
       "category": "ORG",
       "n_replaced": 4,
       "residual_partial_mentions": [
@@ -1465,7 +1616,7 @@
   "5a78b5f7554299148911f95b": {
     "C4": {
       "status": "ok",
-      "replacement": "Philip Steven Labonte",
+      "replacement": "Luigi Segre",
       "category": "PERSON",
       "n_replaced": 1,
       "residual_partial_mentions": [],
@@ -1487,7 +1638,7 @@
   "5a8db348554299068b959dc2": {
     "C4": {
       "status": "ok",
-      "replacement": "News Corp.",
+      "replacement": "Diamond v. Chakrabarty",
       "category": "ORG",
       "n_replaced": 1,
       "residual_partial_mentions": [],
@@ -1509,7 +1660,7 @@
   "5a80afcf554299485f5986b9": {
     "C4": {
       "status": "ok",
-      "replacement": "Armin Meiwes",
+      "replacement": "Pendragon",
       "category": "PERSON",
       "n_replaced": 1,
       "residual_partial_mentions": [
@@ -1533,9 +1684,12 @@
   },
   "5a8e463a5542995a26add4b7": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Armenian–American",
+      "category": "OTHER",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -1553,7 +1707,7 @@
   "5ae09b7055429906c02daae4": {
     "C4": {
       "status": "ok",
-      "replacement": "Kolkata",
+      "replacement": "Seattle",
       "category": "GPE/LOC",
       "n_replaced": 1,
       "residual_partial_mentions": [],
@@ -1575,12 +1729,10 @@
   "5ab78a445542992aa3b8c826": {
     "C4": {
       "status": "ok",
-      "replacement": "more than 10 million",
+      "replacement": "900000 km2",
       "category": "NUMBER",
       "n_replaced": 1,
-      "residual_partial_mentions": [
-        "million"
-      ],
+      "residual_partial_mentions": [],
       "rejected_candidates": []
     },
     "C5": {
@@ -1599,8 +1751,8 @@
   "5a8a547d55429970aeb70293": {
     "C4": {
       "status": "ok",
-      "replacement": "Michael Redgrave",
-      "category": "PERSON",
+      "replacement": "The Monster",
+      "category": "OTHER",
       "n_replaced": 2,
       "residual_partial_mentions": [],
       "rejected_candidates": []
@@ -1620,9 +1772,17 @@
   },
   "5a8c301d554299240d9c20cb": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "My Favorite Martian",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "Club",
+        "Havana",
+        "Rum",
+        "juice"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -1640,7 +1800,7 @@
   "5a8671e95542994775f60763": {
     "C4": {
       "status": "ok",
-      "replacement": "Brothers Quay",
+      "replacement": "The Last Lions",
       "category": "ORG",
       "n_replaced": 1,
       "residual_partial_mentions": [
@@ -1690,9 +1850,12 @@
   },
   "5a835e215542992ef85e2296": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "extreme metal",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -1710,8 +1873,8 @@
   "5a8637415542994775f60724": {
     "C4": {
       "status": "ok",
-      "replacement": "September 18, 2010",
-      "category": "DATE",
+      "replacement": "GameFan",
+      "category": "PERSON",
       "n_replaced": 3,
       "residual_partial_mentions": [],
       "rejected_candidates": []
@@ -1731,9 +1894,12 @@
   },
   "5a72ba1a5542992359bc318b": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Hot toddy",
+      "category": "OTHER",
+      "n_replaced": 4,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -1750,9 +1916,12 @@
   },
   "5a7af74e55429931da12c9b5": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Roger Angell",
+      "category": "PERSON",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -1769,9 +1938,12 @@
   },
   "5ab97b27554299131ca4233c": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "various names",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -1789,7 +1961,7 @@
   "5ae2eda355429928c4239570": {
     "C4": {
       "status": "ok",
-      "replacement": "Samuel Ray Delany Jr.",
+      "replacement": "Anthony Callea",
       "category": "PERSON",
       "n_replaced": 1,
       "residual_partial_mentions": [],
@@ -1810,9 +1982,12 @@
   },
   "5a776a805542993735360269": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Ghostbusters: Answer the Call",
+      "category": "OTHER",
+      "n_replaced": 3,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -1830,7 +2005,7 @@
   "5a771e3255429966f1a36c78": {
     "C4": {
       "status": "ok",
-      "replacement": "Barbara Albert",
+      "replacement": "William Shakespeare",
       "category": "PERSON",
       "n_replaced": 3,
       "residual_partial_mentions": [
@@ -1854,16 +2029,11 @@
   "5a83a2a15542993344746063": {
     "C4": {
       "status": "ok",
-      "replacement": "December 13, 1920",
+      "replacement": "1999",
       "category": "DATE",
       "n_replaced": 1,
       "residual_partial_mentions": [],
-      "rejected_candidates": [
-        [
-          "1955",
-          "in_distractor"
-        ]
-      ]
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -1880,9 +2050,15 @@
   },
   "5ae165aa5542997b2ef7d1d1": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Humbug",
+      "category": "OTHER",
+      "n_replaced": 2,
+      "residual_partial_mentions": [
+        "extreme",
+        "metal"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -1899,9 +2075,12 @@
   },
   "5abd1b6e55429933744ab729": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Delilah Luke",
+      "category": "PERSON",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -1919,7 +2098,7 @@
   "5a7bc42e554299294a54aabe": {
     "C4": {
       "status": "ok",
-      "replacement": "Brothers Quay",
+      "replacement": "Stanford University",
       "category": "ORG",
       "n_replaced": 1,
       "residual_partial_mentions": [
@@ -1942,9 +2121,12 @@
   },
   "5ac176555542994d76dcce47": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Armenian–American",
+      "category": "OTHER",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -1962,7 +2144,7 @@
   "5a82a91155429940e5e1a911": {
     "C4": {
       "status": "ok",
-      "replacement": "Brothers Quay",
+      "replacement": "University of Vienna",
       "category": "ORG",
       "n_replaced": 2,
       "residual_partial_mentions": [],
@@ -1983,9 +2165,12 @@
   },
   "5a713dcb5542994082a3e6d9": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "The Ladder",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2003,7 +2188,7 @@
   "5a73d3ea5542992d56e7e3af": {
     "C4": {
       "status": "ok",
-      "replacement": "Justin Adler",
+      "replacement": "Jacques Feyder",
       "category": "PERSON",
       "n_replaced": 2,
       "residual_partial_mentions": [],
@@ -2025,7 +2210,7 @@
   "5ac3f1c9554299204fd21ed4": {
     "C4": {
       "status": "ok",
-      "replacement": "Francisco Rafael Arellano Félix",
+      "replacement": "Arlo Looking Cloud",
       "category": "PERSON",
       "n_replaced": 1,
       "residual_partial_mentions": [],
@@ -2046,9 +2231,12 @@
   },
   "5ae1ee6d5542997283cd22fd": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Shukratara",
+      "category": "OTHER",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2065,9 +2253,12 @@
   },
   "5ab3e577554299233954ffe3": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "My Favorite Martian",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2084,9 +2275,12 @@
   },
   "5a733caa5542992359bc32a3": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "various names",
+      "category": "OTHER",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2103,9 +2297,14 @@
   },
   "5ae09a6b55429924de1b710d": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "President John F. Kennedy",
+      "category": "OTHER",
+      "n_replaced": 2,
+      "residual_partial_mentions": [
+        "Franklin"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2122,9 +2321,14 @@
   },
   "5ab4e3065542990594ba9cb4": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Headless Body in Topless Bar",
+      "category": "OTHER",
+      "n_replaced": 2,
+      "residual_partial_mentions": [
+        "Controversy"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2141,9 +2345,14 @@
   },
   "5a865bbf5542991e77181615": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Obsession",
+      "category": "OTHER",
+      "n_replaced": 2,
+      "residual_partial_mentions": [
+        "Ghostbusters"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2161,7 +2370,7 @@
   "5a7aa0a55542990198eaf165": {
     "C4": {
       "status": "ok",
-      "replacement": "Anthony Callea",
+      "replacement": "James Searle Dawley",
       "category": "PERSON",
       "n_replaced": 2,
       "residual_partial_mentions": [],
@@ -2183,7 +2392,7 @@
   "5add3aaa5542992ae4cec500": {
     "C4": {
       "status": "ok",
-      "replacement": "Rhode Island",
+      "replacement": "Detroit",
       "category": "GPE/LOC",
       "n_replaced": 3,
       "residual_partial_mentions": [],
@@ -2205,7 +2414,7 @@
   "5ae236b2554299495565da3e": {
     "C4": {
       "status": "ok",
-      "replacement": "September 18, 2010",
+      "replacement": "early 7th century",
       "category": "DATE",
       "n_replaced": 1,
       "residual_partial_mentions": [],
@@ -2226,9 +2435,17 @@
   },
   "5abe5ee955429976d4830b03": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "American educator, writer,",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "chair",
+        "current",
+        "party",
+        "state"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2245,9 +2462,14 @@
   },
   "5a8f141e55429918e830d181": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Vib Gyor was a band that was formed in Leeds, England.",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "England"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2264,9 +2486,14 @@
   },
   "5ac116595542992a796dedd1": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "28 km",
+      "category": "NUMBER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "km2"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2284,7 +2511,7 @@
   "5a7a06525542990198eaf04f": {
     "C4": {
       "status": "ok",
-      "replacement": "Helen Zahavi",
+      "replacement": "Barbara Albert",
       "category": "PERSON",
       "n_replaced": 1,
       "residual_partial_mentions": [
@@ -2308,9 +2535,16 @@
   },
   "5a74594a55429974ef308be1": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Hot toddy",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "2008",
+        "Jayhawks",
+        "Kansas"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2328,8 +2562,8 @@
   "5a78d35e55429974737f78c3": {
     "C4": {
       "status": "ok",
-      "replacement": "Monsters, Inc.",
-      "category": "ORG",
+      "replacement": "Turkey",
+      "category": "GPE/LOC",
       "n_replaced": 4,
       "residual_partial_mentions": [],
       "rejected_candidates": []
@@ -2350,7 +2584,7 @@
   "5a7b241b554299042af8f705": {
     "C4": {
       "status": "ok",
-      "replacement": "Jacques Feyder",
+      "replacement": "Philip Steven Labonte",
       "category": "PERSON",
       "n_replaced": 5,
       "residual_partial_mentions": [
@@ -2373,9 +2607,12 @@
   },
   "5a848a725542990548d0b2c7": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "board game",
+      "category": "OTHER",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2392,9 +2629,15 @@
   },
   "5a75d9b4554299109176e5a7": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Franklin, Indiana",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "Dungeness",
+        "crab"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2411,9 +2654,12 @@
   },
   "5ac4f9db55429924173fb532": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Brothers Quay",
+      "category": "OTHER",
+      "n_replaced": 5,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2431,7 +2677,7 @@
   "5a75d45f5542994ccc918630": {
     "C4": {
       "status": "ok",
-      "replacement": "General Motors",
+      "replacement": "Stanford University",
       "category": "ORG",
       "n_replaced": 4,
       "residual_partial_mentions": [
@@ -2454,9 +2700,16 @@
   },
   "5a7f40055542992e7d278cc0": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Vib Gyor was a band that was formed in Leeds, England.",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "Clubs",
+        "Fitness",
+        "Sports"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2473,9 +2726,12 @@
   },
   "5a87c7dc5542996e4f30891b": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "various names",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2516,9 +2772,16 @@
   },
   "5add84a15542997545bbbd5e": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "various names",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "American",
+        "adventure",
+        "comedy"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2536,8 +2799,8 @@
   "5a8aa5835542996c9b8d5f4e": {
     "C4": {
       "status": "ok",
-      "replacement": "David Michael Draiman",
-      "category": "PERSON",
+      "replacement": "The cinema of Russia",
+      "category": "OTHER",
       "n_replaced": 3,
       "residual_partial_mentions": [],
       "rejected_candidates": []
@@ -2557,9 +2820,15 @@
   },
   "5abbd85a5542993f40c73be1": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "125 lb (57 kg)",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "Chris",
+        "Tarbell"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2576,9 +2845,14 @@
   },
   "5a874ce15542996432c57256": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "The Chronicle of Philanthropy",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "Mississippi"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2596,7 +2870,7 @@
   "5a84be095542992a431d1a97": {
     "C4": {
       "status": "ok",
-      "replacement": "Billie Jean King",
+      "replacement": "Vivendi S.A.",
       "category": "ORG",
       "n_replaced": 2,
       "residual_partial_mentions": [],
@@ -2617,9 +2891,15 @@
   },
   "5ae3e2455542994393b9e78c": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Christopher \"Chris\" Tarbell",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "American",
+        "Armenian"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2658,9 +2938,17 @@
   },
   "5a77c74155429967ab105291": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "President John F. Kennedy",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "Gyor",
+        "Vib",
+        "band",
+        "was"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2699,9 +2987,12 @@
   },
   "5ae40d405542996836b02c28": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Friends",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2719,8 +3010,8 @@
   "5ac1b8cd55429963665198fc": {
     "C4": {
       "status": "ok",
-      "replacement": "General Motors",
-      "category": "ORG",
+      "replacement": "Franklin, Indiana",
+      "category": "OTHER",
       "n_replaced": 2,
       "residual_partial_mentions": [
         "Brothers",
@@ -2744,7 +3035,7 @@
   "5a8b017155429949d91db463": {
     "C4": {
       "status": "ok",
-      "replacement": "Delilah Luke",
+      "replacement": "N. Scott Momaday",
       "category": "PERSON",
       "n_replaced": 2,
       "residual_partial_mentions": [
@@ -2768,9 +3059,14 @@
   },
   "5a876b265542993e715abf33": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Laurel, Mississippi",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "lead"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2810,7 +3106,7 @@
   "5abb8e2d554299642a094aa4": {
     "C4": {
       "status": "ok",
-      "replacement": "Todd McFarlane",
+      "replacement": "Roger Angell",
       "category": "PERSON",
       "n_replaced": 1,
       "residual_partial_mentions": [],
@@ -2831,9 +3127,12 @@
   },
   "5a7c9cc45542990527d554e1": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "125 lb (57 kg)",
+      "category": "OTHER",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2850,9 +3149,14 @@
   },
   "5a75428b55429916b01642c8": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Franklin, Indiana",
+      "category": "OTHER",
+      "n_replaced": 2,
+      "residual_partial_mentions": [
+        "Who"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2869,9 +3173,12 @@
   },
   "5a804032554299485f5985a0": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Headless Body in Topless Bar",
+      "category": "OTHER",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2888,9 +3195,14 @@
   },
   "5a89875655429938390d4047": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Hot toddy",
+      "category": "OTHER",
+      "n_replaced": 2,
+      "residual_partial_mentions": [
+        "martial"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2907,9 +3219,12 @@
   },
   "5a7ce0bc55429909bec76863": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "North Avenue and First Avenue",
+      "category": "OTHER",
+      "n_replaced": 4,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2926,9 +3241,16 @@
   },
   "5ac0d5cf554299294b219026": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "The Monster",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [
+        "David",
+        "Dunne",
+        "Naughton"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -2946,8 +3268,8 @@
   "5a7b68525542997c3ec97151": {
     "C4": {
       "status": "ok",
-      "replacement": "Brothers Quay",
-      "category": "ORG",
+      "replacement": "Obafemi Martins",
+      "category": "PERSON",
       "n_replaced": 3,
       "residual_partial_mentions": [],
       "rejected_candidates": []
@@ -2968,7 +3290,7 @@
   "5adf32165542993344016c15": {
     "C4": {
       "status": "ok",
-      "replacement": "James Searle Dawley",
+      "replacement": "ibn Taymiyyah",
       "category": "PERSON",
       "n_replaced": 2,
       "residual_partial_mentions": [],
@@ -2989,9 +3311,12 @@
   },
   "5a82ebb855429966c78a6a9c": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Double Agent",
+      "category": "OTHER",
+      "n_replaced": 1,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -3008,9 +3333,14 @@
   },
   "5ab4b2935542996a3a969fb5": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Contra Costa Canal",
+      "category": "OTHER",
+      "n_replaced": 3,
+      "residual_partial_mentions": [
+        "Afternoon"
+      ],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -3028,7 +3358,7 @@
   "5a81d51a55429903bc27b9d2": {
     "C4": {
       "status": "ok",
-      "replacement": "Obafemi Martins",
+      "replacement": "Todd McFarlane",
       "category": "PERSON",
       "n_replaced": 1,
       "residual_partial_mentions": [],
@@ -3049,9 +3379,12 @@
   },
   "5ae5a8435542992663a4f208": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "lion",
+      "category": "OTHER",
+      "n_replaced": 2,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",
@@ -3069,7 +3402,7 @@
   "5a78d38455429970f5fffd94": {
     "C4": {
       "status": "ok",
-      "replacement": "Saoirse Ronan",
+      "replacement": "Michael Redgrave",
       "category": "PERSON",
       "n_replaced": 1,
       "residual_partial_mentions": [],
@@ -3091,7 +3424,7 @@
   "5ab5467e554299494045ef5e": {
     "C4": {
       "status": "ok",
-      "replacement": "Rhode Island",
+      "replacement": "Kolkata",
       "category": "GPE/LOC",
       "n_replaced": 3,
       "residual_partial_mentions": [],
@@ -3113,7 +3446,7 @@
   "5a72a4645542991f9a20c54c": {
     "C4": {
       "status": "ok",
-      "replacement": "David McCurdy",
+      "replacement": "William Shakespeare",
       "category": "PERSON",
       "n_replaced": 1,
       "residual_partial_mentions": [
@@ -3137,7 +3470,7 @@
   "5ac213805542992f1f2b37e7": {
     "C4": {
       "status": "ok",
-      "replacement": "September 18, 2010",
+      "replacement": "early 7th century",
       "category": "DATE",
       "n_replaced": 1,
       "residual_partial_mentions": [],
@@ -3158,9 +3491,12 @@
   },
   "5ae504a855429908b63264df": {
     "C4": {
-      "status": "skip",
-      "reason": "category_other_excluded",
-      "category": "OTHER"
+      "status": "ok",
+      "replacement": "Midnight Oil",
+      "category": "OTHER",
+      "n_replaced": 3,
+      "residual_partial_mentions": [],
+      "rejected_candidates": []
     },
     "C5": {
       "status": "ok",

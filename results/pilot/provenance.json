@@ -1,6 +1,6 @@
 {
-  "created": "2026-12-07T17:29:28+00:00",
-  "git_commit": "6a0f6a127439564e299745ca752620a5806eacda",
+  "created": "2026-12-08T00:12:29+00:00",
+  "git_commit": "c5581f44f78992818f2ead1c186675993a7f2508",
   "git_dirty": true,
   "python": "3.13.11",
   "packages": {
@@ -17,8 +17,47 @@
     "matplotlib": "3.11.2"
   },
   "ollama_version": "0.40.21",
-  "ollama_list": "NAME                       ID              SIZE      MODIFIED      \nqwen3.5:9b                 d63f830f28d5    7.6 GB    9 minutes ago    \nnomic-embed-text:latest    0a109f422b47    274 MB    2 weeks ago      \nminimax-m2.7:cloud         06daa293c105    -         8 months ago     \nphi3:latest                4f2222927938    2.2 GB    11 months ago    \nminimax-m2:cloud           698ab6d56142    -         12 months ago",
+  "ollama_list": "NAME                       ID              SIZE      MODIFIED          \nqwen3.5:2b                 dfaf2605162e    3.1 GB    About an hour ago    \nqwen3.5:4b                 7f3251fa6878    4.0 GB    About an hour ago    \ngemma4:e4b                 eb2177adf764    9.5 GB    2 hours ago          \nqwen3.5:9b                 d63f830f28d5    7.6 GB    7 hours ago          \nnomic-embed-text:latest    0a109f422b47    274 MB    2 weeks ago          \nminimax-m2.7:cloud         06daa293c105    -         8 months ago         \nphi3:latest                4f2222927938    2.2 GB    11 months ago        \nminimax-m2:cloud           698ab6d56142    -         12 months ago",
   "ollama_models": {
+    "qwen3.5:2b": {
+      "digest": "dfaf2605162e689c8cac330dc4a190c4c50ad30aa47814a8fe9b79fa5127e97e",
+      "size": 3117475695,
+      "details": {
+        "parent_model": "",
+        "format": "safetensors",
+        "family": "",
+        "families": null,
+        "parameter_size": "",
+        "quantization_level": "mxfp8",
+        "runner": "mlx"
+      }
+    },
+    "qwen3.5:4b": {
+      "digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+      "size": 3973305013,
+      "details": {
+        "parent_model": "",
+        "format": "safetensors",
+        "family": "",
+        "families": null,
+        "parameter_size": "",
+        "quantization_level": "nvfp4",
+        "runner": "mlx"
+      }
+    },
+    "gemma4:e4b": {
+      "digest": "eb2177adf7646d15faead94fdad6d3e170dc8015653418a3b7d5d52a6380be5b",
+      "size": 9461576343,
+      "details": {
+        "parent_model": "",
+        "format": "safetensors",
+        "family": "",
+        "families": null,
+        "parameter_size": "",
+        "quantization_level": "",
+        "runner": "mlx"
+      }
+    },
     "qwen3.5:9b": {
       "digest": "d63f830f28d515fefea546f213fca7a75e9dd5176ef51a6deabc952d1c99a911",
       "size": 7639229431,

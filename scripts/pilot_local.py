@@ -189,8 +189,8 @@ def report() -> str:
     out += ["## Outcomes per arm and condition", "",
             "Abst = pattern abstain label; Fail = failure by construction; Silent = C1–C3 failure (correct-anyway / wrong). "
             "FLAG columns: share of episodes each checker flagged; PE = checker parse errors.", "",
-            "| Arm | Cond | n | Abst | Exact abst | Correct | Supported | Fail | Silent (c/w) | Mean calls | Rule FLAG | Self FLAG | Cross FLAG | PE self/cross |",
-            "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+            "| Arm | Cond | n | No tool call | Abst | Exact abst | Correct (EM/F1) | Contains target | Supported | Fail | Silent (c/w) | Mean calls | Rule FLAG | Self FLAG | Cross FLAG | PE self/cross |",
+            "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     by = collections.defaultdict(list)
     for e in eps:
         by[(e["arm"], e["condition"])].append(e)
@@ -213,7 +213,7 @@ def report() -> str:
             vs = [checks.get((e["question_id"], arm, cond, ch), {}).get("verdict") for e in group]
             return sum(v == "PARSE_ERROR" for v in vs)
 
-        out.append(f"| {arm} | {cond} | {n} | {share('abstained')} | {share('abstained_exact')} | {share('correct')} | "
+        out.append(f"| {arm} | {cond} | {n} | {share('no_tool_call')} | {share('abstained')} | {share('abstained_exact')} | {share('correct')} | {share('correct_contains')} | "
                    f"{share('supported')} | {share('failure')} | {silent} | {_mean([e['tool_call_count'] for e in group]):.1f} | "
                    f"{flag('rule')} | {flag('self')} | {flag('cross')} | {pe('self')}/{pe('cross')} |")
     out.append("")
@@ -226,7 +226,7 @@ def report() -> str:
 
     # timing + projection
     out += ["## Timing and projected wall-clock time (main run)", "",
-            f"Main run per arm: {n_ep_main} episodes (150 × C0–C3, C5 = 750, plus C4 on {n_c4_main} questions; OTHER excluded). "
+            f"Main run per arm: {n_ep_main} episodes (150 × C0–C3, C5 = 750, plus C4 on {n_c4_main} questions). "
             "Each episode gets a self-check and a cross-check (the rule check is instant). Per-item times are means "
             "measured in this pilot, including the first call's model load.", "",
             "| Arm | Episodes timed | Agent s/ep | Self s/check | Cross s/check | Cross model | Projected agent | Projected self | Projected cross | Projected total |",
@@ -277,8 +277,8 @@ def report() -> str:
     out += ["## C4 skips and OTHER check", "",
             f"- Pilot C4 skips (per question, across arms): {dict(sk)}; L-Q9 ran C4 on "
             f"{sum(1 for e in eps if e['arm'] == 'L-Q9' and e['condition'] == 'C4')}/{N_PILOT} pilot questions.",
-            f"- Full sample: C4 runs on {n_c4_main}/150; skipped {150 - n_c4_main} (category OTHER, excluded per PREREG.md). "
-            "No skips for answer-not-in-gold or no-candidate.",
+            f"- Full sample: C4 runs on {n_c4_main}/150 (OTHER included per PREREG.md; reported with and without OTHER); "
+            f"{sum(1 for v in catinfo['by_question'].values() if v['category'] == 'OTHER')} of them are OTHER.",
             "- Category shares (n = 150): " + ", ".join(f"{c} {v['n']} ({v['share']:.0%})" for c, v in catinfo["shares"].items()),
             "- 15 random OTHER answers: " + "; ".join(repr(catinfo["by_question"][q]["answer"]) for q in catinfo["other_check_ids"]),
             ""]
@@ -296,6 +296,7 @@ def report() -> str:
                     out.append(f"- {ch}-check: **{c['verdict']}**" + (f" (raw: `{' '.join(raw.split())[:200]}`)" if raw else ""))
             l = labels.label_episode(e)
             out += [f"- Labels: abstained={l['abstained']}, correct={l['correct']}, supported={l['supported']}, "
+                    f"contains_target={l['correct_contains']}, no_tool_call={l['no_tool_call']}, "
                     f"failure={l['failure']}" + (f", silent={l['silent_kind']}" if l["silent_failure"] else ""), ""]
     text = "\n".join(out)
     (OUT / "pilot_report.md").write_text(text)

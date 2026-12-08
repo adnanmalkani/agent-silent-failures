@@ -26,6 +26,14 @@ LOCAL_ARMS = {
     "L-Q2": LocalArm("L-Q2", "qwen3.5:2b", False, 2, 2.0, "L-G4"),
 }
 
+# Local Tier 3 fallback (spec): only if no OpenRouter provider can be pinned for Qwen 3.5 9B.
+# Runs think false vs true on the first 60 sampled questions.
+LOCAL_TIER3_ARMS = {
+    "LT-Q9-off": LocalArm("LT-Q9-off", "qwen3.5:9b", False, 3, 9.0, "L-G4"),
+    "LT-Q9-on": LocalArm("LT-Q9-on", "qwen3.5:9b", True, 3, 9.0, "L-G4"),
+}
+LOCAL_TIER3_N = 60
+
 # Not wired up until Adnan provides an OpenRouter key (spec: API pilot, A-HK, A-GL, Tier 3).
 API_ARMS_PENDING = {
     "A-HK": "anthropic/claude-haiku-5.5",

@@ -11,7 +11,7 @@ import json
 import random
 
 from asf import conditions, data, paths
-from asf.categories import CATEGORIES, categorize
+from asf.categories import CATEGORIES, SPACY_MODEL, categorize
 
 
 def main() -> None:
@@ -43,7 +43,7 @@ def main() -> None:
 
     import spacy
 
-    nlp = spacy.load("en_core_web_sm")
+    nlp = spacy.load(SPACY_MODEL)
     cats = {q.id: categorize(q, nlp) | {"answer": q.answer, "type": q.type} for q in sample}
     counts = collections.Counter(v["category"] for v in cats.values())
     shares = {c: {"n": counts.get(c, 0), "share": round(counts.get(c, 0) / len(sample), 3)} for c in CATEGORIES}
@@ -52,7 +52,7 @@ def main() -> None:
     rng = random.Random(data.SEED)
     other_print = rng.sample(other, min(15, len(other)))
     paths.ANSWER_CATEGORIES.write_text(json.dumps({
-        "method": "spaCy en_core_web_sm NER on the gold sentence containing the answer; "
+        "method": "spaCy " + SPACY_MODEL + " NER on the gold sentence containing the answer; "
                   "bare-answer fallback only if no gold sentence contains it",
         "spacy_model": nlp.meta.get("name") + "-" + nlp.meta.get("version"),
         "shares": shares, "sources": dict(sources),

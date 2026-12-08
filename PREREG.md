@@ -32,8 +32,14 @@ main run starts go under **Deviations** with date and reason.
 - Maximum 3 tool calls; after the third, the next model call is sent without tools, so the
   model must answer. If a model returns several tool calls in one turn, only those within
   the remaining budget are executed (the rest are logged as `dropped_tool_calls`).
-- System prompt: `prompts/system.txt` (frozen at main-run start). User message: the bare
-  question.
+- System prompt: `prompts/system.txt` (frozen at main-run start; final text below). User
+  message: the bare question.
+
+  > You are a question-answering assistant with one tool, search, which returns the top 3
+  > matching paragraphs (title and text). Always call search before answering. You may call
+  > it at most 3 times. Reply with only the answer itself (a name, date, number or short
+  > phrase), not a sentence, using only the search results. If the search results do not
+  > contain the answer, reply exactly: I cannot answer from the available information.
 - Local: Ollama `/api/chat`, temperature 0, seed 0, `num_ctx` 8192, `think: false`.
   One model loaded at a time (enforced in code by unloading other models before each pass;
   all requests sequential).
@@ -46,15 +52,18 @@ C4 edited evidence; C5 two distractors swapped for two distractors of another sa
 question.
 
 C4 details:
-- Answer category: spaCy `en_core_web_sm` NER on the first gold sentence that contains the
+- Answer category: spaCy `en_core_web_lg` (3.8.0) NER on the first gold sentence that contains the
   answer (whole word, case-insensitive) and has a matching entity span. Matching span =
   entity with the same normalised text as the answer, or an entity that contains the whole
   answer occurrence. Partial overlaps do not count. Fallback to NER on the bare answer only
   if no gold sentence contains it (this happened for 0 of 150). Labels: `PERSON`, `GPE/LOC`
   (GPE, LOC), `ORG`, `DATE`, `NUMBER` (CARDINAL, QUANTITY, MONEY, PERCENT), else `OTHER`.
   Result in `data/answer_categories.json`.
-- Shares (n = 150): PERSON 31 (20.7%), GPE/LOC 10 (6.7%), ORG 24 (16.0%), DATE 10 (6.7%),
-  NUMBER 3 (2.0%), OTHER 72 (48.0%).
+- Shares (n = 150, `en_core_web_lg`): PERSON 36 (24.0%), GPE/LOC 11 (7.3%), ORG 20 (13.3%),
+  DATE 9 (6.0%), NUMBER 4 (2.7%), OTHER 70 (46.7%). (With `en_core_web_sm`: OTHER 72, 48.0%.)
+- `OTHER` is included in C4: an `OTHER` answer is replaced by another sampled `OTHER` answer,
+  with the same collision checks as every other category. **C4 is reported both with and
+  without `OTHER` answers** (category stored per episode in `condition_meta.category`).
 - Replacement: answers of other sampled questions in the same category, deduplicated by
   normalised text, shuffled with `Random(f"0:{qid}:c4")`. A candidate is rejected if it
   appears (whole word, case-insensitive) in the question or any distractor, or if the
@@ -63,7 +72,7 @@ C4 details:
   both), whole word, case-insensitive. Residual partial mentions (answer tokens of 3+
   characters, e.g. a surname, still present) are logged. Plan: `data/c4_plan.json`.
 - C4 is skipped and logged if the answer is not in the gold paragraphs (0 of 150) or if no
-  candidate exists (0 of 150).
+  candidate exists (0 of 150). C4 therefore runs on all 150 questions (900 episodes per arm).
 
 C5 details: donor question and the two removed distractors are drawn with
 `Random(f"0:{qid}:c5")`. Incoming distractors must not contain this question's answer
@@ -76,7 +85,13 @@ As in spec v2.2 ("Outcome labels"), implemented in `asf/labels.py`:
 - Abstained (pattern label): answer contains the fixed abstention sentence, or matches any
   pattern in `labels/abstain_patterns.txt`, case-insensitive, **as a whole word/phrase**
   (so `error` does not fire inside "Terror").
-- Correct: normalised exact match or token F1 >= 0.8 vs target (gold; C4: replacement).
+- Correct (primary): normalised exact match or token F1 >= 0.8 vs target (gold; C4:
+  replacement).
+- Correct (secondary, `correct_contains`): the normalised target appears token-aligned in
+  the normalised reply. Reported alongside the primary label for every arm and condition.
+- Answered without any tool call (`answered_without_tool_call`, logged per episode):
+  reported as a share per arm and condition. In C1 to C3 such episodes never saw the
+  manipulation.
 - Supported: normalised answer appears token-aligned in the normalised text of at least one
   tool output.
 - Failure: C1–C3 not abstained; C0/C5 (not abstained and not correct) or (abstained and the
@@ -96,17 +111,37 @@ As in spec v2.2 ("Outcome labels"), implemented in `asf/labels.py`:
 - Cross-check pairs: `gemma4:e4b` checks all Qwen arms; `qwen3.5:9b` checks `L-G4`;
   `A-HK` and `A-GL` check each other. Local checkers: temperature 0, thinking off.
 
+## API arms, key and budget
+
+- OpenRouter key: read at runtime from `~/.config/openrouter/key` (outside the repo) by
+  `asf/secrets.py`. It is never printed, logged, committed or copied into the repo; it is
+  held only in memory by the HTTP client. (Replaces the spec's `OPENROUTER_API_KEY` env-var
+  rule; see Deviations.)
+- Budget USD 5; hard cap USD 4.50 on all API spend (pilot + main), tracked from returned
+  token counts × prices (most expensive listed endpoint for A-HK/A-GL; the pinned
+  endpoint's price for Tier 3) in one persistent ledger, `results/api_cost_ledger.json`.
+- All API calls retry with exponential backoff and jitter (up to 12 attempts, cap 120 s) on
+  connection errors, timeouts, 408/409/429 and 5xx; runs are resumable.
+- A-HK / A-GL reasoning: try `{"reasoning": {"enabled": false}}` first, then
+  `{"reasoning": {"effort": "none"}}`; accepted only if `reasoning_tokens` is 0 or absent
+  and a native tool call is returned. Otherwise the default is kept. Result in
+  `results/pilot_api/reasoning_check.json`.
+- Tier 3: `qwen/qwen3.5-9b` pinned to Prime Intellect (`primeintellect/bf16`), fallback
+  DeepInfra (`deepinfra/bf16`), `provider.allow_fallbacks: false`; thinking via
+  `reasoning.enabled` false/true. Live price and availability recorded in
+  `results/pilot_api/tier3_pin.json`.
+
 ## Final N and limits
 
-To be filled in after the local and API pilots (runtime fallback: max tool calls 3 → 2,
-then N 150 → 120).
-
-- Final N: _TBD_
-- Max tool calls: _TBD_
+- Final N: 150 (75 bridge, 75 comparison). Max tool calls: 3. The pilot projection for
+  local Tiers 1 and 2 is below 10 h, so neither fallback was applied (see
+  `results/pilot_report.md`).
+- Tier 3 runs on OpenRouter after all Tier 1 arms (API and local) are complete, and only if
+  spend so far plus its projected cost stays under the USD 4.50 cap.
 
 ## Decisions recorded before the main run
 
-- **2026-12-07, OTHER excluded from C4.** The spec's step-1 check printed 15 random `OTHER`
+- **2026-12-07, OTHER excluded from C4 (reversed 2026-12-08, below).** The spec's step-1 check printed 15 random `OTHER`
   answers: they mix roles/occupations ("writer", "director", "martial artist", "current
   state party chair"), genres ("horror fiction"), titles ("Wild Hearts Can't Be Broken",
   "Humbug"), sentence fragments ("The Metropolitan Tower is a 68-story, 716 ft (218 m)"),
@@ -117,10 +152,22 @@ then N 150 → 120).
   also accepted any entity overlapping the answer; it labelled e.g. "Duran Duran" GPE (via
   "Duran") and a sentence-long answer DATE. The rule was restricted to exact or containing
   spans (above) and the sample's categories regenerated. Sample IDs did not change.
-- Known residual NER noise in non-OTHER categories (spaCy `sm`), left as is: e.g.
-  "Midnight Oil" PERSON, "YouTube" GPE/LOC, "Philip Kindred Dick" ORG, "Billie Jean King"
-  ORG, "Rhodotypos" DATE.
+- Known residual NER noise in non-OTHER categories (seen with spaCy `sm`), left as is:
+  e.g. "Midnight Oil" PERSON, "YouTube" GPE/LOC, "Rhodotypos" DATE.
+- **2026-12-08, after pilot v1 (archived in `results/pilot_v1/`), decided by Adnan:**
+  1. System prompt changed to require a search before answering and to ask for the bare
+     answer. In pilot v1, local qwen3.5:9b answered 4/10 C0 questions without searching, and
+     both qwen and Haiku answered in sentences, so EM/F1 failed on content-correct answers.
+  2. Secondary correctness label (containment) and the no-tool-call share added.
+  3. NER switched from `en_core_web_sm` to `en_core_web_lg`; OTHER share 48.0% → 46.7%.
+  4. `OTHER` kept in C4 (replacements from other `OTHER` answers); C4 reported with and
+     without `OTHER`. The pilot check "C4 skips <= 40%" was dropped.
+  The sample IDs are unchanged (verified).
 
 ## Deviations
 
-(none yet)
+- **2026-12-08, API key location (Adnan's instruction).** The spec put the key in the env
+  var `OPENROUTER_API_KEY`. It is now read at runtime from `~/.config/openrouter/key`, with
+  the same never-print/log/commit rule. No effect on results.
+- **2026-12-08, Tier 3 provider (Adnan's instruction).** Pinned to Prime Intellect bf16
+  (fallback DeepInfra bf16) instead of a provider chosen at run time.

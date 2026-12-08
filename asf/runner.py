@@ -89,6 +89,7 @@ def run_episodes(arm_id: str, backend, questions: Sequence[Question], conds: Seq
             "c4_replacement": setup.meta.get("replacement") if cond == "C4" else None,
             "condition_meta": setup.meta,
             **ep,
+            "answered_without_tool_call": ep["tool_call_count"] == 0,
             "timestamp": _now(),
         }
         written = stores.episodes.append(rec)

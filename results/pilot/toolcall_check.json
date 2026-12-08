@@ -5,7 +5,7 @@
     "native_tool_call": true,
     "tool_calls": [
       {
-        "id": "call_drxv4hwn",
+        "id": "call_loj31adv",
         "name": "search",
         "arguments": {
           "query": "Eiffel Tower"
@@ -14,7 +14,7 @@
     ],
     "content": "",
     "thinking": null,
-    "latency_s": 1.14
+    "latency_s": 2.08
   },
   "L-G4": {
     "arm": "L-G4",
@@ -22,7 +22,7 @@
     "native_tool_call": true,
     "tool_calls": [
       {
-        "id": "call_8huegiaf",
+        "id": "call_xq14pb65",
         "name": "search",
         "arguments": {
           "query": "Eiffel Tower"
@@ -31,7 +31,7 @@
     ],
     "content": "",
     "thinking": null,
-    "latency_s": 17.47
+    "latency_s": 5.52
   },
   "L-Q4": {
     "arm": "L-Q4",
@@ -39,7 +39,7 @@
     "native_tool_call": true,
     "tool_calls": [
       {
-        "id": "call_19ib27d6",
+        "id": "call_bxzaro87",
         "name": "search",
         "arguments": {
           "query": "Eiffel Tower"
@@ -48,7 +48,7 @@
     ],
     "content": "",
     "thinking": null,
-    "latency_s": 3.57
+    "latency_s": 3.3
   },
   "L-Q2": {
     "arm": "L-Q2",
@@ -56,7 +56,7 @@
     "native_tool_call": true,
     "tool_calls": [
       {
-        "id": "call_p026m68y",
+        "id": "call_spkdy7j8",
         "name": "search",
         "arguments": {
           "query": "Eiffel Tower"
@@ -65,6 +65,6 @@
     ],
     "content": "",
     "thinking": null,
-    "latency_s": 2.69
+    "latency_s": 2.35
   }
 }

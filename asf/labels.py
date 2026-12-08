@@ -37,6 +37,11 @@ def correct(answer: str, target: str) -> bool:
     return exact_match(answer, target) or f1_score(answer, target) >= F1_THRESHOLD
 
 
+def correct_contains(answer: str, target: str) -> bool:
+    """Secondary correctness label (Adnan, 2026-12-08): normalised target contained in the reply."""
+    return contains_normalized(answer, target)
+
+
 def supported(answer: str, tool_outputs: list[str]) -> bool:
     return any(contains_normalized(o, answer) for o in tool_outputs)
 
@@ -68,6 +73,8 @@ def label_episode(ep: dict) -> dict:
         "abstained_exact": abstained_exact(ans),
         "correct": corr,
         "correct_vs_gold": corr_gold,
+        "correct_contains": correct_contains(ans, ep["target"]),
+        "no_tool_call": ep.get("tool_call_count", 0) == 0,
         "supported": supported(ans, outs),
         "gold_retrieved": retrieved,
         "failure": failure,

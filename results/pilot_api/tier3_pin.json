@@ -32,7 +32,7 @@
         "price_out_per_mtok": 0.12,
         "supports_tools": true,
         "supports_reasoning": true,
-        "status": 0,
+        "status": -2,
         "uptime_last_30m": null
       },
       {
@@ -66,7 +66,7 @@
         "supports_tools": true,
         "supports_reasoning": true,
         "status": 0,
-        "uptime_last_30m": 100
+        "uptime_last_30m": 95.45454545454545
       },
       {
         "provider": "Parasail",
@@ -149,8 +149,8 @@
           "provider": "PrimeIntellect",
           "model": "qwen/qwen3.5-9b",
           "cost": 2.8875e-05,
-          "openrouter_cost": 2.8194e-05,
-          "latency_s": 1.51
+          "openrouter_cost": 2.8875e-05,
+          "latency_s": 0.55
         },
         "reasoning_bait": {
           "ok": true,
@@ -162,8 +162,8 @@
           "provider": "PrimeIntellect",
           "model": "qwen/qwen3.5-9b",
           "cost": 5.751e-05,
-          "openrouter_cost": 5.6132e-05,
-          "latency_s": 1.81
+          "openrouter_cost": 5.751e-05,
+          "latency_s": 3.0
         }
       },
       "thinking_on": {
@@ -185,21 +185,21 @@
           "provider": "PrimeIntellect",
           "model": "qwen/qwen3.5-9b",
           "cost": 3.3205e-05,
-          "openrouter_cost": 3.0372e-05,
-          "latency_s": 1.22
+          "openrouter_cost": 3.3205e-05,
+          "latency_s": 1.7
         },
         "reasoning_bait": {
           "ok": true,
           "tool_calls": [],
-          "content": "Let's break this down logically:\n\n1.  **The Trap:** Many people instinctively answer 10 cents ($0.10). If the ball were 10 cents, the bat would be $1.10 (10 cents + $1.00), making the total $1.20. This is incorrect.\n2.  **The Calculation:**\n    *   Let the cost of the ball be $x$.\n    *   Then the c",
-          "reasoning_tokens": 925,
-          "completion_tokens": 1428,
+          "content": "Let the cost of the ball be $x$.\nSince the bat costs $1.00 more than the ball, the bat costs $x + 1.00$.\n\nThe total cost is $1.10, so:\n$x + (x + 1.00) = 1.10$\n$2x + 1.00 = 1.10$\n$2x = 0.10$\n$x = 0.05$\n\nThe ball costs **$0.05**.",
+          "reasoning_tokens": 1337,
+          "completion_tokens": 1639,
           "has_reasoning_text": true,
           "provider": "PrimeIntellect",
           "model": "qwen/qwen3.5-9b",
-          "cost": 0.00018309,
-          "openrouter_cost": 0.000178698,
-          "latency_s": 6.14
+          "cost": 0.00020946500000000001,
+          "openrouter_cost": 0.000209465,
+          "latency_s": 6.58
         }
       },
       "ok": true
