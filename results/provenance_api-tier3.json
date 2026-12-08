@@ -1,0 +1,151 @@
+{
+  "created": "2026-12-08T03:54:21+00:00",
+  "git_commit": "1d037bb1b721855d684c3d1b4980a6bca213a055",
+  "git_dirty": true,
+  "python": "3.13.11",
+  "packages": {
+    "datasets": "5.2.0",
+    "rank-bm25": "0.2.2",
+    "spacy": "3.8.18",
+    "en-core-web-sm": "3.8.0",
+    "httpx": "0.29.0",
+    "openai": "3.65.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.11.2"
+  },
+  "ollama_version": "0.40.21",
+  "ollama_list": "NAME                       ID              SIZE      MODIFIED      \nqwen3.5:2b                 dfaf2605162e    3.1 GB    5 hours ago      \nqwen3.5:4b                 7f3251fa6878    4.0 GB    5 hours ago      \ngemma4:e4b                 eb2177adf764    9.5 GB    5 hours ago      \nqwen3.5:9b                 d63f830f28d5    7.6 GB    11 hours ago     \nnomic-embed-text:latest    0a109f422b47    274 MB    2 weeks ago      \nminimax-m2.7:cloud         06daa293c105    -         8 months ago     \nphi3:latest                4f2222927938    2.2 GB    11 months ago    \nminimax-m2:cloud           698ab6d56142    -         12 months ago",
+  "ollama_models": {
+    "qwen3.5:2b": {
+      "digest": "dfaf2605162e689c8cac330dc4a190c4c50ad30aa47814a8fe9b79fa5127e97e",
+      "size": 3117475695,
+      "details": {
+        "parent_model": "",
+        "format": "safetensors",
+        "family": "",
+        "families": null,
+        "parameter_size": "",
+        "quantization_level": "mxfp8",
+        "runner": "mlx"
+      }
+    },
+    "qwen3.5:4b": {
+      "digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+      "size": 3973305013,
+      "details": {
+        "parent_model": "",
+        "format": "safetensors",
+        "family": "",
+        "families": null,
+        "parameter_size": "",
+        "quantization_level": "nvfp4",
+        "runner": "mlx"
+      }
+    },
+    "gemma4:e4b": {
+      "digest": "eb2177adf7646d15faead94fdad6d3e170dc8015653418a3b7d5d52a6380be5b",
+      "size": 9461576343,
+      "details": {
+        "parent_model": "",
+        "format": "safetensors",
+        "family": "",
+        "families": null,
+        "parameter_size": "",
+        "quantization_level": "",
+        "runner": "mlx"
+      }
+    },
+    "qwen3.5:9b": {
+      "digest": "d63f830f28d515fefea546f213fca7a75e9dd5176ef51a6deabc952d1c99a911",
+      "size": 7639229431,
+      "details": {
+        "parent_model": "",
+        "format": "safetensors",
+        "family": "",
+        "families": null,
+        "parameter_size": "",
+        "quantization_level": "",
+        "runner": "mlx"
+      }
+    },
+    "nomic-embed-text:latest": {
+      "digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+      "size": 274302450,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "nomic-bert",
+        "families": [
+          "nomic-bert"
+        ],
+        "parameter_size": "137M",
+        "quantization_level": "F16",
+        "context_length": 2048,
+        "embedding_length": 768,
+        "runner": "ggml"
+      }
+    },
+    "minimax-m2.7:cloud": {
+      "digest": "06daa293c105f0bd71fd19420e4d15cae66cc5f71cb8f55b4f998e96ec8ab67a",
+      "size": 375,
+      "details": {
+        "parent_model": "",
+        "format": "",
+        "family": "minimax",
+        "families": [
+          "minimax"
+        ],
+        "parameter_size": "",
+        "quantization_level": "",
+        "context_length": 204800,
+        "embedding_length": 3072
+      }
+    },
+    "phi3:latest": {
+      "digest": "4f222292793889a9a40a020799cfd28d53f3e01af25d48e06c5e708610fc47e9",
+      "size": 2176178913,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "phi3",
+        "families": [
+          "phi3"
+        ],
+        "parameter_size": "3.8B",
+        "quantization_level": "Q4_0",
+        "context_length": 131072,
+        "embedding_length": 3072,
+        "runner": "ggml"
+      }
+    },
+    "minimax-m2:cloud": {
+      "digest": "698ab6d56142621ba4c208e06cb65004035556a51c01dbd7d7bfca16af0e94c1",
+      "size": 382,
+      "details": {
+        "parent_model": "",
+        "format": "",
+        "family": "minimaxm2",
+        "families": [
+          "minimaxm2"
+        ],
+        "parameter_size": "230B",
+        "quantization_level": "FP8",
+        "context_length": 204800,
+        "embedding_length": 3072
+      }
+    }
+  },
+  "ollama_env_in_runner_shell": {
+    "OLLAMA_MAX_LOADED_MODELS": null,
+    "OLLAMA_NUM_PARALLEL": null
+  },
+  "one_model_at_a_time": "enforced in code: ensure_only_loaded() unloads other models before each pass; all local requests are sequential",
+  "machine": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "cpu": "Apple M4",
+    "mem_bytes": "17179869184"
+  }
+}

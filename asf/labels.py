@@ -38,8 +38,15 @@ def correct(answer: str, target: str) -> bool:
 
 
 def correct_contains(answer: str, target: str) -> bool:
-    """Secondary correctness label (Adnan, 2026-12-08): normalised target contained in the reply."""
-    return contains_normalized(answer, target)
+    """Secondary correctness label (Adnan, 2026-12-08): normalised target contained in the reply.
+
+    Fixed 2026-12-08 after the main run (see PREREG Deviations): the label is a superset of
+    the primary label, so it can never be lower. Pure containment missed two cases that the
+    primary label counts as correct: F1 >= 0.8 partial answers ("Philip Labonte" for
+    "Philip Steven Labonte"), and targets that normalise to an empty string ("The The"),
+    where exact match holds on both normalised sides but containment of "" was False.
+    """
+    return correct(answer, target) or contains_normalized(answer, target)
 
 
 def supported(answer: str, tool_outputs: list[str]) -> bool:

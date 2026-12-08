@@ -1,0 +1,31 @@
+2026-12-08 12:42:25 START local-agents
+2026-12-08 12:42:25 L-Q9 episodes: pass 1, 0 new
+2026-12-08 12:42:25 status episodes L-Q9 = 900/900
+2026-12-08 12:42:25 L-G4 episodes: pass 1, 0 new
+2026-12-08 12:42:26 status episodes L-G4 = 900/900
+2026-12-08 12:42:26 L-Q4 episodes: pass 1, 0 new
+2026-12-08 12:42:26 status episodes L-Q4 = 900/900
+2026-12-08 12:57:32 L-Q2 episodes: pass 1, 0 new
+2026-12-08 12:57:33 status episodes L-Q2 = 899/900
+2026-12-08 12:57:33 END local-agents (exit 0)
+2026-12-08 12:57:33 START local-checks
+2026-12-08 12:57:34 L-Q9 self-check: pass 1, 0 new
+2026-12-08 12:57:34 L-G4 cross-check: pass 1, 0 new
+2026-12-08 12:57:34 L-G4 self-check: pass 1, 0 new
+2026-12-08 12:57:34 L-Q9 cross-check: pass 1, 0 new
+2026-12-08 12:57:34 L-Q4 cross-check: pass 1, 0 new
+2026-12-08 12:57:34 L-Q2 cross-check: pass 1, 0 new
+2026-12-08 12:57:34 L-Q4 self-check: pass 1, 0 new
+2026-12-08 12:57:35 L-Q2 self-check: pass 1, 0 new
+2026-12-08 12:57:35 status local checks = done
+2026-12-08 12:57:35 END local-checks (exit 0)
+2026-12-08 12:57:35 START local-tier3
+2026-12-08 12:57:35 local Tier 3 not applicable: OpenRouter Qwen 3.5 9B pinned to primeintellect/bf16
+2026-12-08 12:57:35 status local tier3 = not applicable (OpenRouter pin available)
+2026-12-08 12:57:35 END local-tier3 (exit 0)
+2026-12-08 12:57:35 START local-tier3-cross
+2026-12-08 12:57:35 O-Q9-off cross-check (gemma4:e4b): pass 1, 0 new
+2026-12-08 12:57:36 O-Q9-on cross-check (gemma4:e4b): pass 1, 0 new
+2026-12-08 12:57:36 status local tier3 cross = done
+2026-12-08 12:57:36 END local-tier3-cross (exit 0)
+2026-12-08 12:57:36 run_local.sh finished

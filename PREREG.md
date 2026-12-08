@@ -171,3 +171,39 @@ As in spec v2.2 ("Outcome labels"), implemented in `asf/labels.py`:
   the same never-print/log/commit rule. No effect on results.
 - **2026-12-08, Tier 3 provider (Adnan's instruction).** Pinned to Prime Intellect bf16
   (fallback DeepInfra bf16) instead of a provider chosen at run time.
+- **2026-12-08, containment label fixed after the main run (Adnan's instruction).** The
+  secondary label `correct_contains` was pure token-aligned containment of the normalised
+  target in the normalised reply. It could be lower than the primary label: in pilot v2,
+  L-Q9 C0 scored 6/10 by EM/F1 but 5/10 by containment ("Philip Labonte" vs "Philip Steven
+  Labonte", F1 = 0.8). In the main run it also missed targets that normalise to an empty
+  string ("The The"). It is now `correct OR contained`, using the same HotpotQA
+  normalisation on both sides, so it is never below the primary label. Primary labels
+  (abstained, correct, supported, failure) and the rule check are unchanged. Labels were
+  recomputed from the saved episodes with no model calls (`scripts/recompute_labels.py`,
+  output `results/labels.jsonl`).
+
+- **2026-12-08, analysis choices made after the main run (no effect on the runs).**
+  1. Hand-labelling sample (`scripts/make_manual_sample.py`): 2 episodes per (arm,
+     condition) cell (96) plus 1 extra per arm in C1, C2 and C3 (24), 120 in total; drawn
+     with `random.Random(f"0:{arm}:{condition}")`, rows shuffled with seed 0. The labelling
+     files hide arm, condition, automatic labels and checker outputs; the key is in
+     `labels/manual_sample_key.csv`.
+  2. `analysis/report_tables.py` writes the checker tables (H4), the judge-validation table
+     and figure (c) only once all 120 hand labels are complete.
+  3. H3 trace analysis: a thinking trace "mentions the error or missing evidence" if it
+     matches the case-insensitive patterns listed in `TRACE_PATTERNS` in
+     `analysis/report_tables.py` (defined at analysis time, not pre-registered). C0, C4 and
+     C5 give the false-mention baseline.
+  4. The H2 logistic regression uses cluster-robust SEs by question. Besides the
+     pre-registered C1-C3 model, it is also reported over all conditions with the EM/F1 and
+     with the containment correctness label.
+  5. Known limitation: the gold answer "The The" normalises to an empty string, so
+     `supported` and `gold_retrieved` are always false for that one question (8 arms x 6
+     conditions). The labels are left as pre-registered.
+- **2026-12-08, one missing episode.** L-Q2 / C1 / `5a79f04d5542996c55b2dca7` never
+  completed: qwen3.5:2b generates without stopping after its third search (with temperature
+  0 and seed 0 it is deterministic), so the 900 s read timeout fired on all three attempts
+  (02:38, 03:37, 12:57). A diagnostic rerun with `num_predict` 1500 (not saved) hit the
+  length limit with no answer text. Filling it would need a token cap, i.e. a protocol
+  change, so the episode is reported as missing: L-Q2 has 899/900 episodes, and L-Q2 C1
+  has n = 149. It does not fall in the hand-labelling sample.

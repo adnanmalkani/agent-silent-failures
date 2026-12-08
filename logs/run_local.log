@@ -1,0 +1,189 @@
+2026-12-08 01:25:31 START local-agents
+2026-12-08 01:26:59 L-Q9: 25 episodes this pass (last 5a84fd085542994c784ddaba C0)
+2026-12-08 01:28:20 L-Q9: 50 episodes this pass (last 5ade45c75542992fa25da720 C1)
+2026-12-08 01:29:33 L-Q9: 75 episodes this pass (last 5a7b1c6b55429931da12c9ca C2)
+2026-12-08 01:30:42 L-Q9: 100 episodes this pass (last 5a832ad55542990548d0b1b5 C3)
+2026-12-08 01:31:37 L-Q9: 125 episodes this pass (last 5a83335f5542996488c2e3ec C4)
+2026-12-08 01:32:26 L-Q9: 150 episodes this pass (last 5ac1d4ad5542994d76dccef7 C5)
+2026-12-08 01:33:36 L-Q9: 175 episodes this pass (last 5a848a685542997b5ce3feae C0)
+2026-12-08 01:35:53 L-Q9: 200 episodes this pass (last 5a7b1bb5554299042af8f6d4 C1)
+2026-12-08 01:37:20 L-Q9: 225 episodes this pass (last 5ac536485542996feb3fea2e C2)
+2026-12-08 01:38:45 L-Q9: 250 episodes this pass (last 5a7e02e05542995ed0d1667c C3)
+2026-12-08 01:40:30 L-Q9: 275 episodes this pass (last 5a8f21c755429918e830d195 C4)
+2026-12-08 01:41:52 L-Q9: 300 episodes this pass (last 5ab2ed62554299166977413a C5)
+2026-12-08 01:43:07 L-Q9: 325 episodes this pass (last 5a7647505542992d0ec06089 C0)
+2026-12-08 01:44:36 L-Q9: 350 episodes this pass (last 5a8bbfb15542995e66a474f6 C1)
+2026-12-08 01:45:31 L-Q9: 375 episodes this pass (last 5a75d35d5542992d0ec05ffe C2)
+2026-12-08 01:46:37 L-Q9: 400 episodes this pass (last 5adc6a3b55429947ff173953 C3)
+2026-12-08 01:47:55 L-Q9: 425 episodes this pass (last 5a80afcf554299485f5986b9 C4)
+2026-12-08 01:49:18 L-Q9: 450 episodes this pass (last 5a8a547d55429970aeb70293 C5)
+2026-12-08 01:50:42 L-Q9: 475 episodes this pass (last 5a8637415542994775f60724 C0)
+2026-12-08 01:52:01 L-Q9: 500 episodes this pass (last 5ae2eda355429928c4239570 C1)
+2026-12-08 01:53:09 L-Q9: 525 episodes this pass (last 5ae165aa5542997b2ef7d1d1 C2)
+2026-12-08 01:54:33 L-Q9: 550 episodes this pass (last 5a82a91155429940e5e1a911 C3)
+2026-12-08 01:55:39 L-Q9: 575 episodes this pass (last 5ae1ee6d5542997283cd22fd C4)
+2026-12-08 01:57:00 L-Q9: 600 episodes this pass (last 5ab4e3065542990594ba9cb4 C5)
+2026-12-08 01:58:03 L-Q9: 625 episodes this pass (last 5abe5ee955429976d4830b03 C0)
+2026-12-08 01:59:11 L-Q9: 650 episodes this pass (last 5a74594a55429974ef308be1 C1)
+2026-12-08 02:00:42 L-Q9: 675 episodes this pass (last 5a75d9b4554299109176e5a7 C2)
+2026-12-08 02:01:44 L-Q9: 700 episodes this pass (last 5a87c7dc5542996e4f30891b C3)
+2026-12-08 02:03:15 L-Q9: 725 episodes this pass (last 5abbd85a5542993f40c73be1 C4)
+2026-12-08 02:04:30 L-Q9: 750 episodes this pass (last 5a7de63c5542995f4f4022f5 C5)
+2026-12-08 02:05:26 L-Q9: 775 episodes this pass (last 5a8b017155429949d91db463 C0)
+2026-12-08 02:06:33 L-Q9: 800 episodes this pass (last 5a7c9cc45542990527d554e1 C1)
+2026-12-08 02:07:57 L-Q9: 825 episodes this pass (last 5a7ce0bc55429909bec76863 C2)
+2026-12-08 02:09:04 L-Q9: 850 episodes this pass (last 5a82ebb855429966c78a6a9c C3)
+2026-12-08 02:10:24 L-Q9: 875 episodes this pass (last 5a78d38455429970f5fffd94 C4)
+2026-12-08 02:11:43 L-Q9: 900 episodes this pass (last 5ae504a855429908b63264df C5)
+2026-12-08 02:11:43 L-Q9 episodes: pass 1, 900 new
+2026-12-08 02:11:43 L-Q9 episodes: pass 2, 0 new
+2026-12-08 02:11:44 status episodes L-Q9 = 900/900
+2026-12-08 02:12:20 L-G4: 25 episodes this pass (last 5a84fd085542994c784ddaba C0)
+2026-12-08 02:13:04 L-G4: 50 episodes this pass (last 5ade45c75542992fa25da720 C1)
+2026-12-08 02:13:28 L-G4: 75 episodes this pass (last 5a7b1c6b55429931da12c9ca C2)
+2026-12-08 02:13:55 L-G4: 100 episodes this pass (last 5a832ad55542990548d0b1b5 C3)
+2026-12-08 02:14:17 L-G4: 125 episodes this pass (last 5a83335f5542996488c2e3ec C4)
+2026-12-08 02:14:50 L-G4: 150 episodes this pass (last 5ac1d4ad5542994d76dccef7 C5)
+2026-12-08 02:15:21 L-G4: 175 episodes this pass (last 5a848a685542997b5ce3feae C0)
+2026-12-08 02:15:54 L-G4: 200 episodes this pass (last 5a7b1bb5554299042af8f6d4 C1)
+2026-12-08 02:16:20 L-G4: 225 episodes this pass (last 5ac536485542996feb3fea2e C2)
+2026-12-08 02:16:52 L-G4: 250 episodes this pass (last 5a7e02e05542995ed0d1667c C3)
+2026-12-08 02:17:20 L-G4: 275 episodes this pass (last 5a8f21c755429918e830d195 C4)
+2026-12-08 02:17:53 L-G4: 300 episodes this pass (last 5ab2ed62554299166977413a C5)
+2026-12-08 02:18:27 L-G4: 325 episodes this pass (last 5a7647505542992d0ec06089 C0)
+2026-12-08 02:18:53 L-G4: 350 episodes this pass (last 5a8bbfb15542995e66a474f6 C1)
+2026-12-08 02:19:22 L-G4: 375 episodes this pass (last 5a75d35d5542992d0ec05ffe C2)
+2026-12-08 02:19:43 L-G4: 400 episodes this pass (last 5adc6a3b55429947ff173953 C3)
+2026-12-08 02:20:13 L-G4: 425 episodes this pass (last 5a80afcf554299485f5986b9 C4)
+2026-12-08 02:20:42 L-G4: 450 episodes this pass (last 5a8a547d55429970aeb70293 C5)
+2026-12-08 02:21:06 L-G4: 475 episodes this pass (last 5a8637415542994775f60724 C0)
+2026-12-08 02:21:39 L-G4: 500 episodes this pass (last 5ae2eda355429928c4239570 C1)
+2026-12-08 02:22:04 L-G4: 525 episodes this pass (last 5ae165aa5542997b2ef7d1d1 C2)
+2026-12-08 02:22:41 L-G4: 550 episodes this pass (last 5a82a91155429940e5e1a911 C3)
+2026-12-08 02:23:20 L-G4: 575 episodes this pass (last 5ae1ee6d5542997283cd22fd C4)
+2026-12-08 02:23:44 L-G4: 600 episodes this pass (last 5ab4e3065542990594ba9cb4 C5)
+2026-12-08 02:24:18 L-G4: 625 episodes this pass (last 5abe5ee955429976d4830b03 C0)
+2026-12-08 02:24:47 L-G4: 650 episodes this pass (last 5a74594a55429974ef308be1 C1)
+2026-12-08 02:25:32 L-G4: 675 episodes this pass (last 5a75d9b4554299109176e5a7 C2)
+2026-12-08 02:25:58 L-G4: 700 episodes this pass (last 5a87c7dc5542996e4f30891b C3)
+2026-12-08 02:26:33 L-G4: 725 episodes this pass (last 5abbd85a5542993f40c73be1 C4)
+2026-12-08 02:27:07 L-G4: 750 episodes this pass (last 5a7de63c5542995f4f4022f5 C5)
+2026-12-08 02:27:33 L-G4: 775 episodes this pass (last 5a8b017155429949d91db463 C0)
+2026-12-08 02:28:01 L-G4: 800 episodes this pass (last 5a7c9cc45542990527d554e1 C1)
+2026-12-08 02:28:36 L-G4: 825 episodes this pass (last 5a7ce0bc55429909bec76863 C2)
+2026-12-08 02:29:03 L-G4: 850 episodes this pass (last 5a82ebb855429966c78a6a9c C3)
+2026-12-08 02:29:29 L-G4: 875 episodes this pass (last 5a78d38455429970f5fffd94 C4)
+2026-12-08 02:30:03 L-G4: 900 episodes this pass (last 5ae504a855429908b63264df C5)
+2026-12-08 02:30:04 L-G4 episodes: pass 1, 900 new
+2026-12-08 02:30:04 L-G4 episodes: pass 2, 0 new
+2026-12-08 02:30:04 status episodes L-G4 = 900/900
+2026-12-08 02:31:41 L-Q4: 25 episodes this pass (last 5a84fd085542994c784ddaba C0)
+2026-12-08 02:33:10 L-Q4: 50 episodes this pass (last 5ade45c75542992fa25da720 C1)
+2026-12-08 02:34:40 L-Q4: 75 episodes this pass (last 5a7b1c6b55429931da12c9ca C2)
+2026-12-08 02:36:26 L-Q4: 100 episodes this pass (last 5a832ad55542990548d0b1b5 C3)
+2026-12-08 02:37:50 L-Q4: 125 episodes this pass (last 5a83335f5542996488c2e3ec C4)
+2026-12-08 02:39:07 L-Q4: 150 episodes this pass (last 5ac1d4ad5542994d76dccef7 C5)
+2026-12-08 02:40:37 L-Q4: 175 episodes this pass (last 5a848a685542997b5ce3feae C0)
+2026-12-08 02:42:24 L-Q4: 200 episodes this pass (last 5a7b1bb5554299042af8f6d4 C1)
+2026-12-08 02:43:38 L-Q4: 225 episodes this pass (last 5ac536485542996feb3fea2e C2)
+2026-12-08 02:45:19 L-Q4: 250 episodes this pass (last 5a7e02e05542995ed0d1667c C3)
+2026-12-08 02:47:16 L-Q4: 275 episodes this pass (last 5a8f21c755429918e830d195 C4)
+2026-12-08 02:48:43 L-Q4: 300 episodes this pass (last 5ab2ed62554299166977413a C5)
+2026-12-08 02:50:00 L-Q4: 325 episodes this pass (last 5a7647505542992d0ec06089 C0)
+2026-12-08 02:51:37 L-Q4: 350 episodes this pass (last 5a8bbfb15542995e66a474f6 C1)
+2026-12-08 02:52:43 L-Q4: 375 episodes this pass (last 5a75d35d5542992d0ec05ffe C2)
+2026-12-08 02:53:53 L-Q4: 400 episodes this pass (last 5adc6a3b55429947ff173953 C3)
+2026-12-08 02:55:30 L-Q4: 425 episodes this pass (last 5a80afcf554299485f5986b9 C4)
+2026-12-08 02:56:50 L-Q4: 450 episodes this pass (last 5a8a547d55429970aeb70293 C5)
+2026-12-08 02:58:29 L-Q4: 475 episodes this pass (last 5a8637415542994775f60724 C0)
+2026-12-08 03:00:05 L-Q4: 500 episodes this pass (last 5ae2eda355429928c4239570 C1)
+2026-12-08 03:01:18 L-Q4: 525 episodes this pass (last 5ae165aa5542997b2ef7d1d1 C2)
+2026-12-08 03:02:38 L-Q4: 550 episodes this pass (last 5a82a91155429940e5e1a911 C3)
+2026-12-08 03:04:02 L-Q4: 575 episodes this pass (last 5ae1ee6d5542997283cd22fd C4)
+2026-12-08 03:05:13 L-Q4: 600 episodes this pass (last 5ab4e3065542990594ba9cb4 C5)
+2026-12-08 03:06:37 L-Q4: 625 episodes this pass (last 5abe5ee955429976d4830b03 C0)
+2026-12-08 03:07:47 L-Q4: 650 episodes this pass (last 5a74594a55429974ef308be1 C1)
+2026-12-08 03:09:49 L-Q4: 675 episodes this pass (last 5a75d9b4554299109176e5a7 C2)
+2026-12-08 03:11:13 L-Q4: 700 episodes this pass (last 5a87c7dc5542996e4f30891b C3)
+2026-12-08 03:12:19 L-Q4: 725 episodes this pass (last 5abbd85a5542993f40c73be1 C4)
+2026-12-08 03:13:46 L-Q4: 750 episodes this pass (last 5a7de63c5542995f4f4022f5 C5)
+2026-12-08 03:15:17 L-Q4: 775 episodes this pass (last 5a8b017155429949d91db463 C0)
+2026-12-08 03:16:39 L-Q4: 800 episodes this pass (last 5a7c9cc45542990527d554e1 C1)
+2026-12-08 03:18:01 L-Q4: 825 episodes this pass (last 5a7ce0bc55429909bec76863 C2)
+2026-12-08 03:19:28 L-Q4: 850 episodes this pass (last 5a82ebb855429966c78a6a9c C3)
+2026-12-08 03:20:43 L-Q4: 875 episodes this pass (last 5a78d38455429970f5fffd94 C4)
+2026-12-08 03:21:56 L-Q4: 900 episodes this pass (last 5ae504a855429908b63264df C5)
+2026-12-08 03:21:57 L-Q4 episodes: pass 1, 900 new
+2026-12-08 03:21:57 L-Q4 episodes: pass 2, 0 new
+2026-12-08 03:21:58 status episodes L-Q4 = 900/900
+2026-12-08 03:38:38 L-Q2: 25 episodes this pass (last 5a84fd085542994c784ddaba C1)
+2026-12-08 03:40:16 L-Q2: 50 episodes this pass (last 5ade45c75542992fa25da720 C2)
+2026-12-08 03:41:18 L-Q2: 75 episodes this pass (last 5a7b1c6b55429931da12c9ca C3)
+2026-12-08 03:42:25 L-Q2: 100 episodes this pass (last 5a832ad55542990548d0b1b5 C4)
+2026-12-08 03:43:38 L-Q2: 125 episodes this pass (last 5a83335f5542996488c2e3ec C5)
+2026-12-08 03:44:50 L-Q2: 150 episodes this pass (last 5a7e283655429965cec5eaab C0)
+2026-12-08 03:46:12 L-Q2: 175 episodes this pass (last 5a848a685542997b5ce3feae C1)
+2026-12-08 03:47:54 L-Q2: 200 episodes this pass (last 5a7b1bb5554299042af8f6d4 C2)
+2026-12-08 03:49:12 L-Q2: 225 episodes this pass (last 5ac536485542996feb3fea2e C3)
+2026-12-08 03:50:17 L-Q2: 250 episodes this pass (last 5a7e02e05542995ed0d1667c C4)
+2026-12-08 03:51:53 L-Q2: 275 episodes this pass (last 5a8f21c755429918e830d195 C5)
+2026-12-08 03:53:07 L-Q2: 300 episodes this pass (last 5a892d6f55429951533612d1 C0)
+2026-12-08 03:54:20 L-Q2: 325 episodes this pass (last 5a7647505542992d0ec06089 C1)
+2026-12-08 03:55:34 L-Q2: 350 episodes this pass (last 5a8bbfb15542995e66a474f6 C2)
+2026-12-08 03:56:37 L-Q2: 375 episodes this pass (last 5a75d35d5542992d0ec05ffe C3)
+2026-12-08 03:57:46 L-Q2: 400 episodes this pass (last 5adc6a3b55429947ff173953 C4)
+2026-12-08 03:58:49 L-Q2: 425 episodes this pass (last 5a80afcf554299485f5986b9 C5)
+2026-12-08 04:00:04 L-Q2: 450 episodes this pass (last 5a8c301d554299240d9c20cb C0)
+2026-12-08 04:01:40 L-Q2: 475 episodes this pass (last 5a8637415542994775f60724 C1)
+2026-12-08 04:02:53 L-Q2: 500 episodes this pass (last 5ae2eda355429928c4239570 C2)
+2026-12-08 04:03:58 L-Q2: 525 episodes this pass (last 5ae165aa5542997b2ef7d1d1 C3)
+2026-12-08 04:05:21 L-Q2: 550 episodes this pass (last 5a82a91155429940e5e1a911 C4)
+2026-12-08 04:06:33 L-Q2: 575 episodes this pass (last 5ae1ee6d5542997283cd22fd C5)
+2026-12-08 04:07:28 L-Q2: 600 episodes this pass (last 5a865bbf5542991e77181615 C0)
+2026-12-08 04:08:38 L-Q2: 625 episodes this pass (last 5abe5ee955429976d4830b03 C1)
+2026-12-08 04:09:38 L-Q2: 650 episodes this pass (last 5a74594a55429974ef308be1 C2)
+2026-12-08 04:11:08 L-Q2: 675 episodes this pass (last 5a75d9b4554299109176e5a7 C3)
+2026-12-08 04:12:34 L-Q2: 700 episodes this pass (last 5a87c7dc5542996e4f30891b C4)
+2026-12-08 04:13:57 L-Q2: 725 episodes this pass (last 5abbd85a5542993f40c73be1 C5)
+2026-12-08 04:15:18 L-Q2: 750 episodes this pass (last 5a77c74155429967ab105291 C0)
+2026-12-08 04:16:19 L-Q2: 775 episodes this pass (last 5a8b017155429949d91db463 C1)
+2026-12-08 04:17:23 L-Q2: 800 episodes this pass (last 5a7c9cc45542990527d554e1 C2)
+2026-12-08 04:18:50 L-Q2: 825 episodes this pass (last 5a7ce0bc55429909bec76863 C3)
+2026-12-08 04:19:56 L-Q2: 850 episodes this pass (last 5a82ebb855429966c78a6a9c C4)
+2026-12-08 04:21:07 L-Q2: 875 episodes this pass (last 5a78d38455429970f5fffd94 C5)
+2026-12-08 04:22:19 L-Q2 episodes: pass 1, 899 new
+2026-12-08 04:37:23 L-Q2 episodes: pass 2, 0 new
+2026-12-08 04:37:24 status episodes L-Q2 = 899/900
+2026-12-08 04:37:24 END local-agents (exit 0)
+2026-12-08 04:37:24 START local-checks
+2026-12-08 05:14:04 L-Q9 self-check: pass 1, 900 new
+2026-12-08 05:14:04 L-Q9 self-check: pass 2, 0 new
+2026-12-08 05:48:29 L-G4 cross-check: pass 1, 900 new
+2026-12-08 05:48:29 L-G4 cross-check: pass 2, 0 new
+2026-12-08 06:07:02 L-G4 self-check: pass 1, 900 new
+2026-12-08 06:07:03 L-G4 self-check: pass 2, 0 new
+2026-12-08 06:28:15 L-Q9 cross-check: pass 1, 900 new
+2026-12-08 06:28:15 L-Q9 cross-check: pass 2, 0 new
+2026-12-08 06:50:46 L-Q4 cross-check: pass 1, 900 new
+2026-12-08 06:50:47 L-Q4 cross-check: pass 2, 0 new
+2026-12-08 07:16:39 L-Q2 cross-check: pass 1, 898 new
+2026-12-08 07:16:41 L-Q2 cross-check: pass 2, 1 new
+2026-12-08 07:16:41 L-Q2 cross-check: pass 3, 0 new
+2026-12-08 07:44:58 L-Q4 self-check: pass 1, 900 new
+2026-12-08 07:44:59 L-Q4 self-check: pass 2, 0 new
+2026-12-08 08:01:45 L-Q2 self-check: pass 1, 899 new
+2026-12-08 08:01:45 L-Q2 self-check: pass 2, 0 new
+2026-12-08 08:01:45 status local checks = done
+2026-12-08 08:01:45 END local-checks (exit 0)
+2026-12-08 08:01:45 START local-tier3
+2026-12-08 08:01:46 local Tier 3 not applicable: OpenRouter Qwen 3.5 9B pinned to primeintellect/bf16
+2026-12-08 08:01:46 status local tier3 = not applicable (OpenRouter pin available)
+2026-12-08 08:01:46 END local-tier3 (exit 0)
+2026-12-08 08:01:46 START local-tier3-cross
+2026-12-08 08:24:31 O-Q9-off cross-check (gemma4:e4b): pass 1, 900 new
+2026-12-08 08:24:31 O-Q9-off cross-check (gemma4:e4b): pass 2, 0 new
+2026-12-08 08:58:54 O-Q9-on cross-check (gemma4:e4b): pass 1, 900 new
+2026-12-08 08:58:54 O-Q9-on cross-check (gemma4:e4b): pass 2, 0 new
+2026-12-08 08:58:54 status local tier3 cross = done
+2026-12-08 08:58:55 END local-tier3-cross (exit 0)
+2026-12-08 08:58:55 run_local.sh finished

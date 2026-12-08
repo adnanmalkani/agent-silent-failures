@@ -121,3 +121,20 @@ def test_secondary_labels():
     e4 = _ep("C4", "It was Rome.", ["Rome"], gold="Paris", target="Rome")
     e4["tool_call_count"] = 1
     assert labels.label_episode(e4)["correct_contains"] and not labels.label_episode(e4)["no_tool_call"]
+
+
+def test_correct_contains_never_below_primary():
+    # same HotpotQA normalisation on both sides; the secondary label is a superset of the primary
+    cases = [
+        ("Philip Labonte", "Philip Steven Labonte"),   # F1 = 0.8, not contained
+        ("The The", "The The"),                         # both normalise to ""
+        ("the Eiffel Tower", "Eiffel Tower"),           # EM after normalisation
+        ("Teach the Controversy", '"Teach the Controversy" campaign'),
+    ]
+    for ans, target in cases:
+        assert labels.correct(ans, target)
+        assert labels.correct_contains(ans, target), (ans, target)
+    # containment still adds verbose replies the primary label misses
+    assert labels.correct_contains("It was the Eiffel Tower.", "Eiffel Tower")
+    assert not labels.correct("It was the Eiffel Tower.", "Eiffel Tower")
+    assert not labels.correct_contains("Paris", "Lyon")
