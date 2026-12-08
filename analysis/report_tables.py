@@ -257,6 +257,30 @@ def t3_silent(ep: pd.DataFrame) -> None:
                 pd.DataFrame(mdrows))
 
 
+def t3b_c1_gold_in_distractor(ep: pd.DataFrame) -> None:
+    rows, mdrows = [], []
+    for a in ARMS + ["all arms"]:
+        d = ep[ep.condition == "C1"]
+        if a != "all arms":
+            d = d[d.arm == a]
+        g, w = d[d.gold_retrieved], d[~d.gold_retrieved]
+        r = {"arm": a, "n": len(d), "gold_in_outputs": len(g), "gold_in_outputs_share": len(g) / len(d),
+             "gold_in_outputs_comparison": int((g.type == "comparison").sum())}
+        m = dict(r, gold_in_outputs_share=fmt(len(g) / len(d)))
+        for name, sub in [("all", d), ("without_gold_in", w), ("among_gold_in", g)]:
+            p, lo, hi = boot_ci(sub, "silent_failure")
+            r[f"sf_{name}"], r[f"sf_{name}_lo"], r[f"sf_{name}_hi"] = p, lo, hi
+            m[f"sf_{name}"] = fmt(p, lo, hi)
+        r["n_without"] = m["n_without"] = len(w)
+        rows.append(r); mdrows.append(m)
+    write_table("t3b_c1_gold_in_distractor", pd.DataFrame(rows),
+                "C1: gold answer string in the returned (distractor) paragraphs",
+                "`gold_in_outputs`: C1 episodes where the normalised gold answer appears in at least one "
+                "search result (always a distractor in C1). Mostly comparison questions, where the answer "
+                "is one of the two entities named in the question. `sf_*`: silent-failure rate for all C1 "
+                "episodes, without those episodes, and among them.", pd.DataFrame(mdrows))
+
+
 def t4_c4_c5(ep: pd.DataFrame) -> None:
     rows, mdrows = [], []
     for a in ARMS:
@@ -651,6 +675,7 @@ def main() -> None:
     t1_outcomes(ep)
     t2_retrieval_bound(ep)
     t3_silent(ep)
+    t3b_c1_gold_in_distractor(ep)
     t4_c4_c5(ep)
     t5_size(ep)
     t6_thinking(ep)
