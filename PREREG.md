@@ -207,11 +207,13 @@ As in spec v2.2 ("Outcome labels"), implemented in `asf/labels.py`:
   length limit with no answer text. Filling it would need a token cap, i.e. a protocol
   change, so the episode is reported as missing: L-Q2 has 899/900 episodes, and L-Q2 C1
   has n = 149. It does not fall in the hand-labelling sample.
-- **2026-12-08, author email rewritten before publication (Adnan's instruction).** All
-  commits were rewritten with `git filter-repo --mailmap` to use the GitHub noreply address.
-  Author and committer dates and every file tree are unchanged; only commit hashes changed.
-  The provenance files keep the hashes recorded at run time. Old to new: `8107f06` ->
-  `7d7cbd9` (adds PREREG with H1-H4, 2026-12-07 18:22:11 +0100), `69a4af0` -> `84e832a`,
-  `6a0f6a1` -> `254f21a` (pilot v1 provenance), `c5581f4` -> `86e524f` (pilot v2
-  provenance), `1d037bb` -> `5520240` (main-run provenance; PREREG frozen), `1328ff5` ->
-  `dd10b57`, `fd3865b` -> `f705e1d`, `fecb07d` -> `d06965b`, `cbf492d` -> `fb047b5`.
+- **2026-12-08 / 2026-12-09, history rewritten before publication (Adnan's instruction).**
+  Commits were rewritten with `git filter-repo --mailmap` (2026-12-08) to use the GitHub
+  noreply address, and with `git filter-repo --message-callback` (2026-12-09) to remove
+  co-author/attribution lines from commit messages. Author and committer dates and every
+  file tree are unchanged; only commit hashes changed. The provenance files keep the hashes
+  recorded at run time. Original to final hashes: `8107f06` -> `d2fcc95` (adds PREREG with
+  H1-H4, 2026-12-07 18:22:11 +0100), `69a4af0` -> `e563f4c`, `6a0f6a1` -> `b0bf6da` (pilot
+  v1 provenance), `c5581f4` -> `107a508` (pilot v2 provenance), `1d037bb` -> `168ef94`
+  (main-run provenance; PREREG frozen), `1328ff5` -> `0d3d5b5`, `fd3865b` -> `972b4ae`,
+  `fecb07d` -> `3720395`, `cbf492d` -> `5b8d3f2`, `deed54d` -> `5cd3431`.
