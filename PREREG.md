@@ -217,3 +217,28 @@ As in spec v2.2 ("Outcome labels"), implemented in `asf/labels.py`:
   v1 provenance), `c5581f4` -> `107a508` (pilot v2 provenance), `1d037bb` -> `168ef94`
   (main-run provenance; PREREG frozen), `1328ff5` -> `0d3d5b5`, `fd3865b` -> `972b4ae`,
   `fecb07d` -> `3720395`, `cbf492d` -> `5b8d3f2`, `deed54d` -> `5cd3431`.
+
+## Exploratory analyses (added 2026-12-11, after the main run)
+
+All analyses below use only the saved main-run data in `results/` (no new model or API calls)
+and are reported separately from the pre-registered primary tests above:
+
+- **Thinking-arm search-budget exhaustion.** Mean and median `tool_call_count` and share of
+  episodes reaching the 3-call budget per arm and condition, to examine search persistence
+  under thinking on vs off (`O-Q9-on` vs `O-Q9-off`) and check whether the 3-call cap is
+  binding (`results/tables/t9f_exp_tool_calls.*`).
+- **C1–C3-only self-check vs cross-check comparison.** Checker recall (with 95% bootstrap
+  CIs over questions) and exact McNemar test of self-check vs cross-check restricted to
+  C1–C3 silent failures only, paired with the false-positive rate on C0 and C5 correct
+  answers, to separate silent-failure detection from answer-format EM/F1 noise in C0/C4/C5
+  (`results/tables/t9b_exp_checker_c1_c3.*`, `results/tables/t9c_exp_mcnemar_c1_c3.*`).
+- **Rule-or-cross combined checker (`rule ∪ cross`).** Precision, recall, and C0/C5
+  false-positive rate of flagging an episode whenever either the rule check or the
+  cross-check returns `FLAG`, computed both across all six conditions and on C1–C3 silent
+  failures (`results/tables/t9a_exp_checker_all_with_union.*`,
+  `results/tables/t9b_exp_checker_c1_c3.*`).
+- **Supporting diagnostics.** Per-condition checker recall for `O-Q9-on` and non-abstaining
+  answer-length verbosity across arms (`results/tables/t9d_exp_oq9_on_by_condition.*`,
+  `results/tables/t9e_exp_answer_lengths.*`), and C1 silent-answer wrongness under both
+  the primary EM/F1 label and the lenient containment label
+  (`results/tables/t9g_exp_c1_wrongness.*`).
