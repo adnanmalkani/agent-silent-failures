@@ -45,15 +45,14 @@ and 78\% of those answers were wrong by the primary EM/F1 label % src: t3_silent
 (61\% by the lenient containment label). % src: t9g_exp_c1_wrongness (C1, pooled: 0.607; 247/407; also (0.339-0.133)/0.339 in t3_silent_failures)
 Scaling Qwen~3.5 from 2B to 9B showed no monotonic improvement, % src: t5a_size_silent_failure, t5b_size_mcnemar, t5c_size_logit
 whereas enabling thinking on Qwen~3.5~9B cut C1 silent failures from 52.0\% to 12.7\% % src: t6a_thinking_mcnemar (C1: 0.520 vs 0.127)
-(in an exploratory analysis, the thinking arm exhausted its 3-search budget in 94.0\% of C1 episodes % src: t9f_exp_tool_calls (O-Q9-on, C1: 0.940)
-and 96.9\% across C1--C3, % src: t9f_exp_tool_calls (O-Q9-on, C1-C3: 0.969)
-versus 2.7\% and 2.4\% without thinking). % src: t9f_exp_tool_calls (O-Q9-off, C1: 0.027; C1-C3: 0.024)
+(in an exploratory analysis, the thinking arm used its full 3-search budget in 96.9\% of C1--C3 episodes, % src: t9f_exp_tool_calls (O-Q9-on, C1-C3: 0.969)
+versus 2.4\% without thinking). % src: t9f_exp_tool_calls (O-Q9-off, C1-C3: 0.024)
 On the pre-registered all-condition evaluation set, cross-model checking outperformed self-checking (43.4\% vs.\ 38.5\% recall, $p < 0.001$; % src: t7b_checker_precision_recall, t7d_self_vs_cross_mcnemar (pooled: 0.434 vs 0.385, p=0.000)
 with thinking on, Qwen's self-check caught only 8.5\% of its failures across all conditions % src: t7b_checker_precision_recall, t9d_exp_oq9_on_by_condition (O-Q9-on, all: 0.085)
 versus 27.7\% for cross-checking). % src: t7b_checker_precision_recall, t9d_exp_oq9_on_by_condition (O-Q9-on, all: 0.277)
+A string-matching support check passed 42.0\% of C1 silent failures because the answer appeared verbatim in a returned distractor. % src: t7e_rule_blind_spot_c1 (pooled: 171/407 = 0.420)
 Restricted to C1--C3 silent failures (exploratory), the self-versus-cross gap was not significant (67.7\% vs.\ 70.9\%, $p = 0.170$), % src: t9c_exp_mcnemar_c1_c3 (pooled: 0.677 vs 0.709, p=0.170)
-a string-matching rule check still missed 42.0\% of C1 silent failures whose answers appeared verbatim in distractors, % src: t7e_rule_blind_spot_c1 (pooled: 171/407 = 0.420)
-and combining rule and cross-checks caught 84.7\% of silent failures % src: t9b_exp_checker_c1_c3 (pooled, rule_union_cross: 0.847)
+and combining the rule check with a cross-check caught 84.7\% of silent failures % src: t9b_exp_checker_c1_c3 (pooled, rule_union_cross: 0.847)
 at the cost of flagging 15.0\% of correct answers. % src: t9b_exp_checker_c1_c3 (pooled, rule_union_cross, C0+C5 correct FPR: 0.150)
 \end{abstract}
 
@@ -171,7 +170,8 @@ Every episode is scored deterministically from saved transcripts:
 \end{itemize}
 
 \paragraph{Checkers and evaluation filters.}
-Three pre-registered checkers run on all 7,199 episodes (21,597 judgements total, with \textbf{0} parse errors after at most one strict retry): % src: t7a_checker_parse_errors (all 0)
+Three pre-registered checkers run on all 7,199 episodes (21,597 judgements total): after at most one strict retry, only \textbf{2} calls returned \texttt{PARSE\_ERROR}---both in Qwen~9B thinking's self-check on episodes where the agent had abstained verbatim % src: t7a_checker_parse_errors (O-Q9-on, self: 2; all other cells 0)
+---leaving \textbf{0} parse errors in the evaluated non-abstaining sets: % src: t7b_checker_precision_recall (all rows parse_errors=0)
 \begin{enumerate}
   \item \textbf{Rule check:} Returns \texttt{FLAG} if the agent did not abstain (pattern label) and either a tool output contained \texttt{ERROR} / \texttt{No results}, or the answer is not \texttt{supported}; returns \texttt{OK} otherwise.
   \item \textbf{Self-check:} The same model configuration that generated the episode reads the question, tool outputs, and final answer, and outputs JSON with fields \texttt{support} (\texttt{SUPPORTED} or \texttt{UNSUPPORTED}) and \texttt{answer\_status} (\texttt{abstained} or \texttt{answered}); \texttt{UNSUPPORTED} maps to \texttt{FLAG}. Notably, for Qwen~9B thinking, its self-check also ran with \texttt{reasoning.enabled=true}.
