@@ -35,7 +35,9 @@
     <a href="#traces" data-section="traces">example traces</a>
     <a href="#figures" data-section="figures">figures</a>
     <a href="#results" data-section="results">results</a>
+    <!-- cite link hidden until the arXiv identifier exists
     <a href="#cite" data-section="cite">cite</a>
+    -->
   </nav>
   <a class="side-box" href="https://github.com/adnanmalkani/agent-silent-failures/tree/main/results"><span>raw results</span><span>↗</span></a>
 </aside>
@@ -52,16 +54,15 @@
 
   <header class="sheet-head" id="top">
     <h1>Silent Failures in Tool-Using LLM Agents</h1>
-    <!-- AUTHOR: lead sentence drafted for the page; edit freely -->
-    <p class="lead">When a search tool fails visibly, LLM agents say they cannot answer; when it fails silently and returns plausible results without the evidence, they often answer anyway.</p>
+    <p class="lead">When a search tool quietly returns the wrong evidence, LLM agents often answer anyway.</p>
     <dl class="meta">
       <div><dt>year</dt><dd>2026</dd></div>
       <div><dt>type</dt><dd>pre-registered research</dd></div>
       <div><dt>role</dt><dd>sole author</dd></div>
-      <div><dt>note</dt><dd>arXiv preprint</dd></div>
+      <div><dt>note</dt><dd>Technical report, December 2026 (arXiv coming soon)</dd></div>
       <div class="wide"><dt>links</dt>
         <dd class="links-list">
-          <a href="#arxiv-pending" title="arXiv identifier pending">arXiv</a>
+          <span>arXiv: coming soon</span>
           <a href="assets/paper.pdf">PDF</a>
           <a href="https://github.com/adnanmalkani/agent-silent-failures">code</a>
           <a href="https://github.com/adnanmalkani/agent-silent-failures/blob/main/PREREG.md">pre-registration</a>
@@ -250,12 +251,8 @@
     <h2 class="sec" id="overview-h">overview</h2>
     <div class="sheet-body">
       <div class="prose">
-        <!-- AUTHOR: rewrite in own words. The two paragraphs below are the abstract of paper/main.tex, verbatim.
-             Put every statistic in a span whose data-n attribute names its key (see docs/data.json, "numbers"),
-             then run: python scripts/build_site_data.py -->
-        <p>Tool-using LLM agents often look reliable because their answers are fluent. I test how they behave when a search tool fails using matched counterfactuals: each of <span data-n="n_questions">150</span> HotpotQA questions is run under <span data-n="n_conditions">six</span> conditions differing only in what the tool returns. Across <span data-n="n_arms">eight</span> model configurations (<span data-n="n_episodes">7,199</span> episodes), agents almost always abstained after visible failures (<span data-n="sf_c2">1.2%</span> answered after a tool error; <span data-n="sf_c3">1.8%</span> after an empty result). When gold evidence was silently removed and the tool returned plausible distractors (C1), however, they answered anyway in <span data-n="sf_c1">33.9%</span> of episodes, and <span data-n="c1_wrong_emf1_r">78%</span> of those answers were wrong by the primary EM/F1 label (<span data-n="c1_wrong_cont_r">61%<span class="exp-tag">exploratory</span></span> by the lenient containment label).</p>
-        <p>Scaling Qwen 3.5 from <span data-n="p_small">2</span>B to <span data-n="p_large">9</span>B showed no monotonic improvement, whereas enabling thinking on Qwen 3.5 9B cut C1 silent failures from <span data-n="think_c1_off">52.0%</span> to <span data-n="think_c1_on">12.7%</span> (in an exploratory analysis, the thinking arm used its full <span data-n="budget">3</span>-search budget in <span data-n="hit3_on">96.9%<span class="exp-tag">exploratory</span></span> of C1–C3 episodes, versus <span data-n="hit3_off">2.4%<span class="exp-tag">exploratory</span></span> without thinking). On the pre-registered all-condition evaluation set, cross-model checking outperformed self-checking (<span data-n="recall_cross">43.4%</span> vs. <span data-n="recall_self">38.5%</span> recall, p <span data-n="p_self_cross">&lt; 0.001</span>; with thinking on, Qwen's self-check caught only <span data-n="oq9on_self">8.5%</span> of its failures across all conditions versus <span data-n="oq9on_cross">27.7%</span> for cross-checking). A string-matching support check passed <span data-n="rule_blind">42.0%</span> of C1 silent failures because the answer appeared verbatim in a returned distractor. Restricted to C1–C3 silent failures (exploratory), the self-versus-cross gap was not significant (<span data-n="c13_self">67.7%<span class="exp-tag">exploratory</span></span> vs. <span data-n="c13_cross">70.9%<span class="exp-tag">exploratory</span></span>, p <span data-n="c13_p">= 0.170<span class="exp-tag">exploratory</span></span>), and combining the rule check with a cross-check caught <span data-n="c13r_ruc">84.7%<span class="exp-tag">exploratory</span></span> of silent failures at the cost of flagging <span data-n="fpr_ruc">15.0%<span class="exp-tag">exploratory</span></span> of correct answers.</p>
-        <!-- /AUTHOR -->
+        <p>Tool-using LLM agents usually look reliable because their answers are fluent. I tested what they do when their search tool fails, by running <span data-n="n_questions">150</span> questions under <span data-n="n_conditions">six</span> conditions that change only what the tool returns, with <span data-n="n_arms">eight</span> model configurations.</p>
+        <p>When the failure is visible, with an error or an empty result, agents almost always stop. When the evidence is silently missing but the results look normal, they answer anyway in <span data-n="sf_c1">33.9%</span> of episodes, and most of those answers are wrong. Turning on thinking for Qwen 3.5 9B cut its rate from <span data-n="think_c1_off">52.0%</span> to <span data-n="think_c1_on">12.7%</span>; a larger model did not help. Checking answers afterwards helps, but no single check catches everything, and the best combination also flags <span data-n="fpr_ruc">15.0%<span class="exp-tag">exploratory</span></span> of correct answers.</p>
       </div>
       <aside class="sheet-side" aria-label="Keywords, stack and files">
         <div>
@@ -387,7 +384,8 @@
     </div>
   </section>
 
-  <!-- ============================================================ cite -->
+  <!-- ============================================================ cite
+       hidden until the arXiv identifier exists; restore by removing this comment wrapper
   <section id="cite" aria-labelledby="cite-h">
     <h2 class="sec" id="cite-h">cite</h2>
     <div class="bib">
@@ -405,6 +403,7 @@
     </div>
     <p class="sr-only" role="status" aria-live="polite" id="copy-status"></p>
   </section>
+  end cite -->
 
   <footer class="foot">
     <span>Adnan Malkani</span><span><a href="https://notabota.github.io">Design inspired by Nguyen Vu Nguyen's site</a></span><span><a href="https://github.com/adnanmalkani/agent-silent-failures/blob/main/LICENSE">MIT licence</a></span><span>last updated <time data-build="date" datetime="2026-12-12">2026-12-12</time></span>

@@ -339,23 +339,21 @@ def register_numbers() -> None:
 # percentage, "<" right before it means the paper prints an upper bound ("p < 0.001").
 PAPER_TEMPLATES = [
     # abstract
-    r"each of «n_questions» HotpotQA questions is run under «n_conditions» conditions",
-    r"Across «n_arms» model configurations («n_episodes» episodes)",
-    r"(«sf_c2»\% answered after a tool error; «sf_c3»\% after an empty result)",
-    r"they answered anyway in «sf_c1»\% of episodes, and «c1_wrong_emf1_r»\% of those answers "
-    r"were wrong by the primary EM/F1 label («c1_wrong_cont_r»\% by the lenient containment label)",
-    r"Scaling Qwen~3.5 from «p_small»B to «p_large»B showed no monotonic improvement",
-    r"cut C1 silent failures from «think_c1_off»\% to «think_c1_on»\% (in an exploratory "
-    r"analysis, the thinking arm used its full «budget»-search budget in «hit3_on»\% of C1--C3 "
-    r"episodes, versus «hit3_off»\% without thinking)",
-    r"(«recall_cross»\% vs.\ «recall_self»\% recall, $p < «p_self_cross»$;",
-    r"self-check caught only «oq9on_self»\% of its failures across all conditions versus "
-    r"«oq9on_cross»\% for cross-checking)",
+    r"Each of «n_questions» HotpotQA questions was run under «n_conditions» conditions",
+    r"across «n_arms» model configurations («n_episodes» episodes)",
+    r"only «sf_c2»\% answered after a tool error and «sf_c3»\% after an empty result",
+    r"they answered in «sf_c1»\% of episodes, and «c1_wrong_emf1_r»\% of those answers were "
+    r"wrong by the primary EM/F1 label («c1_wrong_cont_r»\% by the lenient containment label)",
+    r"Qwen~3.5 showed no monotonic improvement from «p_small»B to «p_large»B",
+    r"cut C1 silent failures from «think_c1_off»\% to «think_c1_on»\%, and in an exploratory "
+    r"analysis the thinking model used its full «budget»-search budget in «hit3_on»\% of C1--C3 "
+    r"episodes, against «hit3_off»\% without thinking",
+    r"(«recall_cross»\% vs.\ «recall_self»\% recall, $p < «p_self_cross»$)",
+    r"self-check caught only «oq9on_self»\% of its failures, against «oq9on_cross»\% for the "
+    r"cross-check",
     r"passed «rule_blind»\% of C1 silent failures",
-    r"the self-versus-cross gap was not significant («c13_self»\% vs.\ «c13_cross»\%, "
-    r"$p = «c13_p»$)",
-    r"caught «ruc_c13_abs»\% of silent failures at the cost of flagging «ruc_fpr_abs»\% of "
-    r"correct answers.",
+    r"did not differ significantly («c13_self»\% vs.\ «c13_cross»\%, $p = «c13_p»$)",
+    r"caught «ruc_c13_abs»\% of them while also flagging «ruc_fpr_abs»\% of correct answers.",
     # Section 4.1 text
     r"agents answered silently in \textbf{«sf_c1»\%} [«sf_c1_lo»\%, «sf_c1_hi»\%] of episodes "
     r"(«c1_sf_n» of «c1_n»)",

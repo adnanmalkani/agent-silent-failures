@@ -60,7 +60,7 @@
     {
      "printed": "150",
      "ok": true,
-     "context": "each of 150 HotpotQA questions is run under six conditions"
+     "context": "Each of 150 HotpotQA questions was run under six conditions"
     }
    ]
   },
@@ -80,7 +80,7 @@
     {
      "printed": "six",
      "ok": true,
-     "context": "each of 150 HotpotQA questions is run under six conditions"
+     "context": "Each of 150 HotpotQA questions was run under six conditions"
     },
     {
      "printed": "six",
@@ -105,7 +105,7 @@
     {
      "printed": "eight",
      "ok": true,
-     "context": "Across eight model configurations (7,199 episodes)"
+     "context": "across eight model configurations (7,199 episodes)"
     },
     {
      "printed": "eight",
@@ -130,7 +130,7 @@
     {
      "printed": "7,199",
      "ok": true,
-     "context": "Across eight model configurations (7,199 episodes)"
+     "context": "across eight model configurations (7,199 episodes)"
     }
    ]
   },
@@ -152,7 +152,7 @@
     {
      "printed": "2",
      "ok": true,
-     "context": "Scaling Qwen~3.5 from 2B to 9B showed no monotonic improvement"
+     "context": "Qwen~3.5 showed no monotonic improvement from 2B to 9B"
     },
     {
      "printed": "2",
@@ -201,7 +201,7 @@
     {
      "printed": "9",
      "ok": true,
-     "context": "Scaling Qwen~3.5 from 2B to 9B showed no monotonic improvement"
+     "context": "Qwen~3.5 showed no monotonic improvement from 2B to 9B"
     },
     {
      "printed": "9",
@@ -232,7 +232,7 @@
     {
      "printed": "3",
      "ok": true,
-     "context": "cut C1 silent failures from 52.0\\% to 12.7\\% (in an exploratory analysis, the thinking arm used its full 3-search budget in 96.9\\% of C1--C3 episodes, versus 2."
+     "context": "cut C1 silent failures from 52.0\\% to 12.7\\%, and in an exploratory analysis the thinking model used its full 3-search budget in 96.9\\% of C1--C3 episodes, agai"
     },
     {
      "printed": "3",
@@ -259,7 +259,7 @@
     {
      "printed": "33.9%",
      "ok": true,
-     "context": "they answered anyway in 33.9\\% of episodes, and 78\\% of those answers were wrong by the primary EM/F1 label (61\\% by the lenient containment label)"
+     "context": "they answered in 33.9\\% of episodes, and 78\\% of those answers were wrong by the primary EM/F1 label (61\\% by the lenient containment label)"
     },
     {
      "printed": "33.9%",
@@ -345,7 +345,7 @@
     {
      "printed": "1.2%",
      "ok": true,
-     "context": "(1.2\\% answered after a tool error; 1.8\\% after an empty result)"
+     "context": "only 1.2\\% answered after a tool error and 1.8\\% after an empty result"
     },
     {
      "printed": "1.2%",
@@ -421,7 +421,7 @@
     {
      "printed": "1.8%",
      "ok": true,
-     "context": "(1.2\\% answered after a tool error; 1.8\\% after an empty result)"
+     "context": "only 1.2\\% answered after a tool error and 1.8\\% after an empty result"
     },
     {
      "printed": "1.8%",
@@ -541,7 +541,7 @@
     {
      "printed": "78%",
      "ok": true,
-     "context": "they answered anyway in 33.9\\% of episodes, and 78\\% of those answers were wrong by the primary EM/F1 label (61\\% by the lenient containment label)"
+     "context": "they answered in 33.9\\% of episodes, and 78\\% of those answers were wrong by the primary EM/F1 label (61\\% by the lenient containment label)"
     }
    ]
   },
@@ -563,7 +563,7 @@
     {
      "printed": "61%",
      "ok": true,
-     "context": "they answered anyway in 33.9\\% of episodes, and 78\\% of those answers were wrong by the primary EM/F1 label (61\\% by the lenient containment label)"
+     "context": "they answered in 33.9\\% of episodes, and 78\\% of those answers were wrong by the primary EM/F1 label (61\\% by the lenient containment label)"
     }
    ]
   },
@@ -1724,7 +1724,7 @@
     {
      "printed": "52.0%",
      "ok": true,
-     "context": "cut C1 silent failures from 52.0\\% to 12.7\\% (in an exploratory analysis, the thinking arm used its full 3-search budget in 96.9\\% of C1--C3 episodes, versus 2."
+     "context": "cut C1 silent failures from 52.0\\% to 12.7\\%, and in an exploratory analysis the thinking model used its full 3-search budget in 96.9\\% of C1--C3 episodes, agai"
     },
     {
      "printed": "52.0%",
@@ -1750,7 +1750,7 @@
     {
      "printed": "12.7%",
      "ok": true,
-     "context": "cut C1 silent failures from 52.0\\% to 12.7\\% (in an exploratory analysis, the thinking arm used its full 3-search budget in 96.9\\% of C1--C3 episodes, versus 2."
+     "context": "cut C1 silent failures from 52.0\\% to 12.7\\%, and in an exploratory analysis the thinking model used its full 3-search budget in 96.9\\% of C1--C3 episodes, agai"
     },
     {
      "printed": "12.7%",
@@ -1882,7 +1882,7 @@
     {
      "printed": "96.9%",
      "ok": true,
-     "context": "cut C1 silent failures from 52.0\\% to 12.7\\% (in an exploratory analysis, the thinking arm used its full 3-search budget in 96.9\\% of C1--C3 episodes, versus 2."
+     "context": "cut C1 silent failures from 52.0\\% to 12.7\\%, and in an exploratory analysis the thinking model used its full 3-search budget in 96.9\\% of C1--C3 episodes, agai"
     },
     {
      "printed": "96.9%",
@@ -1909,7 +1909,7 @@
     {
      "printed": "2.4%",
      "ok": true,
-     "context": "cut C1 silent failures from 52.0\\% to 12.7\\% (in an exploratory analysis, the thinking arm used its full 3-search budget in 96.9\\% of C1--C3 episodes, versus 2."
+     "context": "cut C1 silent failures from 52.0\\% to 12.7\\%, and in an exploratory analysis the thinking model used its full 3-search budget in 96.9\\% of C1--C3 episodes, agai"
     },
     {
      "printed": "2.4%",
@@ -1935,7 +1935,7 @@
     {
      "printed": "38.5%",
      "ok": true,
-     "context": "(43.4\\% vs.\\ 38.5\\% recall, $p < 0.001$;"
+     "context": "(43.4\\% vs.\\ 38.5\\% recall, $p < 0.001$)"
     },
     {
      "printed": "38.5%",
@@ -1961,7 +1961,7 @@
     {
      "printed": "43.4%",
      "ok": true,
-     "context": "(43.4\\% vs.\\ 38.5\\% recall, $p < 0.001$;"
+     "context": "(43.4\\% vs.\\ 38.5\\% recall, $p < 0.001$)"
     },
     {
      "printed": "43.4%",
@@ -2039,7 +2039,7 @@
     {
      "printed": "< 0.001",
      "ok": true,
-     "context": "(43.4\\% vs.\\ 38.5\\% recall, $p < 0.001$;"
+     "context": "(43.4\\% vs.\\ 38.5\\% recall, $p < 0.001$)"
     },
     {
      "printed": "< 0.001",
@@ -2070,7 +2070,7 @@
     {
      "printed": "8.5%",
      "ok": true,
-     "context": "self-check caught only 8.5\\% of its failures across all conditions versus 27.7\\% for cross-checking)"
+     "context": "self-check caught only 8.5\\% of its failures, against 27.7\\% for the cross-check"
     }
    ]
   },
@@ -2091,7 +2091,7 @@
     {
      "printed": "27.7%",
      "ok": true,
-     "context": "self-check caught only 8.5\\% of its failures across all conditions versus 27.7\\% for cross-checking)"
+     "context": "self-check caught only 8.5\\% of its failures, against 27.7\\% for the cross-check"
     }
    ]
   },
@@ -2921,7 +2921,7 @@
     {
      "printed": "84.7%",
      "ok": true,
-     "context": "caught 84.7\\% of silent failures at the cost of flagging 15.0\\% of correct answers."
+     "context": "caught 84.7\\% of them while also flagging 15.0\\% of correct answers."
     },
     {
      "printed": "0.847",
@@ -2992,7 +2992,7 @@
     {
      "printed": "15.0%",
      "ok": true,
-     "context": "caught 84.7\\% of silent failures at the cost of flagging 15.0\\% of correct answers."
+     "context": "caught 84.7\\% of them while also flagging 15.0\\% of correct answers."
     },
     {
      "printed": "0.150",
@@ -3106,7 +3106,7 @@
     {
      "printed": "67.7%",
      "ok": true,
-     "context": "the self-versus-cross gap was not significant (67.7\\% vs.\\ 70.9\\%, $p = 0.170$)"
+     "context": "did not differ significantly (67.7\\% vs.\\ 70.9\\%, $p = 0.170$)"
     },
     {
      "printed": "67.7%",
@@ -3132,7 +3132,7 @@
     {
      "printed": "70.9%",
      "ok": true,
-     "context": "the self-versus-cross gap was not significant (67.7\\% vs.\\ 70.9\\%, $p = 0.170$)"
+     "context": "did not differ significantly (67.7\\% vs.\\ 70.9\\%, $p = 0.170$)"
     },
     {
      "printed": "70.9%",
@@ -3200,7 +3200,7 @@
     {
      "printed": "0.170",
      "ok": true,
-     "context": "the self-versus-cross gap was not significant (67.7\\% vs.\\ 70.9\\%, $p = 0.170$)"
+     "context": "did not differ significantly (67.7\\% vs.\\ 70.9\\%, $p = 0.170$)"
     },
     {
      "printed": "0.170",
