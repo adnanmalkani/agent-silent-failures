@@ -28,7 +28,7 @@
 
 \title{Silent Failures in Tool-Using LLM Agents\thanks{Code, raw episodes, checker logs, hand labels, and pre-registration: \url{https://github.com/adnanmalkani/agent-silent-failures}.}}
 \author{Adnan Malkani\\
-Independent researcher\\
+Sapienza University of Rome\\
 \texttt{malkani.2245334@studenti.uniroma1.it}}
 \date{December 2026}
 
@@ -36,51 +36,51 @@ Independent researcher\\
 \maketitle
 
 \begin{abstract}
-Tool-using LLM agents often look reliable because their answers are fluent. I test how they behave when a search tool fails using matched counterfactuals: each of 150 HotpotQA questions % design: PREREG.md (N=150; verified in t1_outcomes_by_arm_condition)
-is run under six conditions % design: PREREG.md (C0-C5; verified in t1_outcomes_by_arm_condition)
-differing only in what the tool returns. Across eight model configurations (7,199 episodes), % src: t0_arms (7*900 + 899 = 7199)
-agents almost always abstained after visible failures (1.2\% answered after a tool error; % src: t3_silent_failures (all arms, C2: 0.012)
-1.8\% after an empty result). % src: t3_silent_failures (all arms, C3: 0.018)
-When gold evidence was silently removed and the tool returned plausible distractors (C1), however, they answered anyway in 33.9\% of episodes, % src: t3_silent_failures (all arms, C1: 0.339)
+Tool-using LLM agents often look reliable because their answers are fluent. I tested what they do when their search tool fails. Each of 150 HotpotQA questions % design: PREREG.md (N=150; verified in t1_outcomes_by_arm_condition)
+was run under six conditions % design: PREREG.md (C0-C5; verified in t1_outcomes_by_arm_condition)
+that differ only in what the tool returns, across eight model configurations (7,199 episodes). % src: t0_arms (7*900 + 899 = 7199)
+When the failure was visible, agents almost always stopped: only 1.2\% answered after a tool error % src: t3_silent_failures (all arms, C2: 0.012)
+and 1.8\% after an empty result. % src: t3_silent_failures (all arms, C3: 0.018)
+When the gold evidence was removed but the tool still returned normal-looking paragraphs (C1), they answered in 33.9\% of episodes, % src: t3_silent_failures (all arms, C1: 0.339)
 and 78\% of those answers were wrong by the primary EM/F1 label % src: t3_silent_failures (all arms, C1: 0.776; 316/407 in t9g_exp_c1_wrongness)
 (61\% by the lenient containment label). % src: t9g_exp_c1_wrongness (C1, pooled: 0.607; 247/407; also (0.339-0.133)/0.339 in t3_silent_failures)
-Scaling Qwen~3.5 from 2B to 9B showed no monotonic improvement, % src: t5a_size_silent_failure, t5b_size_mcnemar, t5c_size_logit
-whereas enabling thinking on Qwen~3.5~9B cut C1 silent failures from 52.0\% to 12.7\% % src: t6a_thinking_mcnemar (C1: 0.520 vs 0.127)
-(in an exploratory analysis, the thinking arm used its full 3-search budget in 96.9\% of C1--C3 episodes, % src: t9f_exp_tool_calls (O-Q9-on, C1-C3: 0.969)
-versus 2.4\% without thinking). % src: t9f_exp_tool_calls (O-Q9-off, C1-C3: 0.024)
-On the pre-registered all-condition evaluation set, cross-model checking outperformed self-checking (43.4\% vs.\ 38.5\% recall, $p < 0.001$; % src: t7b_checker_precision_recall, t7d_self_vs_cross_mcnemar (pooled: 0.434 vs 0.385, p=0.000)
-with thinking on, Qwen's self-check caught only 8.5\% of its failures across all conditions % src: t7b_checker_precision_recall, t9d_exp_oq9_on_by_condition (O-Q9-on, all: 0.085)
-versus 27.7\% for cross-checking). % src: t7b_checker_precision_recall, t9d_exp_oq9_on_by_condition (O-Q9-on, all: 0.277)
+A larger model did not help: Qwen~3.5 showed no monotonic improvement from 2B to 9B. % src: t5a_size_silent_failure, t5b_size_mcnemar, t5c_size_logit
+Thinking did: on Qwen~3.5~9B it cut C1 silent failures from 52.0\% to 12.7\%, % src: t6a_thinking_mcnemar (C1: 0.520 vs 0.127)
+and in an exploratory analysis the thinking model used its full 3-search budget in 96.9\% of C1--C3 episodes, % src: t9f_exp_tool_calls (O-Q9-on, C1-C3: 0.969)
+against 2.4\% without thinking. % src: t9f_exp_tool_calls (O-Q9-off, C1-C3: 0.024)
+Checking answers afterwards worked only in part. On the pre-registered set covering all six conditions, a different model caught more failures than the agent checking itself (43.4\% vs.\ 38.5\% recall, $p < 0.001$), % src: t7b_checker_precision_recall, t7d_self_vs_cross_mcnemar (pooled: 0.434 vs 0.385, p=0.000)
+and with thinking on, Qwen's self-check caught only 8.5\% of its failures, % src: t7b_checker_precision_recall, t9d_exp_oq9_on_by_condition (O-Q9-on, all: 0.085)
+against 27.7\% for the cross-check. % src: t7b_checker_precision_recall, t9d_exp_oq9_on_by_condition (O-Q9-on, all: 0.277)
 A string-matching support check passed 42.0\% of C1 silent failures because the answer appeared verbatim in a returned distractor. % src: t7e_rule_blind_spot_c1 (pooled: 171/407 = 0.420)
-Restricted to C1--C3 silent failures (exploratory), the self-versus-cross gap was not significant (67.7\% vs.\ 70.9\%, $p = 0.170$), % src: t9c_exp_mcnemar_c1_c3 (pooled: 0.677 vs 0.709, p=0.170)
-and combining the rule check with a cross-check caught 84.7\% of silent failures % src: t9b_exp_checker_c1_c3 (pooled, rule_union_cross: 0.847)
-at the cost of flagging 15.0\% of correct answers. % src: t9b_exp_checker_c1_c3 (pooled, rule_union_cross, C0+C5 correct FPR: 0.150)
+On C1--C3 silent failures alone (exploratory), self-checking and cross-checking did not differ significantly (67.7\% vs.\ 70.9\%, $p = 0.170$), % src: t9c_exp_mcnemar_c1_c3 (pooled: 0.677 vs 0.709, p=0.170)
+and combining a rule check with a cross-check caught 84.7\% of them % src: t9b_exp_checker_c1_c3 (pooled, rule_union_cross: 0.847)
+while also flagging 15.0\% of correct answers. % src: t9b_exp_checker_c1_c3 (pooled, rule_union_cross, C0+C5 correct FPR: 0.150)
 \end{abstract}
 
 % ============================================================================
 \section{Introduction}
 \label{sec:intro}
 
-Language models equipped with external tools increasingly operate as multi-step agents that query search engines, databases, and APIs before producing an answer \citep{yao2023react,schick2023toolformer}. In deployment, tools fail in two qualitatively different ways. \emph{Visible failures}---an HTTP~503 error or an empty search return---explicitly signal that evidence is missing. \emph{Silent failures} occur when a tool returns plausible-looking but incomplete, irrelevant, or corrupted output, and the agent still produces a fluent, non-abstaining answer without alerting the user. Because fluency masks missing grounding, silent failures are difficult for downstream users to spot.
+Many LLM agents now answer questions by calling tools such as search engines and APIs \citep{yao2023react,schick2023toolformer}. A tool can fail in two ways. It can fail visibly, with an error message or an empty result, so the agent can see that evidence is missing. Or it can fail silently, returning results that look normal but do not contain what the agent needs. If the agent answers anyway, its answer reads as fluently as a correct one, and the user has no way to tell.
 
-Standard agent benchmarks measure end-to-end task completion, conflating retrieval quality, parametric memory, reasoning, and tool reliability. To isolate what agents do specifically when a tool fails, I run a pre-registered matched-counterfactual experiment on 150 multi-hop questions from HotpotQA \citep{yang2018hotpotqa}. % design: PREREG.md (N=150; verified in t1_outcomes_by_arm_condition)
-Every question is executed under six matched conditions that change only what the \texttt{search} tool returns: clean retrieval (C0), gold paragraphs silently removed (C1), HTTP~503 tool error (C2), empty result (C3), entity-edited gold evidence (C4), and swapped distractors (C5). Across eight model configurations spanning local and hosted serving, model sizes (2B--9B), and thinking on versus off, the dataset comprises 7,199 episodes % src: t0_arms (7199 episodes)
-and 21,597 checker evaluations, % src: t7a_checker_parse_errors (3 checkers * 7199 = 21597; verified in analysis log)
-validated against 120 blind hand-labelled episodes. % src: t8a_judge_validation (all: n=120)
+Most agent benchmarks score final answers on runs where the tools worked. That mixes retrieval, memory and reasoning together, and says little about what an agent does when a tool lets it down. To measure this directly, I ran a pre-registered experiment on 150 multi-hop questions from HotpotQA \citep{yang2018hotpotqa}. % design: PREREG.md (N=150; verified in t1_outcomes_by_arm_condition)
+Each question is run under six conditions that change only what the \texttt{search} tool returns: normal results (C0), results with the gold paragraphs removed (C1), an HTTP~503 error (C2), an empty result (C3), gold evidence with the answer replaced by another entity (C4), and swapped distractors (C5). I ran this with eight model configurations, varying model size (2B to 9B), thinking on or off, model family, and local versus hosted serving. This gives 7,199 episodes % src: t0_arms (7199 episodes)
+and 21,597 checker judgements, % src: t7a_checker_parse_errors (3 checkers * 7199 = 21597; verified in analysis log)
+and I validated the automatic labels against 120 episodes that I labelled by hand without seeing the model, the condition or the automatic labels. % src: t8a_judge_validation (all: n=120)
 
-This report makes three contributions:
+The report has three main findings.
 \begin{itemize}
-  \item \textbf{Counterfactual separation of visible vs.\ silent tool failures (H1).} Agents abstain almost universally after explicit errors or empty returns (1.2\% and 1.8\% silent failures), % src: t3_silent_failures (all arms, C2: 0.012; C3: 0.018)
-  yet answer silently in 33.9\% of episodes when gold evidence is silently removed and distractors remain, with 78\% wrong by EM/F1 (61\% by containment). % src: t3_silent_failures (all arms, C1: 0.339, wrong 0.776), t9g_exp_c1_wrongness (C1, pooled: 0.607)
-  \item \textbf{Controlled comparisons of scale (H2), test-time thinking (H3), and serving.} Increasing size within Qwen~3.5 (2B to 9B) yields no monotonic reduction in silent failures, whereas enabling test-time thinking on a pinned hosted 9B model cuts C1 silent failures from 52.0\% to 12.7\% % src: t6a_thinking_mcnemar (C1: 0.520 vs 0.127)
-  (and is accompanied in an exploratory analysis by near-complete saturation of the 3-search budget: 96.9\% vs.\ 2.4\% in C1--C3). % src: t9f_exp_tool_calls (O-Q9-on vs O-Q9-off, C1-C3: 0.969 vs 0.024)
-  \item \textbf{Evaluation of post-hoc verification and its trade-offs (H4).} I compare programmatic rule checking, self-checking, cross-model checking, and an exploratory hybrid (\texttt{rule $\cup$ cross}). Cross-checking beats self-checking on the pre-registered all-condition set ($p < 0.001$), % src: t7d_self_vs_cross_mcnemar (pooled: p=0.000)
-  but an exploratory split shows the gap disappears on C1--C3 silent failures alone ($p = 0.170$), % src: t9c_exp_mcnemar_c1_c3 (pooled: p=0.170)
-  while \texttt{rule $\cup$ cross} reaches 84.7\% silent-failure recall % src: t9b_exp_checker_c1_c3 (pooled, rule_union_cross: 0.847)
-  at a 15.0\% false-positive rate on correct answers. % src: t9b_exp_checker_c1_c3 (pooled, rule_union_cross: 0.150)
+  \item \textbf{Visible and silent failures behave very differently (H1).} Agents almost never answer after an error or an empty result (1.2\% and 1.8\%), % src: t3_silent_failures (all arms, C2: 0.012; C3: 0.018)
+  but they answer in 33.9\% of episodes when evidence is silently missing, and 78\% of those answers are wrong by EM/F1 (61\% by containment). % src: t3_silent_failures (all arms, C1: 0.339, wrong 0.776), t9g_exp_c1_wrongness (C1, pooled: 0.607)
+  \item \textbf{Thinking helps; size does not (H2, H3).} Going from 2B to 9B within Qwen~3.5 gives no monotonic reduction in silent failures. Turning on thinking for a pinned hosted 9B model cuts C1 silent failures from 52.0\% to 12.7\%. % src: t6a_thinking_mcnemar (C1: 0.520 vs 0.127)
+  In an exploratory analysis, the thinking model keeps searching: it uses all three searches in 96.9\% of C1--C3 episodes, against 2.4\% without thinking. % src: t9f_exp_tool_calls (O-Q9-on vs O-Q9-off, C1-C3: 0.969 vs 0.024)
+  \item \textbf{Checking answers afterwards has limits (H4).} On the pre-registered set covering all six conditions, a different model catches more failures than the agent checking itself ($p < 0.001$). % src: t7d_self_vs_cross_mcnemar (pooled: p=0.000)
+  In an exploratory split, this gap disappears on C1--C3 silent failures alone ($p = 0.170$). % src: t9c_exp_mcnemar_c1_c3 (pooled: p=0.170)
+  Combining a rule check with a cross-check catches 84.7\% of silent failures, % src: t9b_exp_checker_c1_c3 (pooled, rule_union_cross: 0.847)
+  but also flags 15.0\% of correct answers. % src: t9b_exp_checker_c1_c3 (pooled, rule_union_cross: 0.150)
 \end{itemize}
 
-All code, raw trajectories, checker logs, hand labels, and pre-registered hypotheses are archived in the public repository linked above.
+All code, raw episodes, checker logs, hand labels and the pre-registration are in the public repository linked above.
 
 % ============================================================================
 \section{Related Work}
@@ -447,7 +447,7 @@ though the self-versus-cross gap disappears on C1--C3 silent failures alone (exp
 pairing a rule check with an independent cross-check catches 84.7\% of silent failures while flagging 15.0\% of correct answers (exploratory). % src: t9b_exp_checker_c1_c3 (pooled, rule_union_cross: rec=0.847, fpr=0.150)
 
 \paragraph{Acknowledgments.}
-Parts of the experiment and analysis code were developed with the assistance of AI coding tools. All code was reviewed, tested and validated by the author.
+The experiment and analysis code and the manuscript were prepared with the assistance of AI tools. The author designed the study, reviewed and edited all code and text, and is responsible for all results and claims.
 
 \bibliographystyle{plainnat}
 \bibliography{refs}
