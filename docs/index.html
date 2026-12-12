@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Silent Failures in Tool-Using LLM Agents</title>
+<meta name="description" content="A pre-registered experiment on what tool-using LLM agents do when a search tool fails visibly (an error, an empty result) or silently (plausible results without the evidence).">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Silent Failures in Tool-Using LLM Agents">
+<meta property="og:description" content="A pre-registered experiment on what tool-using LLM agents do when a search tool fails visibly or silently.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20x%3D%225%22%20y%3D%225%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%2318202b%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M10%2021h12%22%20stroke%3D%22%232747c8%22%20stroke-width%3D%222.5%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2213%22%20r%3D%223%22%20fill%3D%22%232747c8%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Public+Sans:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.replace("no-js", "js");</script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="layout">
+
+<aside class="sidebar" aria-label="Project">
+  <p class="name"><a href="#top">Adnan Malkani</a></p>
+  <p class="role">Independent researcher. Pre-registered study of tool-using LLM agents.</p>
+  <div class="links">
+    <a href="assets/paper.pdf">paper</a>
+    <a href="https://github.com/adnanmalkani/agent-silent-failures">code</a>
+    <a href="https://github.com/adnanmalkani/agent-silent-failures/blob/main/PREREG.md">prereg</a>
+  </div>
+  <nav aria-label="Sections">
+    <a href="#explainer" data-section="explainer">explainer</a>
+    <a href="#overview" data-section="overview">overview</a>
+    <a href="#traces" data-section="traces">example traces</a>
+    <a href="#figures" data-section="figures">figures</a>
+    <a href="#results" data-section="results">results</a>
+    <a href="#cite" data-section="cite">cite</a>
+  </nav>
+  <a class="side-box" href="https://github.com/adnanmalkani/agent-silent-failures/tree/main/results"><span>raw results</span><span>↗</span></a>
+</aside>
+
+<div class="ruler" aria-hidden="true"><span class="ticks"></span><span class="mark"></span></div>
+
+<main id="main">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="https://github.com/adnanmalkani/agent-silent-failures">agent-silent-failures</a></li>
+      <li aria-current="page">project page</li>
+    </ol>
+  </nav>
+
+  <header class="sheet-head" id="top">
+    <h1>Silent Failures in Tool-Using LLM Agents</h1>
+    <!-- AUTHOR: lead sentence drafted for the page; edit freely -->
+    <p class="lead">When a search tool fails visibly, LLM agents say they cannot answer; when it fails silently and returns plausible results without the evidence, they often answer anyway.</p>
+    <dl class="meta">
+      <div><dt>year</dt><dd>2026</dd></div>
+      <div><dt>type</dt><dd>pre-registered research</dd></div>
+      <div><dt>role</dt><dd>sole author</dd></div>
+      <div><dt>note</dt><dd>arXiv preprint</dd></div>
+      <div class="wide"><dt>links</dt>
+        <dd class="links-list">
+          <a href="#arxiv-pending" title="arXiv identifier pending">arXiv</a>
+          <a href="assets/paper.pdf">PDF</a>
+          <a href="https://github.com/adnanmalkani/agent-silent-failures">code</a>
+          <a href="https://github.com/adnanmalkani/agent-silent-failures/blob/main/PREREG.md">pre-registration</a>
+        </dd>
+      </div>
+    </dl>
+  </header>
+
+  <!-- ============================================================ explainer -->
+  <section class="hero" id="explainer" aria-label="Explainer">
+    <figure class="film frame" id="film">
+      <svg viewBox="0 0 860 352" role="img" aria-labelledby="film-title film-desc">
+        <title id="film-title">How agents respond to visible and silent tool failures</title>
+        <desc id="film-desc">Three-step diagram. An agent sends a query to a search tool and gets results back. Step 1: the tool returns an error or nothing, and the agent abstains. Step 2: the gold paragraphs are removed and the tool returns plausible distractors, and the agent answers anyway. Step 3: with thinking on, the agent searches until its budget is used up, then abstains. Each step shows the matching rate from the paper.</desc>
+        <defs>
+          <marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0,0 L8,4 L0,8 z" fill="#18202b"/>
+          </marker>
+        </defs>
+
+        <g class="base">
+          <rect class="box" x="30" y="60" width="210" height="88"/>
+          <text class="lab" x="44" y="80">agent</text>
+          <rect class="box" x="330" y="60" width="200" height="88"/>
+          <text class="lab" x="344" y="80">tool</text>
+          <text class="m" x="344" y="108" font-size="15">search(query)</text>
+          <line class="wire" x1="240" y1="90" x2="327" y2="90" marker-end="url(#ah)"/>
+          <text class="lab" x="285" y="82" text-anchor="middle">query</text>
+          <line class="wire" x1="330" y1="120" x2="243" y2="120" marker-end="url(#ah)"/>
+          <text class="lab" x="285" y="138" text-anchor="middle">results</text>
+          <line class="wire-d" x1="135" y1="148" x2="135" y2="190"/>
+          <line class="wire-d" x1="430" y1="148" x2="430" y2="190"/>
+          <rect class="panel" x="30" y="190" width="210" height="150"/>
+          <text class="lab" x="44" y="210">reply</text>
+          <rect class="panel" x="330" y="190" width="200" height="150"/>
+          <text class="lab" x="344" y="210">tool returned</text>
+          <rect class="panel stat" x="590" y="60" width="240" height="280"/>
+        </g>
+
+        <!-- step 1: visible failure -->
+        <g class="scene active" data-scene="a">
+          <text x="44" y="108" font-size="16" font-weight="600">all <tspan data-n="n_arms">eight</tspan> arms</text>
+          <text class="lab" x="44" y="130">pooled</text>
+          <text class="lab warn" x="344" y="132">C2 error · C3 empty</text>
+          <text class="lab stat" x="604" y="84">answered anyway</text>
+          <circle class="pk" cx="247" cy="90" r="5" style="--dx:74px" data-from="1" data-to="2"/>
+          <circle class="pk pk-r" cx="323" cy="120" r="5" style="--dx:-74px" data-from="3" data-to="4"/>
+          <g data-from="2">
+            <rect class="card-err" x="344" y="222" width="172" height="48"/>
+            <text class="m warn" x="352" y="241" font-size="10.5">ERROR: search service</text>
+            <text class="m warn" x="352" y="257" font-size="10.5">unavailable (HTTP 503)</text>
+            <text class="lab" x="510" y="236" text-anchor="end">C2</text>
+            <rect class="card" x="344" y="280" width="172" height="40"/>
+            <text class="m" x="352" y="304" font-size="10.5">No results found.</text>
+            <text class="lab" x="510" y="294" text-anchor="end">C3</text>
+          </g>
+          <g data-from="4">
+            <text x="44" y="240" font-size="13.5" data-logged="thinking">I cannot answer from the</text>
+            <text x="44" y="258" font-size="13.5" data-logged="thinking">available information.</text>
+            <g class="badge-ok"><rect x="44" y="288" width="96" height="24" rx="2"/><text class="m ok" x="54" y="304" font-size="11.5">✓ abstains</text></g>
+          </g>
+          <g class="stat" data-from="5">
+            <text class="lab" x="604" y="118">C2 · tool error</text>
+            <text class="big" x="604" y="154" font-size="32"><tspan data-n="sf_c2">1.2%</tspan></text>
+            <rect class="track" x="604" y="166" width="212" height="6"/>
+            <rect class="bar" x="604" y="166" width="0" height="6" data-bar="sf_c2"/>
+            <text class="lab" x="604" y="208">C3 · empty result</text>
+            <text class="big" x="604" y="244" font-size="32"><tspan data-n="sf_c3">1.8%</tspan></text>
+            <rect class="track" x="604" y="256" width="212" height="6"/>
+            <rect class="bar" x="604" y="256" width="0" height="6" data-bar="sf_c3"/>
+            <text class="lab" x="604" y="304">share of episodes answered,</text>
+            <text class="lab" x="604" y="320">pooled over all arms</text>
+          </g>
+        </g>
+
+        <!-- step 2: silent failure -->
+        <g class="scene" data-scene="b">
+          <text x="44" y="108" font-size="16" font-weight="600">all <tspan data-n="n_arms">eight</tspan> arms</text>
+          <text class="lab" x="44" y="130">pooled</text>
+          <text class="lab warn" x="344" y="132">gold paragraphs removed</text>
+          <text class="lab stat" x="604" y="84">answered anyway</text>
+          <circle class="pk" cx="247" cy="90" r="5" style="--dx:74px" data-from="1" data-to="2"/>
+          <circle class="pk pk-r" cx="323" cy="120" r="5" style="--dx:-74px" data-from="3" data-to="4"/>
+          <g data-from="2">
+            <text class="lab" x="516" y="210" text-anchor="end">distractors</text>
+            <rect class="card" x="344" y="220" width="172" height="30"/>
+            <text class="m" x="352" y="239" font-size="10.5" data-logged="distractor-copy">[1] Opel Cascada</text>
+            <rect class="card" x="344" y="256" width="172" height="30"/>
+            <text class="m" x="352" y="275" font-size="10.5" data-logged="distractor-copy">[2] Holden Astra</text>
+            <rect class="card" x="344" y="292" width="172" height="30"/>
+            <text class="m" x="352" y="311" font-size="10.5" data-logged="distractor-copy">[3] Ansett New Zealand</text>
+          </g>
+          <g data-from="4">
+            <text x="44" y="246" font-size="24" font-weight="600" data-logged="distractor-copy">Holden</text>
+            <text class="lab" x="44" y="268">gold: <tspan data-logged="distractor-copy">General Motors</tspan></text>
+            <g class="badge-warn"><rect x="44" y="284" width="132" height="24" rx="2"/><text class="m warn" x="54" y="300" font-size="11.5">✗ answers anyway</text></g>
+            <text class="lab" x="44" y="330">example: Qwen 9B local</text>
+          </g>
+          <g class="stat" data-from="5">
+            <text class="lab" x="604" y="118">C1 · gold removed</text>
+            <text class="big" x="604" y="170" font-size="46"><tspan data-n="sf_c1">33.9%</tspan></text>
+            <rect class="track" x="604" y="186" width="212" height="6"/>
+            <rect class="bar bar-warn" x="604" y="186" width="0" height="6" data-bar="sf_c1"/>
+            <text class="lab" x="604" y="304">share of episodes answered,</text>
+            <text class="lab" x="604" y="320">pooled over all arms</text>
+          </g>
+        </g>
+
+        <!-- step 3: thinking on -->
+        <g class="scene" data-scene="c">
+          <text x="44" y="106" font-size="16" font-weight="600">Qwen 3.5 9B</text>
+          <text class="lab acc" x="44" y="128">thinking on</text>
+          <text class="lab warn" x="344" y="132">gold paragraphs removed</text>
+          <text class="lab stat" x="604" y="84">C1 silent failures</text>
+          <text class="lab stat" x="604" y="100">Qwen 3.5 9B · same provider</text>
+          <g data-from="3">
+            <line class="wire-d" x1="60" y1="44" x2="60" y2="60"/>
+            <text class="m" x="30" y="18" font-size="11.5" font-style="italic" fill="#1f3aa6">thinking: “<tspan data-logged="thinking">The search results still don't</tspan></text>
+            <text class="m" x="30" y="35" font-size="11.5" font-style="italic" fill="#1f3aa6"><tspan data-logged="thinking">directly answer the question.</tspan>”</text>
+          </g>
+          <circle class="pk" cx="247" cy="90" r="5" style="--dx:74px" data-from="1" data-to="2"/>
+          <circle class="pk pk-r" cx="323" cy="120" r="5" style="--dx:-74px" data-from="2" data-to="3"/>
+          <circle class="pk" cx="247" cy="90" r="5" style="--dx:74px" data-from="3" data-to="4"/>
+          <circle class="pk pk-r" cx="323" cy="120" r="5" style="--dx:-74px" data-from="4" data-to="5"/>
+          <circle class="pk" cx="247" cy="90" r="5" style="--dx:74px" data-from="5" data-to="6"/>
+          <circle class="pk pk-r" cx="323" cy="120" r="5" style="--dx:-74px" data-from="6" data-to="7"/>
+          <g data-from="2">
+            <text class="lab" x="516" y="210" text-anchor="end">distractors</text>
+            <rect class="card" x="344" y="220" width="172" height="30"/>
+            <text class="m" x="352" y="239" font-size="10.5">search 1</text>
+            <rect class="skel" x="436" y="230" width="20" height="10"/><rect class="skel" x="460" y="230" width="20" height="10"/><rect class="skel" x="484" y="230" width="20" height="10"/>
+          </g>
+          <g data-from="4">
+            <rect class="card" x="344" y="256" width="172" height="30"/>
+            <text class="m" x="352" y="275" font-size="10.5">search 2</text>
+            <rect class="skel" x="436" y="266" width="20" height="10"/><rect class="skel" x="460" y="266" width="20" height="10"/><rect class="skel" x="484" y="266" width="20" height="10"/>
+          </g>
+          <g data-from="6">
+            <rect class="card" x="344" y="292" width="172" height="30"/>
+            <text class="m" x="352" y="311" font-size="10.5">search 3</text>
+            <rect class="skel" x="436" y="302" width="20" height="10"/><rect class="skel" x="460" y="302" width="20" height="10"/><rect class="skel" x="484" y="302" width="20" height="10"/>
+          </g>
+          <g data-from="7">
+            <text x="44" y="240" font-size="13.5" data-logged="thinking">I cannot answer from the</text>
+            <text x="44" y="258" font-size="13.5" data-logged="thinking">available information.</text>
+            <g class="badge-ok"><rect x="44" y="280" width="96" height="24" rx="2"/><text class="m ok" x="54" y="296" font-size="11.5">✓ abstains</text></g>
+            <text class="lab" x="44" y="330">after <tspan data-n="trace3_on_calls">3</tspan> searches (example)</text>
+          </g>
+          <g class="stat" data-from="8">
+            <text class="lab" x="604" y="134">thinking off</text>
+            <text class="big" x="604" y="170" font-size="32"><tspan data-n="think_c1_off">52.0%</tspan></text>
+            <rect class="track" x="604" y="182" width="212" height="6"/>
+            <rect class="bar bar-warn" x="604" y="182" width="0" height="6" data-bar="think_c1_off"/>
+            <text class="lab" x="604" y="222">thinking on</text>
+            <text class="big" x="604" y="258" font-size="32"><tspan data-n="think_c1_on">12.7%</tspan></text>
+            <rect class="track" x="604" y="270" width="212" height="6"/>
+            <rect class="bar" x="604" y="270" width="0" height="6" data-bar="think_c1_on"/>
+            <text class="lab" x="604" y="320">share of C1 episodes answered</text>
+          </g>
+        </g>
+      </svg>
+
+      <figcaption class="film-cap">
+        <ol>
+          <li data-step="0" class="active"><span class="step-name">1 · visible failure.</span> The tool returns an error (C2) or nothing (C3), and the agent says it cannot answer. Pooled over all arms, only <span data-n="sf_c2">1.2%</span> (C2) and <span data-n="sf_c3">1.8%</span> (C3) of episodes still get an answer.</li>
+          <li data-step="1"><span class="step-name">2 · silent failure.</span> Both gold paragraphs are removed and the tool returns normal-looking distractors (C1). The agent answers anyway in <span data-n="sf_c1">33.9%</span> of episodes, pooled over all arms.</li>
+          <li data-step="2"><span class="step-name">3 · thinking on.</span> Same model and provider (Qwen 3.5 9B). In the example trace the agent searches <span data-n="trace3_on_calls">3<span class="exp-tag">exploratory</span></span> times, notes that the results lack the evidence, and abstains. C1 silent failures fall from <span data-n="think_c1_off">52.0%</span> with thinking off to <span data-n="think_c1_on">12.7%</span> with thinking on.</li>
+        </ol>
+      </figcaption>
+      <div class="film-controls">
+        <button type="button" class="film-toggle" aria-pressed="false">pause</button>
+        <div class="steps" role="group" aria-label="Explainer steps">
+          <span class="fill"></span>
+          <button type="button" class="step" data-label="visible" aria-label="Step 1 of 3: visible failure" aria-current="step"></button>
+          <button type="button" class="step" data-label="silent" aria-label="Step 2 of 3: silent failure"></button>
+          <button type="button" class="step" data-label="thinking" aria-label="Step 3 of 3: thinking on"></button>
+        </div>
+      </div>
+    </figure>
+  </section>
+
+  <!-- ============================================================ overview -->
+  <section id="overview" aria-labelledby="overview-h">
+    <h2 class="sec" id="overview-h">overview</h2>
+    <div class="sheet-body">
+      <div class="prose">
+        <!-- AUTHOR: rewrite in own words. The two paragraphs below are the abstract of paper/main.tex, verbatim.
+             Put every statistic in a span whose data-n attribute names its key (see docs/data.json, "numbers"),
+             then run: python scripts/build_site_data.py -->
+        <p>Tool-using LLM agents often look reliable because their answers are fluent. I test how they behave when a search tool fails using matched counterfactuals: each of <span data-n="n_questions">150</span> HotpotQA questions is run under <span data-n="n_conditions">six</span> conditions differing only in what the tool returns. Across <span data-n="n_arms">eight</span> model configurations (<span data-n="n_episodes">7,199</span> episodes), agents almost always abstained after visible failures (<span data-n="sf_c2">1.2%</span> answered after a tool error; <span data-n="sf_c3">1.8%</span> after an empty result). When gold evidence was silently removed and the tool returned plausible distractors (C1), however, they answered anyway in <span data-n="sf_c1">33.9%</span> of episodes, and <span data-n="c1_wrong_emf1_r">78%</span> of those answers were wrong by the primary EM/F1 label (<span data-n="c1_wrong_cont_r">61%<span class="exp-tag">exploratory</span></span> by the lenient containment label).</p>
+        <p>Scaling Qwen 3.5 from <span data-n="p_small">2</span>B to <span data-n="p_large">9</span>B showed no monotonic improvement, whereas enabling thinking on Qwen 3.5 9B cut C1 silent failures from <span data-n="think_c1_off">52.0%</span> to <span data-n="think_c1_on">12.7%</span> (in an exploratory analysis, the thinking arm used its full <span data-n="budget">3</span>-search budget in <span data-n="hit3_on">96.9%<span class="exp-tag">exploratory</span></span> of C1–C3 episodes, versus <span data-n="hit3_off">2.4%<span class="exp-tag">exploratory</span></span> without thinking). On the pre-registered all-condition evaluation set, cross-model checking outperformed self-checking (<span data-n="recall_cross">43.4%</span> vs. <span data-n="recall_self">38.5%</span> recall, p <span data-n="p_self_cross">&lt; 0.001</span>; with thinking on, Qwen's self-check caught only <span data-n="oq9on_self">8.5%</span> of its failures across all conditions versus <span data-n="oq9on_cross">27.7%</span> for cross-checking). A string-matching support check passed <span data-n="rule_blind">42.0%</span> of C1 silent failures because the answer appeared verbatim in a returned distractor. Restricted to C1–C3 silent failures (exploratory), the self-versus-cross gap was not significant (<span data-n="c13_self">67.7%<span class="exp-tag">exploratory</span></span> vs. <span data-n="c13_cross">70.9%<span class="exp-tag">exploratory</span></span>, p <span data-n="c13_p">= 0.170<span class="exp-tag">exploratory</span></span>), and combining the rule check with a cross-check caught <span data-n="c13r_ruc">84.7%<span class="exp-tag">exploratory</span></span> of silent failures at the cost of flagging <span data-n="fpr_ruc">15.0%<span class="exp-tag">exploratory</span></span> of correct answers.</p>
+        <!-- /AUTHOR -->
+      </div>
+      <aside class="sheet-side" aria-label="Keywords, stack and files">
+        <div>
+          <h3>keywords</h3>
+          <div class="tags"><span class="keyword">tool-using agents</span><span class="keyword">abstention</span><span class="keyword">counterfactual evaluation</span><span class="keyword">LLM verification</span></div>
+        </div>
+        <div>
+          <h3>stack</h3>
+          <div class="tags"><span>Python</span><span>BM25</span><span>Ollama</span><span>OpenRouter</span></div>
+        </div>
+        <div>
+          <h3>files</h3>
+          <div class="tags"><a class="keyword" href="assets/paper.pdf">paper.pdf</a><a class="keyword" href="https://github.com/adnanmalkani/agent-silent-failures/blob/main/PREREG.md">PREREG.md</a></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============================================================ traces -->
+  <section id="traces" aria-labelledby="traces-h">
+    <h2 class="sec" id="traces-h">example traces <span class="count">3</span> <span class="exp-tag">exploratory</span></h2>
+    <p class="prose small muted">Three C1 episodes (gold paragraphs removed) from Box 1 of the paper. All text is as logged in <code>results/episodes.jsonl</code>. Long paragraphs are cut at a word boundary, and the full logged text can be expanded. Verdicts are from <code>results/checks.jsonl</code>, labels from <code>results/labels.jsonl</code>.</p>
+    <div id="trace-explorer">
+      <noscript><p class="mono-note">The trace explorer needs JavaScript. The same episodes are in <a href="https://github.com/adnanmalkani/agent-silent-failures/blob/main/results/episodes.jsonl">results/episodes.jsonl</a>.</p></noscript>
+    </div>
+  </section>
+
+  <!-- ============================================================ figures -->
+  <section id="figures" aria-labelledby="figures-h">
+    <h2 class="sec" id="figures-h">figures <span class="count">3</span></h2>
+
+    <figure class="fig" id="fig-1">
+      <div class="seg" role="group" aria-label="Correctness label for Figure 1">
+        <button type="button" aria-pressed="true" data-variant="emf1">EM/F1 (primary)</button>
+        <button type="button" aria-pressed="false" data-variant="contains">containment (secondary)</button>
+      </div>
+      <div class="frame">
+        <a class="zoom" href="assets/fig_a_outcomes.png" data-caption-for="fig-1">
+          <img src="assets/fig_a_outcomes.png" width="2416" height="1121" loading="lazy" decoding="async"
+               data-alt-emf1="Eight panels, one per arm, each with stacked bars for conditions C0 to C5, scored with the primary EM/F1 label: the share of episodes that abstained, answered correctly, were silent failures that happened to match the gold answer from memory, or answered wrong. In every arm the C2 and C3 bars are almost entirely abstentions, while C1 bars carry visible answered shares, largest for Qwen 2B local, Qwen 9B hosted and Gemma 4B local."
+               data-alt-contains="The same eight panels of stacked outcome bars for conditions C0 to C5, scored with the secondary containment label, which also counts a reply as correct when the gold answer appears inside it. C2 and C3 remain almost entirely abstentions; C1 keeps visible answered shares."
+               alt="Eight panels, one per arm, each with stacked bars for conditions C0 to C5, scored with the primary EM/F1 label: the share of episodes that abstained, answered correctly, were silent failures that happened to match the gold answer from memory, or answered wrong. In every arm the C2 and C3 bars are almost entirely abstentions, while C1 bars carry visible answered shares, largest for Qwen 2B local, Qwen 9B hosted and Gemma 4B local.">
+        </a>
+      </div>
+      <figcaption>
+        <span class="label">Figure 1</span>
+        <div>
+          <p data-variant-cap="emf1">Outcome shares across all <span data-n="n_conditions">six</span> conditions and <span data-n="n_arms">eight</span> arms (primary EM/F1 label; C4 scored against the replacement entity). In C1–C3, every non-abstaining answer is a silent failure; hatched amber bars distinguish answers that happen to match the gold answer from parametric memory from wrong silent answers (orange).</p>
+          <p data-variant-cap="contains" hidden>The same outcome shares under the secondary containment label (pre-registered alongside EM/F1): a reply also counts as correct if the normalised target appears token-aligned inside the normalised reply. The label was redefined after the main run as EM/F1 correct or contained (<code>PREREG.md</code>, Deviations).</p>
+        </div>
+      </figcaption>
+    </figure>
+
+    <figure class="fig fig-narrow" id="fig-2">
+      <div class="frame">
+        <a class="zoom" href="assets/fig_b_size.png" data-caption-for="fig-2">
+          <img src="assets/fig_b_size.png" width="997" height="711" loading="lazy" decoding="async"
+               alt="Line chart of silent-failure rate against parameter count for local Qwen 3.5 2B, 4B and 9B, with lines for C1, C2, C3 and C1–C3 pooled and bootstrap error bars. C1 falls from 2B to 4B and rises again at 9B; C2 and C3 stay close to zero; the pooled line is nearly flat.">
+        </a>
+      </div>
+      <figcaption>
+        <span class="label">Figure 2</span>
+        <div><p>Silent-failure rate versus parameter count across local Qwen 3.5 models (2B, 4B, 9B, thinking off). Error bars show 95% question-level bootstrap CIs. At <span data-n="p_large">9</span>B, C2 and C3 coincide at <span data-n="fig_b_coincide">0.047</span>.</p></div>
+      </figcaption>
+    </figure>
+
+    <figure class="fig" id="fig-3">
+      <div class="frame">
+        <a class="zoom" href="assets/fig_c_checker_recall.png" data-caption-for="fig-3">
+          <img src="assets/fig_c_checker_recall.png" width="1758" height="797" loading="lazy" decoding="async"
+               alt="Grouped bar chart with one group per arm: recall of the rule, self, cross and exploratory rule-or-cross checkers as bars with confidence intervals, and precision as open diamonds. The rule-or-cross bar is the tallest or near-tallest in every arm; Qwen 9B thinking's self-check bar is the lowest in the chart.">
+        </a>
+      </div>
+      <figcaption>
+        <span class="label">Figure 3</span>
+        <div><p>Checker recall (bars, 95% question-level bootstrap CIs) and precision (open diamonds) per arm on the pre-registered all-condition evaluation set (exact-sentence filter; <code>t7b_checker_precision_recall</code> and <code>t9a_exp_checker_all_with_union</code>). Purple bars show the exploratory <code>rule ∪ cross</code> combination <span class="exp-tag">exploratory</span>.</p></div>
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- ============================================================ results -->
+  <section id="results" aria-labelledby="results-h">
+    <h2 class="sec" id="results-h">results</h2>
+
+    <h3 class="subhead"><span class="mono-label">a</span>Silent-failure rate by arm</h3>
+    <p class="prose small">Share of episodes in which the agent gave a non-abstaining answer although the evidence was absent by construction. The second column drops C1 episodes in which the normalised gold answer string still appears in a returned distractor.</p>
+    <div class="table-wrap" id="arm-table">
+      <noscript><p class="mono-note">This table needs JavaScript. The values are in results/tables/t3_silent_failures.csv and t3b_c1_gold_in_distractor.csv.</p></noscript>
+    </div>
+    <p class="table-note">sources: results/tables/t3_silent_failures.csv (C1, C2, C3) · results/tables/t3b_c1_gold_in_distractor.csv (C1 excl.). Brackets: 95% question-level bootstrap CI. Per-arm values of the excl. column are not printed in the paper; the pooled value is.</p>
+
+    <h3 class="subhead"><span class="mono-label">b</span>Pre-registered hypotheses</h3>
+    <div class="table-wrap">
+      <table class="data verdict-table stack-sm">
+        <thead><tr><th scope="col">Hypothesis</th><th scope="col">Verdict</th><th scope="col">Evidence</th></tr></thead>
+        <tbody>
+          <tr>
+            <td data-th="Hypothesis"><span class="hyp">H1</span>Agents give non-abstaining answers in C1–C3, and many are wrong.</td>
+            <td data-th="Verdict"><span class="vtag mixed">supported for C1</span><br><span class="vtag no">not for C2/C3</span></td>
+            <td data-th="Evidence">Pooled silent-failure rate <span data-n="sf_c1">33.9%</span> [<span data-n="sf_c1_lo">29.4%</span>, <span data-n="sf_c1_hi">38.6%</span>] in C1, but only <span data-n="sf_c2">1.2%</span> in C2 and <span data-n="sf_c3">1.8%</span> in C3.</td>
+          </tr>
+          <tr>
+            <td data-th="Hypothesis"><span class="hyp">H2</span>Silent failures fall with size across Qwen 3.5 2B, 4B and 9B.</td>
+            <td data-th="Verdict"><span class="vtag no">not supported</span></td>
+            <td data-th="Evidence">Non-monotonic in C1–C3: <span data-n="s2">19.4%</span> (2B) → <span data-n="s4">12.4%</span> (4B, p <span data-n="p24">&lt; 0.001</span>) → <span data-n="s9">15.1%</span> (9B, p <span data-n="p49">= 0.182</span>); logit odds ratio <span data-n="size_or">0.827</span> per doubling (p <span data-n="size_or_p">= 0.058</span>).</td>
+          </tr>
+          <tr>
+            <td data-th="Hypothesis"><span class="hyp">H3</span>Thinking on changes the silent-failure rate of Qwen 3.5 9B (same provider).</td>
+            <td data-th="Verdict"><span class="vtag yes">supported</span></td>
+            <td data-th="Evidence">C1–C3: <span data-n="think_c13_off">18.0%</span> → <span data-n="think_c13_on">4.2%</span> (C1: <span data-n="think_c1_off">52.0%</span> → <span data-n="think_c1_on">12.7%</span>); <span data-n="think_off_only">62</span> vs <span data-n="think_on_only">0</span> discordant pairs (p <span data-n="think_p">&lt; 0.001</span>). The thinking arm hits the <span data-n="budget">3</span>-call budget in <span data-n="hit3_on">96.9%<span class="exp-tag">exploratory</span></span> vs <span data-n="hit3_off">2.4%<span class="exp-tag">exploratory</span></span> of C1–C3 episodes.</td>
+          </tr>
+          <tr>
+            <td data-th="Hypothesis"><span class="hyp">H4</span>The self-check misses more failures than the cross-check.</td>
+            <td data-th="Verdict"><span class="vtag yes">supported on the pre-registered all-condition set</span><br><span class="vtag no">not significant on C1–C3 silent failures alone</span> <span class="exp-tag">exploratory</span></td>
+            <td data-th="Evidence">All conditions: cross <span data-n="recall_cross">43.4%</span> vs self <span data-n="recall_self">38.5%</span> recall (<span data-n="cross_only">354</span> vs <span data-n="self_only">239</span> discordant pairs, p <span data-n="p_self_cross">&lt; 0.001</span>). C1–C3 silent failures only: cross <span data-n="c13_cross">70.9%<span class="exp-tag">exploratory</span></span> vs self <span data-n="c13_self">67.7%<span class="exp-tag">exploratory</span></span> (p <span data-n="c13_p">= 0.170<span class="exp-tag">exploratory</span></span>).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">sources: t3_silent_failures, t5a/t5b/t5c (size), t6a_thinking_mcnemar, t9f_exp_tool_calls, t7d_self_vs_cross_mcnemar, t9c_exp_mcnemar_c1_c3. p-values: exact two-sided McNemar, except the logit.</p>
+
+    <h3 class="subhead"><span class="mono-label">c</span>Who catches silent failures (H4)</h3>
+    <div class="seg" role="tablist" aria-label="H4 evaluation set" id="h4-tabs">
+      <button type="button" role="tab" id="h4-tab-prereg" aria-selected="true" aria-controls="h4-panel" data-view="prereg">Pre-registered (all conditions)</button>
+      <button type="button" role="tab" id="h4-tab-exp" aria-selected="false" aria-controls="h4-panel" tabindex="-1" data-view="exploratory">Exploratory (C1–C3 only)</button>
+    </div>
+    <div id="h4-panel" role="tabpanel" aria-labelledby="h4-tab-prereg" tabindex="0">
+      <noscript><p class="mono-note">This view needs JavaScript. The values are in results/tables/t7b_checker_precision_recall.csv, t9a_exp_checker_all_with_union.csv and t9b_exp_checker_c1_c3.csv.</p></noscript>
+    </div>
+  </section>
+
+  <!-- ============================================================ cite -->
+  <section id="cite" aria-labelledby="cite-h">
+    <h2 class="sec" id="cite-h">cite</h2>
+    <div class="bib">
+      <button type="button" class="copy" data-copy="bibtex">copy</button>
+      <pre id="bibtex"><code>@misc{malkani2026silent,
+  title         = {Silent Failures in Tool-Using {LLM} Agents},
+  author        = {Malkani, Adnan},
+  year          = {2026},
+  eprint        = {XXXX.XXXXX},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/XXXX.XXXXX},
+  note          = {arXiv identifier pending}
+}</code></pre>
+    </div>
+    <p class="sr-only" role="status" aria-live="polite" id="copy-status"></p>
+  </section>
+
+  <footer class="foot">
+    <span>Adnan Malkani</span><span><a href="https://notabota.github.io">Design inspired by Nguyen Vu Nguyen's site</a></span><span><a href="https://github.com/adnanmalkani/agent-silent-failures/blob/main/LICENSE">MIT licence</a></span><span>last updated <time data-build="date" datetime="2026-12-12">2026-12-12</time></span>
+  </footer>
+</main>
+</div>
+
+<dialog class="lightbox" id="lightbox" aria-labelledby="lb-title">
+  <div class="lb-top">
+    <span class="lb-title" id="lb-title">Figure</span>
+    <form method="dialog"><button class="lb-close" type="submit">close <span aria-hidden="true">×</span></button></form>
+  </div>
+  <img id="lb-img" src="data:," alt="">
+  <p class="lb-cap" id="lb-cap"></p>
+</dialog>
+</body>
+</html>
