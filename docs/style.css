@@ -237,6 +237,8 @@ figure { margin: 0; }
 .film svg .pk { fill: var(--accent); }
 .film svg .pk-r { fill: var(--ink); }
 .film svg .strike { stroke: var(--warn); stroke-width: 1.4; }
+.film svg .exp-badge rect { fill: #fff4e0; stroke: #f0d6a8; }
+.film svg .exp-badge text { font-family: var(--mono); fill: #6a3a00; }
 
 /* scenes: without JS only scene a shows, fully drawn */
 .film .scene:not([data-scene="a"]) { display: none; }

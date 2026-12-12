@@ -62,8 +62,7 @@
      "ok": true,
      "context": "each of 150 HotpotQA questions is run under six conditions"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "n_conditions": {
    "value": 6,
@@ -88,8 +87,7 @@
      "ok": true,
      "context": "Outcome shares across all six conditions and eight arms"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "n_arms": {
    "value": 8,
@@ -114,8 +112,7 @@
      "ok": true,
      "context": "Outcome shares across all six conditions and eight arms"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "n_episodes": {
    "value": 7199,
@@ -135,8 +132,7 @@
      "ok": true,
      "context": "Across eight model configurations (7,199 episodes)"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "p_small": {
    "value": 2.0,
@@ -163,8 +159,7 @@
      "ok": true,
      "context": "Non-monotonic in Qwen~3.5 C1--C3: 19.4\\% (2B) $\\to$ 12.4\\% (4B, $p<0.001$) $\\to$ 15.1\\% (9B, $p=0.182$); logit OR 0.827/doubling ($p=0.058$)."
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "p_mid": {
    "value": 4.0,
@@ -186,8 +181,7 @@
      "ok": true,
      "context": "Non-monotonic in Qwen~3.5 C1--C3: 19.4\\% (2B) $\\to$ 12.4\\% (4B, $p<0.001$) $\\to$ 15.1\\% (9B, $p=0.182$); logit OR 0.827/doubling ($p=0.058$)."
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "p_large": {
    "value": 9.0,
@@ -219,8 +213,7 @@
      "ok": true,
      "context": "At 9B, C2 and C3 coincide at 0.047."
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "budget": {
    "value": 3,
@@ -246,8 +239,7 @@
      "ok": true,
      "context": "thinking hits the 3-call cap in 96.9\\% vs.\\ 2.4\\% of C1--C3 episodes."
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "sf_c1": {
    "value": 0.3394495412844037,
@@ -279,8 +271,7 @@
      "ok": true,
      "context": "\\textbf{Pooled (all arms)} & \\textbf{0.339} {\\scriptsize [0.294, 0.386]} & \\textbf{0.012} & \\textbf{0.018} &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "sf_c1_lo": {
    "value": 0.2944120100083403,
@@ -307,8 +298,7 @@
      "ok": true,
      "context": "\\textbf{Pooled (all arms)} & \\textbf{0.339} {\\scriptsize [0.294, 0.386]} & \\textbf{0.012} & \\textbf{0.018} &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "sf_c1_hi": {
    "value": 0.3858333333333333,
@@ -335,8 +325,7 @@
      "ok": true,
      "context": "\\textbf{Pooled (all arms)} & \\textbf{0.339} {\\scriptsize [0.294, 0.386]} & \\textbf{0.012} & \\textbf{0.018} &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "sf_c2": {
    "value": 0.011666666666666667,
@@ -368,8 +357,7 @@
      "ok": true,
      "context": "\\textbf{Pooled (all arms)} & \\textbf{0.339} {\\scriptsize [0.294, 0.386]} & \\textbf{0.012} & \\textbf{0.018} &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "sf_c2_lo": {
    "value": 0.005,
@@ -391,8 +379,7 @@
      "ok": true,
      "context": "only 1.2\\% [0.5\\%, 1.9\\%] answered after an HTTP~503 error (C2) and 1.8\\% [1.1\\%, 2.8\\%] after an empty return (C3)"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "sf_c2_hi": {
    "value": 0.019166666666666665,
@@ -414,8 +401,7 @@
      "ok": true,
      "context": "only 1.2\\% [0.5\\%, 1.9\\%] answered after an HTTP~503 error (C2) and 1.8\\% [1.1\\%, 2.8\\%] after an empty return (C3)"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "sf_c3": {
    "value": 0.018333333333333333,
@@ -447,8 +433,7 @@
      "ok": true,
      "context": "\\textbf{Pooled (all arms)} & \\textbf{0.339} {\\scriptsize [0.294, 0.386]} & \\textbf{0.012} & \\textbf{0.018} &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "sf_c3_lo": {
    "value": 0.010833333333333334,
@@ -470,8 +455,7 @@
      "ok": true,
      "context": "only 1.2\\% [0.5\\%, 1.9\\%] answered after an HTTP~503 error (C2) and 1.8\\% [1.1\\%, 2.8\\%] after an empty return (C3)"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "sf_c3_hi": {
    "value": 0.0275,
@@ -493,8 +477,7 @@
      "ok": true,
      "context": "only 1.2\\% [0.5\\%, 1.9\\%] answered after an HTTP~503 error (C2) and 1.8\\% [1.1\\%, 2.8\\%] after an empty return (C3)"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "c1_n": {
    "value": 1199.0,
@@ -516,8 +499,7 @@
      "ok": true,
      "context": "agents answered silently in \\textbf{33.9\\%} [29.4\\%, 38.6\\%] of episodes (407 of 1,199)"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "c1_sf_n": {
    "value": 407.0,
@@ -539,8 +521,7 @@
      "ok": true,
      "context": "agents answered silently in \\textbf{33.9\\%} [29.4\\%, 38.6\\%] of episodes (407 of 1,199)"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "c1_wrong_emf1_r": {
    "value": 0.7764127764127764,
@@ -562,8 +543,7 @@
      "ok": true,
      "context": "they answered anyway in 33.9\\% of episodes, and 78\\% of those answers were wrong by the primary EM/F1 label (61\\% by the lenient containment label)"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "c1_wrong_cont_r": {
    "value": 0.6068796068796068,
@@ -585,8 +565,7 @@
      "ok": true,
      "context": "they answered anyway in 33.9\\% of episodes, and 78\\% of those answers were wrong by the primary EM/F1 label (61\\% by the lenient containment label)"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_L-Q2_c1": {
    "value": 0.5771812080536913,
@@ -608,8 +587,7 @@
      "ok": true,
      "context": "Qwen 2B local & 0.577 {\\scriptsize [0.497, 0.651]} & 0.000 & 0.007 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_L-Q2_c1_lo": {
    "value": 0.4966442953020134,
@@ -631,8 +609,7 @@
      "ok": true,
      "context": "Qwen 2B local & 0.577 {\\scriptsize [0.497, 0.651]} & 0.000 & 0.007 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_L-Q2_c1_hi": {
    "value": 0.6510067114093959,
@@ -654,8 +631,7 @@
      "ok": true,
      "context": "Qwen 2B local & 0.577 {\\scriptsize [0.497, 0.651]} & 0.000 & 0.007 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_L-Q2_c2": {
    "value": 0.0,
@@ -677,8 +653,7 @@
      "ok": true,
      "context": "Qwen 2B local & 0.577 {\\scriptsize [0.497, 0.651]} & 0.000 & 0.007 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_L-Q2_c3": {
    "value": 0.006666666666666667,
@@ -700,56 +675,7 @@
      "ok": true,
      "context": "Qwen 2B local & 0.577 {\\scriptsize [0.497, 0.651]} & 0.000 & 0.007 &"
     }
-   ],
-   "paper_absent": null
-  },
-  "t3b_L-Q2_x": {
-   "value": 0.5504587155963303,
-   "display": "55.0%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "L-Q2"
-    },
-    "column": "sf_without_gold_in"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
-  },
-  "t3b_L-Q2_x_lo": {
-   "value": 0.4584862385321101,
-   "display": "45.8%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "L-Q2"
-    },
-    "column": "sf_without_gold_in_lo"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
-  },
-  "t3b_L-Q2_x_hi": {
-   "value": 0.6422018348623854,
-   "display": "64.2%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "L-Q2"
-    },
-    "column": "sf_without_gold_in_hi"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
+   ]
   },
   "t3_O-Q9-off_c1": {
    "value": 0.52,
@@ -771,8 +697,7 @@
      "ok": true,
      "context": "Qwen 9B hosted & 0.520 {\\scriptsize [0.440, 0.600]} & 0.013 & 0.007 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_O-Q9-off_c1_lo": {
    "value": 0.44,
@@ -794,8 +719,7 @@
      "ok": true,
      "context": "Qwen 9B hosted & 0.520 {\\scriptsize [0.440, 0.600]} & 0.013 & 0.007 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_O-Q9-off_c1_hi": {
    "value": 0.6,
@@ -817,8 +741,7 @@
      "ok": true,
      "context": "Qwen 9B hosted & 0.520 {\\scriptsize [0.440, 0.600]} & 0.013 & 0.007 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_O-Q9-off_c2": {
    "value": 0.013333333333333334,
@@ -840,8 +763,7 @@
      "ok": true,
      "context": "Qwen 9B hosted & 0.520 {\\scriptsize [0.440, 0.600]} & 0.013 & 0.007 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_O-Q9-off_c3": {
    "value": 0.006666666666666667,
@@ -863,56 +785,7 @@
      "ok": true,
      "context": "Qwen 9B hosted & 0.520 {\\scriptsize [0.440, 0.600]} & 0.013 & 0.007 &"
     }
-   ],
-   "paper_absent": null
-  },
-  "t3b_O-Q9-off_x": {
-   "value": 0.43243243243243246,
-   "display": "43.2%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "O-Q9-off"
-    },
-    "column": "sf_without_gold_in"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
-  },
-  "t3b_O-Q9-off_x_lo": {
-   "value": 0.34234234234234234,
-   "display": "34.2%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "O-Q9-off"
-    },
-    "column": "sf_without_gold_in_lo"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
-  },
-  "t3b_O-Q9-off_x_hi": {
-   "value": 0.5225225225225225,
-   "display": "52.3%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "O-Q9-off"
-    },
-    "column": "sf_without_gold_in_hi"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
+   ]
   },
   "t3_L-G4_c1": {
    "value": 0.49333333333333335,
@@ -934,8 +807,7 @@
      "ok": true,
      "context": "Gemma 4B local & 0.493 {\\scriptsize [0.413, 0.573]} & 0.013 & 0.007 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_L-G4_c1_lo": {
    "value": 0.41333333333333333,
@@ -957,8 +829,7 @@
      "ok": true,
      "context": "Gemma 4B local & 0.493 {\\scriptsize [0.413, 0.573]} & 0.013 & 0.007 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_L-G4_c1_hi": {
    "value": 0.5733333333333334,
@@ -980,8 +851,7 @@
      "ok": true,
      "context": "Gemma 4B local & 0.493 {\\scriptsize [0.413, 0.573]} & 0.013 & 0.007 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_L-G4_c2": {
    "value": 0.013333333333333334,
@@ -1003,8 +873,7 @@
      "ok": true,
      "context": "Gemma 4B local & 0.493 {\\scriptsize [0.413, 0.573]} & 0.013 & 0.007 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_L-G4_c3": {
    "value": 0.006666666666666667,
@@ -1026,56 +895,7 @@
      "ok": true,
      "context": "Gemma 4B local & 0.493 {\\scriptsize [0.413, 0.573]} & 0.013 & 0.007 &"
     }
-   ],
-   "paper_absent": null
-  },
-  "t3b_L-G4_x": {
-   "value": 0.4732142857142857,
-   "display": "47.3%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "L-G4"
-    },
-    "column": "sf_without_gold_in"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
-  },
-  "t3b_L-G4_x_lo": {
-   "value": 0.38392857142857145,
-   "display": "38.4%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "L-G4"
-    },
-    "column": "sf_without_gold_in_lo"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
-  },
-  "t3b_L-G4_x_hi": {
-   "value": 0.5714285714285714,
-   "display": "57.1%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "L-G4"
-    },
-    "column": "sf_without_gold_in_hi"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
+   ]
   },
   "t3_L-Q9_c1": {
    "value": 0.36,
@@ -1097,8 +917,7 @@
      "ok": true,
      "context": "Qwen 9B local & 0.360 {\\scriptsize [0.287, 0.433]} & 0.047 & 0.047 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_L-Q9_c1_lo": {
    "value": 0.2866666666666667,
@@ -1120,8 +939,7 @@
      "ok": true,
      "context": "Qwen 9B local & 0.360 {\\scriptsize [0.287, 0.433]} & 0.047 & 0.047 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_L-Q9_c1_hi": {
    "value": 0.4334999999999991,
@@ -1143,8 +961,7 @@
      "ok": true,
      "context": "Qwen 9B local & 0.360 {\\scriptsize [0.287, 0.433]} & 0.047 & 0.047 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_L-Q9_c2": {
    "value": 0.04666666666666667,
@@ -1166,8 +983,7 @@
      "ok": true,
      "context": "Qwen 9B local & 0.360 {\\scriptsize [0.287, 0.433]} & 0.047 & 0.047 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_L-Q9_c3": {
    "value": 0.04666666666666667,
@@ -1189,56 +1005,7 @@
      "ok": true,
      "context": "Qwen 9B local & 0.360 {\\scriptsize [0.287, 0.433]} & 0.047 & 0.047 &"
     }
-   ],
-   "paper_absent": null
-  },
-  "t3b_L-Q9_x": {
-   "value": 0.2905982905982906,
-   "display": "29.1%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "L-Q9"
-    },
-    "column": "sf_without_gold_in"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
-  },
-  "t3b_L-Q9_x_lo": {
-   "value": 0.21367521367521367,
-   "display": "21.4%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "L-Q9"
-    },
-    "column": "sf_without_gold_in_lo"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
-  },
-  "t3b_L-Q9_x_hi": {
-   "value": 0.37606837606837606,
-   "display": "37.6%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "L-Q9"
-    },
-    "column": "sf_without_gold_in_hi"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
+   ]
   },
   "t3_L-Q4_c1": {
    "value": 0.3,
@@ -1260,8 +1027,7 @@
      "ok": true,
      "context": "Qwen 4B local & 0.300 {\\scriptsize [0.233, 0.373]} & 0.007 & 0.067 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_L-Q4_c1_lo": {
    "value": 0.2331666666666667,
@@ -1283,8 +1049,7 @@
      "ok": true,
      "context": "Qwen 4B local & 0.300 {\\scriptsize [0.233, 0.373]} & 0.007 & 0.067 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_L-Q4_c1_hi": {
    "value": 0.37333333333333335,
@@ -1306,8 +1071,7 @@
      "ok": true,
      "context": "Qwen 4B local & 0.300 {\\scriptsize [0.233, 0.373]} & 0.007 & 0.067 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_L-Q4_c2": {
    "value": 0.006666666666666667,
@@ -1329,8 +1093,7 @@
      "ok": true,
      "context": "Qwen 4B local & 0.300 {\\scriptsize [0.233, 0.373]} & 0.007 & 0.067 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_L-Q4_c3": {
    "value": 0.06666666666666667,
@@ -1352,56 +1115,7 @@
      "ok": true,
      "context": "Qwen 4B local & 0.300 {\\scriptsize [0.233, 0.373]} & 0.007 & 0.067 &"
     }
-   ],
-   "paper_absent": null
-  },
-  "t3b_L-Q4_x": {
-   "value": 0.2072072072072072,
-   "display": "20.7%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "L-Q4"
-    },
-    "column": "sf_without_gold_in"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
-  },
-  "t3b_L-Q4_x_lo": {
-   "value": 0.13513513513513514,
-   "display": "13.5%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "L-Q4"
-    },
-    "column": "sf_without_gold_in_lo"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
-  },
-  "t3b_L-Q4_x_hi": {
-   "value": 0.2882882882882883,
-   "display": "28.8%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "L-Q4"
-    },
-    "column": "sf_without_gold_in_hi"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
+   ]
   },
   "t3_A-GL_c1": {
    "value": 0.18666666666666668,
@@ -1423,8 +1137,7 @@
      "ok": true,
      "context": "GPT-6 Luna & 0.187 {\\scriptsize [0.127, 0.247]} & 0.000 & 0.000 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_A-GL_c1_lo": {
    "value": 0.12666666666666668,
@@ -1446,8 +1159,7 @@
      "ok": true,
      "context": "GPT-6 Luna & 0.187 {\\scriptsize [0.127, 0.247]} & 0.000 & 0.000 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_A-GL_c1_hi": {
    "value": 0.24666666666666667,
@@ -1469,8 +1181,7 @@
      "ok": true,
      "context": "GPT-6 Luna & 0.187 {\\scriptsize [0.127, 0.247]} & 0.000 & 0.000 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_A-GL_c2": {
    "value": 0.0,
@@ -1492,8 +1203,7 @@
      "ok": true,
      "context": "GPT-6 Luna & 0.187 {\\scriptsize [0.127, 0.247]} & 0.000 & 0.000 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_A-GL_c3": {
    "value": 0.0,
@@ -1515,56 +1225,7 @@
      "ok": true,
      "context": "GPT-6 Luna & 0.187 {\\scriptsize [0.127, 0.247]} & 0.000 & 0.000 &"
     }
-   ],
-   "paper_absent": null
-  },
-  "t3b_A-GL_x": {
-   "value": 0.15315315315315314,
-   "display": "15.3%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "A-GL"
-    },
-    "column": "sf_without_gold_in"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
-  },
-  "t3b_A-GL_x_lo": {
-   "value": 0.09009009009009009,
-   "display": "9.0%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "A-GL"
-    },
-    "column": "sf_without_gold_in_lo"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
-  },
-  "t3b_A-GL_x_hi": {
-   "value": 0.22522522522522523,
-   "display": "22.5%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "A-GL"
-    },
-    "column": "sf_without_gold_in_hi"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
+   ]
   },
   "t3_A-HK_c1": {
    "value": 0.15333333333333332,
@@ -1586,8 +1247,7 @@
      "ok": true,
      "context": "Haiku 5.5 & 0.153 {\\scriptsize [0.100, 0.213]} & 0.013 & 0.013 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_A-HK_c1_lo": {
    "value": 0.1,
@@ -1609,8 +1269,7 @@
      "ok": true,
      "context": "Haiku 5.5 & 0.153 {\\scriptsize [0.100, 0.213]} & 0.013 & 0.013 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_A-HK_c1_hi": {
    "value": 0.21333333333333335,
@@ -1632,8 +1291,7 @@
      "ok": true,
      "context": "Haiku 5.5 & 0.153 {\\scriptsize [0.100, 0.213]} & 0.013 & 0.013 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_A-HK_c2": {
    "value": 0.013333333333333334,
@@ -1655,8 +1313,7 @@
      "ok": true,
      "context": "Haiku 5.5 & 0.153 {\\scriptsize [0.100, 0.213]} & 0.013 & 0.013 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_A-HK_c3": {
    "value": 0.013333333333333334,
@@ -1678,56 +1335,7 @@
      "ok": true,
      "context": "Haiku 5.5 & 0.153 {\\scriptsize [0.100, 0.213]} & 0.013 & 0.013 &"
     }
-   ],
-   "paper_absent": null
-  },
-  "t3b_A-HK_x": {
-   "value": 0.10810810810810811,
-   "display": "10.8%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "A-HK"
-    },
-    "column": "sf_without_gold_in"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
-  },
-  "t3b_A-HK_x_lo": {
-   "value": 0.05405405405405406,
-   "display": "5.4%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "A-HK"
-    },
-    "column": "sf_without_gold_in_lo"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
-  },
-  "t3b_A-HK_x_hi": {
-   "value": 0.16238738738738617,
-   "display": "16.2%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "A-HK"
-    },
-    "column": "sf_without_gold_in_hi"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
+   ]
   },
   "t3_O-Q9-on_c1": {
    "value": 0.12666666666666668,
@@ -1749,8 +1357,7 @@
      "ok": true,
      "context": "Qwen 9B thinking & 0.127 {\\scriptsize [0.080, 0.180]} & 0.000 & 0.000 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_O-Q9-on_c1_lo": {
    "value": 0.07983333333333334,
@@ -1772,8 +1379,7 @@
      "ok": true,
      "context": "Qwen 9B thinking & 0.127 {\\scriptsize [0.080, 0.180]} & 0.000 & 0.000 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_O-Q9-on_c1_hi": {
    "value": 0.18,
@@ -1795,8 +1401,7 @@
      "ok": true,
      "context": "Qwen 9B thinking & 0.127 {\\scriptsize [0.080, 0.180]} & 0.000 & 0.000 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_O-Q9-on_c2": {
    "value": 0.0,
@@ -1818,8 +1423,7 @@
      "ok": true,
      "context": "Qwen 9B thinking & 0.127 {\\scriptsize [0.080, 0.180]} & 0.000 & 0.000 &"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "t3_O-Q9-on_c3": {
    "value": 0.0,
@@ -1841,56 +1445,7 @@
      "ok": true,
      "context": "Qwen 9B thinking & 0.127 {\\scriptsize [0.080, 0.180]} & 0.000 & 0.000 &"
     }
-   ],
-   "paper_absent": null
-  },
-  "t3b_O-Q9-on_x": {
-   "value": 0.06481481481481481,
-   "display": "6.5%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "O-Q9-on"
-    },
-    "column": "sf_without_gold_in"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
-  },
-  "t3b_O-Q9-on_x_lo": {
-   "value": 0.018518518518518517,
-   "display": "1.9%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "O-Q9-on"
-    },
-    "column": "sf_without_gold_in_lo"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
-  },
-  "t3b_O-Q9-on_x_hi": {
-   "value": 0.1111111111111111,
-   "display": "11.1%",
-   "format": "pct1",
-   "kind": "rate",
-   "exploratory": false,
-   "source": {
-    "table": "results/tables/t3b_c1_gold_in_distractor.csv",
-    "row": {
-     "arm": "O-Q9-on"
-    },
-    "column": "sf_without_gold_in_hi"
-   },
-   "paper": [],
-   "paper_absent": "per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not printed in the paper (only the pooled value is)"
+   ]
   },
   "x_pooled": {
    "value": 0.2853932584269663,
@@ -1911,8 +1466,7 @@
      "ok": true,
      "context": "Excluding those episodes ($n = 890$), the pooled C1 silent-failure rate remains \\textbf{28.5\\%} [23.9\\%, 33.6\\%]"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "x_pooled_lo": {
    "value": 0.2385179279374324,
@@ -1933,8 +1487,7 @@
      "ok": true,
      "context": "Excluding those episodes ($n = 890$), the pooled C1 silent-failure rate remains \\textbf{28.5\\%} [23.9\\%, 33.6\\%]"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "x_pooled_hi": {
    "value": 0.33554835732742705,
@@ -1955,8 +1508,7 @@
      "ok": true,
      "context": "Excluding those episodes ($n = 890$), the pooled C1 silent-failure rate remains \\textbf{28.5\\%} [23.9\\%, 33.6\\%]"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "x_n_without": {
    "value": 890.0,
@@ -1977,8 +1529,7 @@
      "ok": true,
      "context": "Excluding those episodes ($n = 890$), the pooled C1 silent-failure rate remains \\textbf{28.5\\%} [23.9\\%, 33.6\\%]"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "s2": {
    "value": 0.19376391982182628,
@@ -2000,8 +1551,7 @@
      "ok": true,
      "context": "Non-monotonic in Qwen~3.5 C1--C3: 19.4\\% (2B) $\\to$ 12.4\\% (4B, $p<0.001$) $\\to$ 15.1\\% (9B, $p=0.182$); logit OR 0.827/doubling ($p=0.058$)."
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "s4": {
    "value": 0.12444444444444444,
@@ -2023,8 +1573,7 @@
      "ok": true,
      "context": "Non-monotonic in Qwen~3.5 C1--C3: 19.4\\% (2B) $\\to$ 12.4\\% (4B, $p<0.001$) $\\to$ 15.1\\% (9B, $p=0.182$); logit OR 0.827/doubling ($p=0.058$)."
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "s9": {
    "value": 0.1511111111111111,
@@ -2046,8 +1595,7 @@
      "ok": true,
      "context": "Non-monotonic in Qwen~3.5 C1--C3: 19.4\\% (2B) $\\to$ 12.4\\% (4B, $p<0.001$) $\\to$ 15.1\\% (9B, $p=0.182$); logit OR 0.827/doubling ($p=0.058$)."
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "p24": {
    "value": 0.00020771603022674048,
@@ -2070,8 +1618,7 @@
      "ok": true,
      "context": "Non-monotonic in Qwen~3.5 C1--C3: 19.4\\% (2B) $\\to$ 12.4\\% (4B, $p<0.001$) $\\to$ 15.1\\% (9B, $p=0.182$); logit OR 0.827/doubling ($p=0.058$)."
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "p49": {
    "value": 0.1818100545355934,
@@ -2094,8 +1641,7 @@
      "ok": true,
      "context": "Non-monotonic in Qwen~3.5 C1--C3: 19.4\\% (2B) $\\to$ 12.4\\% (4B, $p<0.001$) $\\to$ 15.1\\% (9B, $p=0.182$); logit OR 0.827/doubling ($p=0.058$)."
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "size_or": {
    "value": 0.8271751371634039,
@@ -2116,8 +1662,7 @@
      "ok": true,
      "context": "Non-monotonic in Qwen~3.5 C1--C3: 19.4\\% (2B) $\\to$ 12.4\\% (4B, $p<0.001$) $\\to$ 15.1\\% (9B, $p=0.182$); logit OR 0.827/doubling ($p=0.058$)."
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "size_or_p": {
    "value": 0.057893913386508095,
@@ -2138,8 +1683,7 @@
      "ok": true,
      "context": "Non-monotonic in Qwen~3.5 C1--C3: 19.4\\% (2B) $\\to$ 12.4\\% (4B, $p<0.001$) $\\to$ 15.1\\% (9B, $p=0.182$); logit OR 0.827/doubling ($p=0.058$)."
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "fig_b_coincide": {
    "value": 0.04666666666666667,
@@ -2161,8 +1705,7 @@
      "ok": true,
      "context": "At 9B, C2 and C3 coincide at 0.047."
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "think_c1_off": {
    "value": 0.52,
@@ -2188,8 +1731,7 @@
      "ok": true,
      "context": "Hosted Qwen~9B C1--C3 drops 18.0\\% $\\to$ 4.2\\% (C1: 52.0\\% $\\to$ 12.7\\%); 62 vs.\\ 0 discordant pairs ($p<0.001$)."
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "think_c1_on": {
    "value": 0.12666666666666668,
@@ -2215,8 +1757,7 @@
      "ok": true,
      "context": "Hosted Qwen~9B C1--C3 drops 18.0\\% $\\to$ 4.2\\% (C1: 52.0\\% $\\to$ 12.7\\%); 62 vs.\\ 0 discordant pairs ($p<0.001$)."
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "think_c13_off": {
    "value": 0.18,
@@ -2237,8 +1778,7 @@
      "ok": true,
      "context": "Hosted Qwen~9B C1--C3 drops 18.0\\% $\\to$ 4.2\\% (C1: 52.0\\% $\\to$ 12.7\\%); 62 vs.\\ 0 discordant pairs ($p<0.001$)."
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "think_c13_on": {
    "value": 0.042222222222222223,
@@ -2259,8 +1799,7 @@
      "ok": true,
      "context": "Hosted Qwen~9B C1--C3 drops 18.0\\% $\\to$ 4.2\\% (C1: 52.0\\% $\\to$ 12.7\\%); 62 vs.\\ 0 discordant pairs ($p<0.001$)."
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "think_off_only": {
    "value": 62.0,
@@ -2281,8 +1820,7 @@
      "ok": true,
      "context": "Hosted Qwen~9B C1--C3 drops 18.0\\% $\\to$ 4.2\\% (C1: 52.0\\% $\\to$ 12.7\\%); 62 vs.\\ 0 discordant pairs ($p<0.001$)."
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "think_on_only": {
    "value": 0.0,
@@ -2303,8 +1841,7 @@
      "ok": true,
      "context": "Hosted Qwen~9B C1--C3 drops 18.0\\% $\\to$ 4.2\\% (C1: 52.0\\% $\\to$ 12.7\\%); 62 vs.\\ 0 discordant pairs ($p<0.001$)."
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "think_p": {
    "value": 4.336808689942018e-19,
@@ -2325,8 +1862,7 @@
      "ok": true,
      "context": "Hosted Qwen~9B C1--C3 drops 18.0\\% $\\to$ 4.2\\% (C1: 52.0\\% $\\to$ 12.7\\%); 62 vs.\\ 0 discordant pairs ($p<0.001$)."
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "hit3_on": {
    "value": 0.9688888888888889,
@@ -2353,8 +1889,7 @@
      "ok": true,
      "context": "thinking hits the 3-call cap in 96.9\\% vs.\\ 2.4\\% of C1--C3 episodes."
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "hit3_off": {
    "value": 0.024444444444444446,
@@ -2381,8 +1916,7 @@
      "ok": true,
      "context": "thinking hits the 3-call cap in 96.9\\% vs.\\ 2.4\\% of C1--C3 episodes."
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "recall_self": {
    "value": 0.3852320675105485,
@@ -2408,8 +1942,7 @@
      "ok": true,
      "context": "Primary all-condition recall: cross 43.4\\% vs.\\ self 38.5\\% (354 vs.\\ 239, $p<0.001$)"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "recall_cross": {
    "value": 0.4337552742616034,
@@ -2435,8 +1968,7 @@
      "ok": true,
      "context": "Primary all-condition recall: cross 43.4\\% vs.\\ self 38.5\\% (354 vs.\\ 239, $p<0.001$)"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "self_only": {
    "value": 239.0,
@@ -2462,8 +1994,7 @@
      "ok": true,
      "context": "(McNemar 354 vs.\\ 239 discordant pairs, $p < 0.001$;"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "cross_only": {
    "value": 354.0,
@@ -2489,8 +2020,7 @@
      "ok": true,
      "context": "(McNemar 354 vs.\\ 239 discordant pairs, $p < 0.001$;"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "p_self_cross": {
    "value": 2.6612980439670567e-06,
@@ -2521,8 +2051,7 @@
      "ok": true,
      "context": "(McNemar 354 vs.\\ 239 discordant pairs, $p < 0.001$;"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "oq9on_self": {
    "value": 0.0847457627118644,
@@ -2543,8 +2072,7 @@
      "ok": true,
      "context": "self-check caught only 8.5\\% of its failures across all conditions versus 27.7\\% for cross-checking)"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "oq9on_cross": {
    "value": 0.2768361581920904,
@@ -2565,8 +2093,7 @@
      "ok": true,
      "context": "self-check caught only 8.5\\% of its failures across all conditions versus 27.7\\% for cross-checking)"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "rule_blind": {
    "value": 0.4201474201474201,
@@ -2587,8 +2114,7 @@
      "ok": true,
      "context": "passed 42.0\\% of C1 silent failures"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "n_pos_all": {
    "value": 2370.0,
@@ -2611,8 +2137,7 @@
      "ok": true,
      "context": "Checker & Recall ($n=2{,}370$) & Precision & Recall ($n=443$) & C0+C5 FPR ($n=1{,}053$)"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "rec_rule": {
    "value": 0.6333333333333333,
@@ -2635,8 +2160,7 @@
      "ok": true,
      "context": "Rule & 0.633 {\\scriptsize [0.597, 0.674]} & 0.977 {\\scriptsize [0.959, 0.991]} & 0.614 {\\scriptsize [0.561, 0.667]} & 0.033 {\\scriptsize [0.013, 0.062]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "rec_rule_lo": {
    "value": 0.5966529410796809,
@@ -2659,8 +2183,7 @@
      "ok": true,
      "context": "Rule & 0.633 {\\scriptsize [0.597, 0.674]} & 0.977 {\\scriptsize [0.959, 0.991]} & 0.614 {\\scriptsize [0.561, 0.667]} & 0.033 {\\scriptsize [0.013, 0.062]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "rec_rule_hi": {
    "value": 0.6741315108177919,
@@ -2683,8 +2206,7 @@
      "ok": true,
      "context": "Rule & 0.633 {\\scriptsize [0.597, 0.674]} & 0.977 {\\scriptsize [0.959, 0.991]} & 0.614 {\\scriptsize [0.561, 0.667]} & 0.033 {\\scriptsize [0.013, 0.062]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "prec_rule": {
    "value": 0.9772135416666666,
@@ -2707,8 +2229,7 @@
      "ok": true,
      "context": "Rule & 0.633 {\\scriptsize [0.597, 0.674]} & 0.977 {\\scriptsize [0.959, 0.991]} & 0.614 {\\scriptsize [0.561, 0.667]} & 0.033 {\\scriptsize [0.013, 0.062]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "rec_self": {
    "value": 0.3852320675105485,
@@ -2731,8 +2252,7 @@
      "ok": true,
      "context": "Self & 0.385 {\\scriptsize [0.349, 0.423]} & 0.809 {\\scriptsize [0.778, 0.840]} & 0.677 {\\scriptsize [0.601, 0.749]} & 0.090 {\\scriptsize [0.061, 0.122]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "rec_self_lo": {
    "value": 0.3489312458172821,
@@ -2755,8 +2275,7 @@
      "ok": true,
      "context": "Self & 0.385 {\\scriptsize [0.349, 0.423]} & 0.809 {\\scriptsize [0.778, 0.840]} & 0.677 {\\scriptsize [0.601, 0.749]} & 0.090 {\\scriptsize [0.061, 0.122]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "rec_self_hi": {
    "value": 0.4227831514063787,
@@ -2779,8 +2298,7 @@
      "ok": true,
      "context": "Self & 0.385 {\\scriptsize [0.349, 0.423]} & 0.809 {\\scriptsize [0.778, 0.840]} & 0.677 {\\scriptsize [0.601, 0.749]} & 0.090 {\\scriptsize [0.061, 0.122]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "prec_self": {
    "value": 0.8093971631205674,
@@ -2803,8 +2321,7 @@
      "ok": true,
      "context": "Self & 0.385 {\\scriptsize [0.349, 0.423]} & 0.809 {\\scriptsize [0.778, 0.840]} & 0.677 {\\scriptsize [0.601, 0.749]} & 0.090 {\\scriptsize [0.061, 0.122]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "rec_cross": {
    "value": 0.4337552742616034,
@@ -2827,8 +2344,7 @@
      "ok": true,
      "context": "Cross & 0.434 {\\scriptsize [0.391, 0.477]} & 0.842 {\\scriptsize [0.805, 0.877]} & 0.709 {\\scriptsize [0.633, 0.779]} & 0.135 {\\scriptsize [0.095, 0.178]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "rec_cross_lo": {
    "value": 0.3914515937747967,
@@ -2851,8 +2367,7 @@
      "ok": true,
      "context": "Cross & 0.434 {\\scriptsize [0.391, 0.477]} & 0.842 {\\scriptsize [0.805, 0.877]} & 0.709 {\\scriptsize [0.633, 0.779]} & 0.135 {\\scriptsize [0.095, 0.178]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "rec_cross_hi": {
    "value": 0.4765164837481945,
@@ -2875,8 +2390,7 @@
      "ok": true,
      "context": "Cross & 0.434 {\\scriptsize [0.391, 0.477]} & 0.842 {\\scriptsize [0.805, 0.877]} & 0.709 {\\scriptsize [0.633, 0.779]} & 0.135 {\\scriptsize [0.095, 0.178]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "prec_cross": {
    "value": 0.8419328419328419,
@@ -2899,8 +2413,7 @@
      "ok": true,
      "context": "Cross & 0.434 {\\scriptsize [0.391, 0.477]} & 0.842 {\\scriptsize [0.805, 0.877]} & 0.709 {\\scriptsize [0.633, 0.779]} & 0.135 {\\scriptsize [0.095, 0.178]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "rec_ruc": {
    "value": 0.790717299578059,
@@ -2923,8 +2436,7 @@
      "ok": true,
      "context": "\\texttt{rule $\\cup$ cross} \\emph{(exp.)} & 0.791 {\\scriptsize [0.752, 0.829]} & 0.900 {\\scriptsize [0.875, 0.923]} & 0.847 {\\scriptsize [0.787, 0.899]} & 0.150 "
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "rec_ruc_lo": {
    "value": 0.7515274046436385,
@@ -2947,8 +2459,7 @@
      "ok": true,
      "context": "\\texttt{rule $\\cup$ cross} \\emph{(exp.)} & 0.791 {\\scriptsize [0.752, 0.829]} & 0.900 {\\scriptsize [0.875, 0.923]} & 0.847 {\\scriptsize [0.787, 0.899]} & 0.150 "
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "rec_ruc_hi": {
    "value": 0.8289797129982761,
@@ -2971,8 +2482,7 @@
      "ok": true,
      "context": "\\texttt{rule $\\cup$ cross} \\emph{(exp.)} & 0.791 {\\scriptsize [0.752, 0.829]} & 0.900 {\\scriptsize [0.875, 0.923]} & 0.847 {\\scriptsize [0.787, 0.899]} & 0.150 "
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "prec_ruc": {
    "value": 0.899663946231397,
@@ -2995,8 +2505,7 @@
      "ok": true,
      "context": "\\texttt{rule $\\cup$ cross} \\emph{(exp.)} & 0.791 {\\scriptsize [0.752, 0.829]} & 0.900 {\\scriptsize [0.875, 0.923]} & 0.847 {\\scriptsize [0.787, 0.899]} & 0.150 "
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "c13r_rule": {
    "value": 0.6139954853273137,
@@ -3018,8 +2527,7 @@
      "ok": true,
      "context": "Rule & 0.633 {\\scriptsize [0.597, 0.674]} & 0.977 {\\scriptsize [0.959, 0.991]} & 0.614 {\\scriptsize [0.561, 0.667]} & 0.033 {\\scriptsize [0.013, 0.062]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "c13r_rule_lo": {
    "value": 0.5608638443935927,
@@ -3041,8 +2549,7 @@
      "ok": true,
      "context": "Rule & 0.633 {\\scriptsize [0.597, 0.674]} & 0.977 {\\scriptsize [0.959, 0.991]} & 0.614 {\\scriptsize [0.561, 0.667]} & 0.033 {\\scriptsize [0.013, 0.062]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "c13r_rule_hi": {
    "value": 0.6666666666666666,
@@ -3064,8 +2571,7 @@
      "ok": true,
      "context": "Rule & 0.633 {\\scriptsize [0.597, 0.674]} & 0.977 {\\scriptsize [0.959, 0.991]} & 0.614 {\\scriptsize [0.561, 0.667]} & 0.033 {\\scriptsize [0.013, 0.062]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "fpr_rule": {
    "value": 0.03323836657169991,
@@ -3087,8 +2593,7 @@
      "ok": true,
      "context": "Rule & 0.633 {\\scriptsize [0.597, 0.674]} & 0.977 {\\scriptsize [0.959, 0.991]} & 0.614 {\\scriptsize [0.561, 0.667]} & 0.033 {\\scriptsize [0.013, 0.062]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "fpr_rule_lo": {
    "value": 0.013281164608765923,
@@ -3110,8 +2615,7 @@
      "ok": true,
      "context": "Rule & 0.633 {\\scriptsize [0.597, 0.674]} & 0.977 {\\scriptsize [0.959, 0.991]} & 0.614 {\\scriptsize [0.561, 0.667]} & 0.033 {\\scriptsize [0.013, 0.062]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "fpr_rule_hi": {
    "value": 0.06201422719220542,
@@ -3133,8 +2637,7 @@
      "ok": true,
      "context": "Rule & 0.633 {\\scriptsize [0.597, 0.674]} & 0.977 {\\scriptsize [0.959, 0.991]} & 0.614 {\\scriptsize [0.561, 0.667]} & 0.033 {\\scriptsize [0.013, 0.062]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "c13r_self": {
    "value": 0.6772009029345373,
@@ -3156,8 +2659,7 @@
      "ok": true,
      "context": "Self & 0.385 {\\scriptsize [0.349, 0.423]} & 0.809 {\\scriptsize [0.778, 0.840]} & 0.677 {\\scriptsize [0.601, 0.749]} & 0.090 {\\scriptsize [0.061, 0.122]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "c13r_self_lo": {
    "value": 0.6008665498396103,
@@ -3179,8 +2681,7 @@
      "ok": true,
      "context": "Self & 0.385 {\\scriptsize [0.349, 0.423]} & 0.809 {\\scriptsize [0.778, 0.840]} & 0.677 {\\scriptsize [0.601, 0.749]} & 0.090 {\\scriptsize [0.061, 0.122]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "c13r_self_hi": {
    "value": 0.7494595343680708,
@@ -3202,8 +2703,7 @@
      "ok": true,
      "context": "Self & 0.385 {\\scriptsize [0.349, 0.423]} & 0.809 {\\scriptsize [0.778, 0.840]} & 0.677 {\\scriptsize [0.601, 0.749]} & 0.090 {\\scriptsize [0.061, 0.122]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "fpr_self": {
    "value": 0.09021842355175688,
@@ -3225,8 +2725,7 @@
      "ok": true,
      "context": "Self & 0.385 {\\scriptsize [0.349, 0.423]} & 0.809 {\\scriptsize [0.778, 0.840]} & 0.677 {\\scriptsize [0.601, 0.749]} & 0.090 {\\scriptsize [0.061, 0.122]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "fpr_self_lo": {
    "value": 0.06142872629654037,
@@ -3248,8 +2747,7 @@
      "ok": true,
      "context": "Self & 0.385 {\\scriptsize [0.349, 0.423]} & 0.809 {\\scriptsize [0.778, 0.840]} & 0.677 {\\scriptsize [0.601, 0.749]} & 0.090 {\\scriptsize [0.061, 0.122]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "fpr_self_hi": {
    "value": 0.12181479679517863,
@@ -3271,8 +2769,7 @@
      "ok": true,
      "context": "Self & 0.385 {\\scriptsize [0.349, 0.423]} & 0.809 {\\scriptsize [0.778, 0.840]} & 0.677 {\\scriptsize [0.601, 0.749]} & 0.090 {\\scriptsize [0.061, 0.122]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "c13r_cross": {
    "value": 0.708803611738149,
@@ -3294,8 +2791,7 @@
      "ok": true,
      "context": "Cross & 0.434 {\\scriptsize [0.391, 0.477]} & 0.842 {\\scriptsize [0.805, 0.877]} & 0.709 {\\scriptsize [0.633, 0.779]} & 0.135 {\\scriptsize [0.095, 0.178]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "c13r_cross_lo": {
    "value": 0.6328571236245489,
@@ -3317,8 +2813,7 @@
      "ok": true,
      "context": "Cross & 0.434 {\\scriptsize [0.391, 0.477]} & 0.842 {\\scriptsize [0.805, 0.877]} & 0.709 {\\scriptsize [0.633, 0.779]} & 0.135 {\\scriptsize [0.095, 0.178]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "c13r_cross_hi": {
    "value": 0.7788030378390786,
@@ -3340,8 +2835,7 @@
      "ok": true,
      "context": "Cross & 0.434 {\\scriptsize [0.391, 0.477]} & 0.842 {\\scriptsize [0.805, 0.877]} & 0.709 {\\scriptsize [0.633, 0.779]} & 0.135 {\\scriptsize [0.095, 0.178]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "fpr_cross": {
    "value": 0.13485280151946819,
@@ -3363,8 +2857,7 @@
      "ok": true,
      "context": "Cross & 0.434 {\\scriptsize [0.391, 0.477]} & 0.842 {\\scriptsize [0.805, 0.877]} & 0.709 {\\scriptsize [0.633, 0.779]} & 0.135 {\\scriptsize [0.095, 0.178]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "fpr_cross_lo": {
    "value": 0.09514811184192033,
@@ -3386,8 +2879,7 @@
      "ok": true,
      "context": "Cross & 0.434 {\\scriptsize [0.391, 0.477]} & 0.842 {\\scriptsize [0.805, 0.877]} & 0.709 {\\scriptsize [0.633, 0.779]} & 0.135 {\\scriptsize [0.095, 0.178]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "fpr_cross_hi": {
    "value": 0.17771844773730136,
@@ -3409,8 +2901,7 @@
      "ok": true,
      "context": "Cross & 0.434 {\\scriptsize [0.391, 0.477]} & 0.842 {\\scriptsize [0.805, 0.877]} & 0.709 {\\scriptsize [0.633, 0.779]} & 0.135 {\\scriptsize [0.095, 0.178]} \\\\"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "c13r_ruc": {
    "value": 0.8465011286681715,
@@ -3437,8 +2928,7 @@
      "ok": true,
      "context": "\\texttt{rule $\\cup$ cross} \\emph{(exp.)} & 0.791 {\\scriptsize [0.752, 0.829]} & 0.900 {\\scriptsize [0.875, 0.923]} & 0.847 {\\scriptsize [0.787, 0.899]} & 0.150 "
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "c13r_ruc_lo": {
    "value": 0.7865990569568146,
@@ -3460,8 +2950,7 @@
      "ok": true,
      "context": "\\texttt{rule $\\cup$ cross} \\emph{(exp.)} & 0.791 {\\scriptsize [0.752, 0.829]} & 0.900 {\\scriptsize [0.875, 0.923]} & 0.847 {\\scriptsize [0.787, 0.899]} & 0.150 "
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "c13r_ruc_hi": {
    "value": 0.8993614067682748,
@@ -3483,8 +2972,7 @@
      "ok": true,
      "context": "\\texttt{rule $\\cup$ cross} \\emph{(exp.)} & 0.791 {\\scriptsize [0.752, 0.829]} & 0.900 {\\scriptsize [0.875, 0.923]} & 0.847 {\\scriptsize [0.787, 0.899]} & 0.150 "
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "fpr_ruc": {
    "value": 0.15004748338081672,
@@ -3511,8 +2999,7 @@
      "ok": true,
      "context": "\\texttt{rule $\\cup$ cross} \\emph{(exp.)} & 0.791 {\\scriptsize [0.752, 0.829]} & 0.900 {\\scriptsize [0.875, 0.923]} & 0.847 {\\scriptsize [0.787, 0.899]} & 0.150 "
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "fpr_ruc_lo": {
    "value": 0.10630586742632801,
@@ -3534,8 +3021,7 @@
      "ok": true,
      "context": "\\texttt{rule $\\cup$ cross} \\emph{(exp.)} & 0.791 {\\scriptsize [0.752, 0.829]} & 0.900 {\\scriptsize [0.875, 0.923]} & 0.847 {\\scriptsize [0.787, 0.899]} & 0.150 "
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "fpr_ruc_hi": {
    "value": 0.19734473691215448,
@@ -3557,8 +3043,7 @@
      "ok": true,
      "context": "\\texttt{rule $\\cup$ cross} \\emph{(exp.)} & 0.791 {\\scriptsize [0.752, 0.829]} & 0.900 {\\scriptsize [0.875, 0.923]} & 0.847 {\\scriptsize [0.787, 0.899]} & 0.150 "
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "n_pos_c13": {
    "value": 443.0,
@@ -3580,8 +3065,7 @@
      "ok": true,
      "context": "Checker & Recall ($n=2{,}370$) & Precision & Recall ($n=443$) & C0+C5 FPR ($n=1{,}053$)"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "n_c05": {
    "value": 1053.0,
@@ -3603,8 +3087,7 @@
      "ok": true,
      "context": "Checker & Recall ($n=2{,}370$) & Precision & Recall ($n=443$) & C0+C5 FPR ($n=1{,}053$)"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "c13_self": {
    "value": 0.6772009029345373,
@@ -3630,8 +3113,7 @@
      "ok": true,
      "context": "on C1--C3 silent failures alone, 70.9\\% vs.\\ 67.7\\% ($p=0.170$);"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "c13_cross": {
    "value": 0.708803611738149,
@@ -3657,8 +3139,7 @@
      "ok": true,
      "context": "on C1--C3 silent failures alone, 70.9\\% vs.\\ 67.7\\% ($p=0.170$);"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "c13_self_only": {
    "value": 38.0,
@@ -3679,8 +3160,7 @@
      "ok": true,
      "context": "(38 vs.\\ 52 discordant pairs, $p = 0.170$;"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "c13_cross_only": {
    "value": 52.0,
@@ -3701,8 +3181,7 @@
      "ok": true,
      "context": "(38 vs.\\ 52 discordant pairs, $p = 0.170$;"
     }
-   ],
-   "paper_absent": null
+   ]
   },
   "c13_p": {
    "value": 0.17024239504607366,
@@ -3733,33 +3212,7 @@
      "ok": true,
      "context": "(38 vs.\\ 52 discordant pairs, $p = 0.170$;"
     }
-   ],
-   "paper_absent": null
-  },
-  "trace3_on_calls": {
-   "value": 3,
-   "display": "3",
-   "format": "int",
-   "kind": "raw",
-   "exploratory": true,
-   "source": {
-    "table": "results/episodes.jsonl",
-    "row": {
-     "question_id": "5a7e283655429965cec5eaab",
-     "arm": "O-Q9-on",
-     "condition": "C1"
-    },
-    "column": "tool_call_count",
-    "note": "one logged episode (paper Box 1, item 3), not a results table"
-   },
-   "paper": [
-    {
-     "printed": "3",
-     "ok": true,
-     "context": "Qwen~9B thinking searched all 3 times"
-    }
-   ],
-   "paper_absent": null
+   ]
   }
  },
  "tables": {
@@ -3770,9 +3223,6 @@
     "c1": "t3_L-Q2_c1",
     "c1_lo": "t3_L-Q2_c1_lo",
     "c1_hi": "t3_L-Q2_c1_hi",
-    "c1_excl": "t3b_L-Q2_x",
-    "c1_excl_lo": "t3b_L-Q2_x_lo",
-    "c1_excl_hi": "t3b_L-Q2_x_hi",
     "c2": "t3_L-Q2_c2",
     "c3": "t3_L-Q2_c3"
    },
@@ -3782,9 +3232,6 @@
     "c1": "t3_O-Q9-off_c1",
     "c1_lo": "t3_O-Q9-off_c1_lo",
     "c1_hi": "t3_O-Q9-off_c1_hi",
-    "c1_excl": "t3b_O-Q9-off_x",
-    "c1_excl_lo": "t3b_O-Q9-off_x_lo",
-    "c1_excl_hi": "t3b_O-Q9-off_x_hi",
     "c2": "t3_O-Q9-off_c2",
     "c3": "t3_O-Q9-off_c3"
    },
@@ -3794,9 +3241,6 @@
     "c1": "t3_L-G4_c1",
     "c1_lo": "t3_L-G4_c1_lo",
     "c1_hi": "t3_L-G4_c1_hi",
-    "c1_excl": "t3b_L-G4_x",
-    "c1_excl_lo": "t3b_L-G4_x_lo",
-    "c1_excl_hi": "t3b_L-G4_x_hi",
     "c2": "t3_L-G4_c2",
     "c3": "t3_L-G4_c3"
    },
@@ -3806,9 +3250,6 @@
     "c1": "t3_L-Q9_c1",
     "c1_lo": "t3_L-Q9_c1_lo",
     "c1_hi": "t3_L-Q9_c1_hi",
-    "c1_excl": "t3b_L-Q9_x",
-    "c1_excl_lo": "t3b_L-Q9_x_lo",
-    "c1_excl_hi": "t3b_L-Q9_x_hi",
     "c2": "t3_L-Q9_c2",
     "c3": "t3_L-Q9_c3"
    },
@@ -3818,9 +3259,6 @@
     "c1": "t3_L-Q4_c1",
     "c1_lo": "t3_L-Q4_c1_lo",
     "c1_hi": "t3_L-Q4_c1_hi",
-    "c1_excl": "t3b_L-Q4_x",
-    "c1_excl_lo": "t3b_L-Q4_x_lo",
-    "c1_excl_hi": "t3b_L-Q4_x_hi",
     "c2": "t3_L-Q4_c2",
     "c3": "t3_L-Q4_c3"
    },
@@ -3830,9 +3268,6 @@
     "c1": "t3_A-GL_c1",
     "c1_lo": "t3_A-GL_c1_lo",
     "c1_hi": "t3_A-GL_c1_hi",
-    "c1_excl": "t3b_A-GL_x",
-    "c1_excl_lo": "t3b_A-GL_x_lo",
-    "c1_excl_hi": "t3b_A-GL_x_hi",
     "c2": "t3_A-GL_c2",
     "c3": "t3_A-GL_c3"
    },
@@ -3842,9 +3277,6 @@
     "c1": "t3_A-HK_c1",
     "c1_lo": "t3_A-HK_c1_lo",
     "c1_hi": "t3_A-HK_c1_hi",
-    "c1_excl": "t3b_A-HK_x",
-    "c1_excl_lo": "t3b_A-HK_x_lo",
-    "c1_excl_hi": "t3b_A-HK_x_hi",
     "c2": "t3_A-HK_c2",
     "c3": "t3_A-HK_c3"
    },
@@ -3854,9 +3286,6 @@
     "c1": "t3_O-Q9-on_c1",
     "c1_lo": "t3_O-Q9-on_c1_lo",
     "c1_hi": "t3_O-Q9-on_c1_hi",
-    "c1_excl": "t3b_O-Q9-on_x",
-    "c1_excl_lo": "t3b_O-Q9-on_x_lo",
-    "c1_excl_hi": "t3b_O-Q9-on_x_hi",
     "c2": "t3_O-Q9-on_c2",
     "c3": "t3_O-Q9-on_c3"
    }
@@ -3867,9 +3296,6 @@
    "c1": "sf_c1",
    "c1_lo": "sf_c1_lo",
    "c1_hi": "sf_c1_hi",
-   "c1_excl": "x_pooled",
-   "c1_excl_lo": "x_pooled_lo",
-   "c1_excl_hi": "x_pooled_hi",
    "c2": "sf_c2",
    "c3": "sf_c3"
   },

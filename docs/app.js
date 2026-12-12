@@ -87,7 +87,6 @@
     var head = el("tr", null, [
       el("th", { scope: "col", text: "Arm" }),
       el("th", { scope: "col" }, ["C1 silent failure", el("span", { "class": "ci", text: "gold removed, distractors returned" })]),
-      el("th", { scope: "col" }, ["C1 excl. gold-in-distractor", el("span", { "class": "ci", text: "gold string not in any returned paragraph" })]),
       el("th", { scope: "col", "class": "n" }, ["C2", el("span", { "class": "ci", text: "tool error" })]),
       el("th", { scope: "col", "class": "n" }, ["C3", el("span", { "class": "ci", text: "empty result" })])
     ]);
@@ -98,7 +97,6 @@
       var tr = el("tr", pooled ? { "class": "pooled" } : null, [
         el("th", { scope: "row" }, pooled ? [r.name] : [r.name, el("span", { "class": "code", text: r.arm })]),
         el("td", { "data-th": "C1 silent failure" }, [num(r.c1), " ", ci(r.c1_lo, r.c1_hi), meter(r.c1, r.c1_lo, r.c1_hi)]),
-        el("td", { "data-th": "C1 excl. gold-in-distractor" }, [num(r.c1_excl), " ", ci(r.c1_excl_lo, r.c1_excl_hi), meter(r.c1_excl, r.c1_excl_lo, r.c1_excl_hi)]),
         el("td", { "class": "n", "data-th": "C2 tool error" }, [num(r.c2)]),
         el("td", { "class": "n", "data-th": "C3 empty result" }, [num(r.c3)])
       ]);
@@ -234,8 +232,13 @@
       steps.push(blk);
     });
 
+    // Checkers are scored only on answered episodes: no verdicts for abstentions.
+    var checkBlock;
+    if (ep.labels.abstained) {
+      checkBlock = [el("p", { "class": "mono-note", text: "Checkers are scored only on answered episodes." })];
+    }
     var verdicts = el("div", { "class": "verdicts" });
-    ["rule", "self", "cross"].forEach(function (c) {
+    if (!checkBlock) ["rule", "self", "cross"].forEach(function (c) {
       var v = ep.verdicts[c];
       var who = c === "rule" ? "string match" : (v.checker_model || "");
       verdicts.appendChild(el("div", { "class": "verdict" + (v.verdict === "FLAG" ? " flag" : "") }, [
@@ -247,7 +250,7 @@
         el("span", null, [el("strong", { text: ep.arm_name }), " · " + ep.arm]),
         el("span", { text: ep.condition + " · " + ep.tool_call_count + (ep.tool_call_count === 1 ? " search" : " searches") })
       ]),
-      el("div", { "class": "ep-body" }, steps.concat([
+      el("div", { "class": "ep-body" }, steps.concat(checkBlock || [
         el("span", { "class": "k mono-note", text: "checker verdicts (FLAG = marked unsupported)" }), verdicts]))
     ]);
   }

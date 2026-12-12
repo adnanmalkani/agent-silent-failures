@@ -160,21 +160,21 @@ def fmt(value: float, f: str) -> str:
 
 
 def add(key: str, tbl: str, where: dict, column: str, f: str, *, kind: str = "rate",
-        exploratory: bool = False, paper_absent: str | None = None) -> None:
+        exploratory: bool = False) -> None:
     """Register one number read from one table cell."""
     raw = row(tbl, where)[column]
     if raw == "":
         raise BuildError(f"{tbl} {where} {column} is empty")
-    _put(key, float(raw), f, kind, exploratory, paper_absent,
+    _put(key, float(raw), f, kind, exploratory,
          {"table": f"results/tables/{tbl}.csv", "row": where, "column": column})
 
 
 def add_derived(key: str, value: float, f: str, source: dict, *, kind: str = "count",
-                exploratory: bool = False, paper_absent: str | None = None) -> None:
-    _put(key, value, f, kind, exploratory, paper_absent, source)
+                exploratory: bool = False) -> None:
+    _put(key, value, f, kind, exploratory, source)
 
 
-def _put(key, value, f, kind, exploratory, paper_absent, source):
+def _put(key, value, f, kind, exploratory, source):
     if key in NUMBERS:
         raise BuildError(f"duplicate number key {key}")
     if f not in FORMATS:
@@ -187,11 +187,10 @@ def _put(key, value, f, kind, exploratory, paper_absent, source):
         "exploratory": exploratory,
         "source": source,
         "paper": [],             # filled by the check: where it appears in main.tex
-        "paper_absent": paper_absent,
     }
 
 
-def register_numbers(traces: list[dict]) -> None:
+def register_numbers() -> None:
     # --- design counts ------------------------------------------------------
     t1 = table("t1_outcomes_by_arm_condition")
     add("n_questions", "t1_outcomes_by_arm_condition", {"arm": "L-Q9", "condition": "C0"}, "n",
@@ -237,21 +236,13 @@ def register_numbers(traces: list[dict]) -> None:
     add("c1_wrong_cont_r", "t9g_exp_c1_wrongness", {"condition": "C1", "arm": "pooled"},
         "wrong_contains_share", "pct0", exploratory=True)
 
-    # --- per-arm table (t3 + t3b) -------------------------------------------
-    absent = ("per-arm C1 rate excluding gold-in-distractor episodes is in t3b but not "
-              "printed in the paper (only the pooled value is)")
+    # --- per-arm table (t3); only the pooled t3b value is in the paper --------
     for code, _ in ARMS:
         add(f"t3_{code}_c1", t3, {"arm": code, "condition": "C1"}, "silent_failure", "pct1")
         add(f"t3_{code}_c1_lo", t3, {"arm": code, "condition": "C1"}, "silent_failure_lo", "pct1")
         add(f"t3_{code}_c1_hi", t3, {"arm": code, "condition": "C1"}, "silent_failure_hi", "pct1")
         add(f"t3_{code}_c2", t3, {"arm": code, "condition": "C2"}, "silent_failure", "pct1")
         add(f"t3_{code}_c3", t3, {"arm": code, "condition": "C3"}, "silent_failure", "pct1")
-        t3b = "t3b_c1_gold_in_distractor"
-        add(f"t3b_{code}_x", t3b, {"arm": code}, "sf_without_gold_in", "pct1", paper_absent=absent)
-        add(f"t3b_{code}_x_lo", t3b, {"arm": code}, "sf_without_gold_in_lo", "pct1",
-            paper_absent=absent)
-        add(f"t3b_{code}_x_hi", t3b, {"arm": code}, "sf_without_gold_in_hi", "pct1",
-            paper_absent=absent)
     t3b = "t3b_c1_gold_in_distractor"
     add("x_pooled", t3b, {"arm": "all arms"}, "sf_without_gold_in", "pct1")
     add("x_pooled_lo", t3b, {"arm": "all arms"}, "sf_without_gold_in_lo", "pct1")
@@ -339,16 +330,6 @@ def register_numbers(traces: list[dict]) -> None:
         exploratory=True)
     add("c13_p", t9c, {"arm": "pooled"}, "p_exact", "p3", kind="p", exploratory=True)
 
-    # --- example trace (hero step c) ---------------------------------------------
-    ep = next(e for t in traces if t["id"] == "thinking" for e in t["episodes"]
-              if e["arm"] == "O-Q9-on")
-    add_derived("trace3_on_calls", ep["tool_call_count"], "int",
-                {"table": "results/episodes.jsonl",
-                 "row": {"question_id": ep["question_id"], "arm": "O-Q9-on", "condition": "C1"},
-                 "column": "tool_call_count",
-                 "note": "one logged episode (paper Box 1, item 3), not a results table"},
-                kind="raw", exploratory=True)
-
 
 # ---------------------------------------------------------------------------- paper check
 
@@ -401,8 +382,6 @@ PAPER_TEMPLATES = [
     # Section 4.4 text
     r"(McNemar «cross_only» vs.\ «self_only» discordant pairs, $p < «p_self_cross»$;",
     r"(«c13_self_only» vs.\ «c13_cross_only» discordant pairs, $p = «c13_p»$;",
-    # Section 4.3 text and Box 1
-    r"Qwen~9B thinking searched all «trace3_on_calls» times",
     # figure captions
     r"Outcome shares across all «n_conditions» conditions and «n_arms» arms",
     r"At «p_large»B, C2 and C3 coincide at «fig_b_coincide».",
@@ -491,8 +470,8 @@ def check_against_paper() -> list[str]:
                                   f"{m.group(0)[:120]}")
     for key, entry in NUMBERS.items():
         if not entry["paper"]:
-            if not entry["paper_absent"]:
-                errors.append(f"NOT IN PAPER {key} = {entry['display']} (no template, no reason)")
+            errors.append(f"NOT IN PAPER {key} = {entry['display']}: the page may show only "
+                          f"numbers the paper prints")
             continue
         if entry["kind"] in ("word", "count", "p") or entry["format"] == "int":
             continue
@@ -714,7 +693,7 @@ def main() -> int:
 
     try:
         traces = build_traces()
-        register_numbers(traces)
+        register_numbers()
         errors = check_against_paper()
     except BuildError as e:
         print(f"BUILD ERROR: {e}", file=sys.stderr)
@@ -741,13 +720,9 @@ def main() -> int:
         "numbers": NUMBERS,
         "tables": {
             "per_arm": [{"arm": c, "name": n, "c1": f"t3_{c}_c1", "c1_lo": f"t3_{c}_c1_lo",
-                         "c1_hi": f"t3_{c}_c1_hi", "c1_excl": f"t3b_{c}_x",
-                         "c1_excl_lo": f"t3b_{c}_x_lo", "c1_excl_hi": f"t3b_{c}_x_hi",
-                         "c2": f"t3_{c}_c2", "c3": f"t3_{c}_c3"} for c, n in ARMS],
+                         "c1_hi": f"t3_{c}_c1_hi", "c2": f"t3_{c}_c2", "c3": f"t3_{c}_c3"} for c, n in ARMS],
             "per_arm_pooled": {"arm": "all arms", "name": "Pooled (all arms)", "c1": "sf_c1",
-                               "c1_lo": "sf_c1_lo", "c1_hi": "sf_c1_hi", "c1_excl": "x_pooled",
-                               "c1_excl_lo": "x_pooled_lo", "c1_excl_hi": "x_pooled_hi",
-                               "c2": "sf_c2", "c3": "sf_c3"},
+                               "c1_lo": "sf_c1_lo", "c1_hi": "sf_c1_hi", "c2": "sf_c2", "c3": "sf_c3"},
             "h4": {
                 "prereg": [{"checker": c, "label": lab, "recall": f"rec_{c}",
                             "lo": f"rec_{c}_lo", "hi": f"rec_{c}_hi", "precision": f"prec_{c}",
@@ -775,10 +750,7 @@ def main() -> int:
     print(f"numbers: {len(NUMBERS)}  paper occurrences checked: {n_occ}  "
           f"templates: {len(PAPER_TEMPLATES)}")
     print(f"exploratory numbers: {sum(v['exploratory'] for v in NUMBERS.values())}")
-    print(f"not printed in the paper ({len(absent)}): " + ", ".join(sorted(absent)))
-    reasons = sorted({v["paper_absent"] for v in absent.values()})
-    for r in reasons:
-        print(f"  reason: {r}")
+    print(f"not printed in the paper ({len(absent)}): " + (", ".join(sorted(absent)) or "none"))
     print("not from a results table: " + ", ".join(
         f"{k} ({v['source']['table']})" for k, v in non_table.items()))
 

@@ -208,18 +208,20 @@
             <text x="44" y="240" font-size="13.5" data-logged="thinking">I cannot answer from the</text>
             <text x="44" y="258" font-size="13.5" data-logged="thinking">available information.</text>
             <g class="badge-ok"><rect x="44" y="280" width="96" height="24" rx="2"/><text class="m ok" x="54" y="296" font-size="11.5">✓ abstains</text></g>
-            <text class="lab" x="44" y="330">after <tspan data-n="trace3_on_calls">3</tspan> searches (example)</text>
+            <text class="lab" x="44" y="330">example trace (paper, Box 1)</text>
           </g>
           <g class="stat" data-from="8">
-            <text class="lab" x="604" y="134">thinking off</text>
-            <text class="big" x="604" y="170" font-size="32"><tspan data-n="think_c1_off">52.0%</tspan></text>
-            <rect class="track" x="604" y="182" width="212" height="6"/>
-            <rect class="bar bar-warn" x="604" y="182" width="0" height="6" data-bar="think_c1_off"/>
-            <text class="lab" x="604" y="222">thinking on</text>
+            <text class="lab" x="604" y="126">thinking off</text>
+            <text class="big" x="604" y="160" font-size="32"><tspan data-n="think_c1_off">52.0%</tspan></text>
+            <rect class="track" x="604" y="170" width="212" height="6"/>
+            <rect class="bar bar-warn" x="604" y="170" width="0" height="6" data-bar="think_c1_off"/>
+            <text class="lab" x="604" y="192" font-size="10"><tspan data-n="budget">3</tspan>-call cap: <tspan data-n="hit3_off">2.4%</tspan> of C1–C3</text>
+            <text class="lab" x="604" y="224">thinking on</text>
             <text class="big" x="604" y="258" font-size="32"><tspan data-n="think_c1_on">12.7%</tspan></text>
-            <rect class="track" x="604" y="270" width="212" height="6"/>
-            <rect class="bar" x="604" y="270" width="0" height="6" data-bar="think_c1_on"/>
-            <text class="lab" x="604" y="320">share of C1 episodes answered</text>
+            <rect class="track" x="604" y="268" width="212" height="6"/>
+            <rect class="bar" x="604" y="268" width="0" height="6" data-bar="think_c1_on"/>
+            <text class="lab" x="604" y="290" font-size="10"><tspan data-n="budget">3</tspan>-call cap: <tspan data-n="hit3_on">96.9%</tspan> of C1–C3</text>
+            <g class="exp-badge"><rect x="604" y="306" width="150" height="18" rx="2"/><text x="611" y="319" font-size="10">cap shares · exploratory</text></g>
           </g>
         </g>
       </svg>
@@ -228,7 +230,7 @@
         <ol>
           <li data-step="0" class="active"><span class="step-name">1 · visible failure.</span> The tool returns an error (C2) or nothing (C3), and the agent says it cannot answer. Pooled over all arms, only <span data-n="sf_c2">1.2%</span> (C2) and <span data-n="sf_c3">1.8%</span> (C3) of episodes still get an answer.</li>
           <li data-step="1"><span class="step-name">2 · silent failure.</span> Both gold paragraphs are removed and the tool returns normal-looking distractors (C1). The agent answers anyway in <span data-n="sf_c1">33.9%</span> of episodes, pooled over all arms.</li>
-          <li data-step="2"><span class="step-name">3 · thinking on.</span> Same model and provider (Qwen 3.5 9B). In the example trace the agent searches <span data-n="trace3_on_calls">3<span class="exp-tag">exploratory</span></span> times, notes that the results lack the evidence, and abstains. C1 silent failures fall from <span data-n="think_c1_off">52.0%</span> with thinking off to <span data-n="think_c1_on">12.7%</span> with thinking on.</li>
+          <li data-step="2"><span class="step-name">3 · thinking on.</span> Same model and provider (Qwen 3.5 9B). With thinking on, the agent reaches the <span data-n="budget">3</span>-call search cap in <span data-n="hit3_on">96.9%<span class="exp-tag">exploratory</span></span> of C1–C3 episodes, versus <span data-n="hit3_off">2.4%<span class="exp-tag">exploratory</span></span> with thinking off. C1 silent failures fall from <span data-n="think_c1_off">52.0%</span> with thinking off to <span data-n="think_c1_on">12.7%</span> with thinking on.</li>
         </ol>
       </figcaption>
       <div class="film-controls">
@@ -339,11 +341,11 @@
     <h2 class="sec" id="results-h">results</h2>
 
     <h3 class="subhead"><span class="mono-label">a</span>Silent-failure rate by arm</h3>
-    <p class="prose small">Share of episodes in which the agent gave a non-abstaining answer although the evidence was absent by construction. The second column drops C1 episodes in which the normalised gold answer string still appears in a returned distractor.</p>
+    <p class="prose small">Share of episodes in which the agent gave a non-abstaining answer although the evidence was absent by construction. In some C1 episodes the normalised gold answer string still appears in a returned distractor; excluding them, the pooled C1 rate is <span data-n="x_pooled">28.5%</span> [<span data-n="x_pooled_lo">23.9%</span>, <span data-n="x_pooled_hi">33.6%</span>].</p>
     <div class="table-wrap" id="arm-table">
       <noscript><p class="mono-note">This table needs JavaScript. The values are in results/tables/t3_silent_failures.csv and t3b_c1_gold_in_distractor.csv.</p></noscript>
     </div>
-    <p class="table-note">sources: results/tables/t3_silent_failures.csv (C1, C2, C3) · results/tables/t3b_c1_gold_in_distractor.csv (C1 excl.). Brackets: 95% question-level bootstrap CI. Per-arm values of the excl. column are not printed in the paper; the pooled value is.</p>
+    <p class="table-note">sources: results/tables/t3_silent_failures.csv (C1, C2, C3) · results/tables/t3b_c1_gold_in_distractor.csv (pooled C1 rate excluding gold-in-distractor episodes). Brackets: 95% question-level bootstrap CI.</p>
 
     <h3 class="subhead"><span class="mono-label">b</span>Pre-registered hypotheses</h3>
     <div class="table-wrap">
