@@ -1,4 +1,4 @@
-\begin{thebibliography}{23}
+\begin{thebibliography}{25}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -44,6 +44,12 @@ Amita Kamath, Robin Jia, and Percy Liang.
 \newblock Selective question answering under domain shift.
 \newblock In \emph{Proceedings of the 58th Annual Meeting of the Association
   for Computational Linguistics (ACL)}, pages 5684--5696, 2020.
+
+\bibitem[Kaynar et~al.(2026)Kaynar, Yan, and Kingsford]{kaynar2026toolsfail}
+G{\"u}n Kaynar, Boshen Yan, and Carl Kingsford.
+\newblock When tools fail, agents fabricate: Silent failure and
+  verification-first oversight in tool-using llm agents.
+\newblock \emph{arXiv preprint arXiv:2611.28341}, 2026.
 
 \bibitem[Longpre et~al.(2021)Longpre, Perisetla, Chen, Ramesh, DuBois, and
   Singh]{longpre2021entity}
@@ -94,6 +100,14 @@ Timo Schick, Jane Dwivedi-Yu, Roberto Dess{\`i}, Roberta Raileanu, Maria
 \newblock Toolformer: Language models can teach themselves to use tools.
 \newblock In \emph{Advances in Neural Information Processing Systems
   (NeurIPS)}, volume~36, pages 68539--68551, 2023.
+
+\bibitem[Sethi et~al.(2026)Sethi, Kenzhebayev, Paturi, Raina, Raina, and
+  Sheth]{sethi2026fabrication}
+Arham Sethi, Arsen Kenzhebayev, Saanvi Paturi, Vatsal Raina, Vyas Raina, and
+  Ivaxi Sheth.
+\newblock Fabrication after tool failure: Tool-augmented agents assert values
+  their tools did not return.
+\newblock \emph{arXiv preprint arXiv:2609.14758}, 2026.
 
 \bibitem[Shi et~al.(2023)Shi, Chen, Misra, Scales, Dohan, Chi, Sch{\"a}rli, and
   Zhou]{shi2023distracted}

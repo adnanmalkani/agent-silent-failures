@@ -551,7 +551,7 @@ def fig_b_size(ep: pd.DataFrame) -> None:
         for c in ("C2", "C3"):
             ax.annotate(c, (xs[-1], end_vals[c]), xytext=(10, 0), textcoords="offset points",
                         va="center", fontsize=8.5, color=INK2)
-    ax.set_xscale("log")
+    ax.set_xscale("log", base=2)
     ax.set_xticks(xs, ["2B", "4B", "9B"])
     ax.minorticks_off()
     ax.set_xlim(1.7, 13.5)
