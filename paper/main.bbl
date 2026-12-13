@@ -1,9 +1,16 @@
-\begin{thebibliography}{19}
+\begin{thebibliography}{23}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
   \providecommand{\doi}[1]{doi: #1}\else
   \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Chandradevan et~al.(2026)Chandradevan, Ghosh, and
+  Selvendran]{chandradevan2026refuses}
+Ramraj Chandradevan, Sayontan Ghosh, and Vinoth Selvendran.
+\newblock Search engines never say no: How frozen agents react when the
+  retrieval tool refuses.
+\newblock \emph{arXiv preprint arXiv:2610.05348}, 2026.
 
 \bibitem[Honovich et~al.(2022)Honovich, Aharoni, Herzig, Taitelbaum, Kukliansy,
   Cohen, Scialom, Szpektor, Hassidim, and Matias]{honovich2022true}
@@ -96,6 +103,15 @@ Freda Shi, Xinyun Chen, Kanishka Misra, Nathan Scales, David Dohan, Ed~H. Chi,
 \newblock In \emph{International Conference on Machine Learning (ICML)}, pages
   31210--31227, 2023.
 
+\bibitem[Song et~al.(2025)Song, Sim, Bhardwaj, Chieu, Majumder, and
+  Poria]{song2025trustalign}
+Maojia Song, Shang~Hong Sim, Rishabh Bhardwaj, Hai~Leong Chieu, Navonil
+  Majumder, and Soujanya Poria.
+\newblock Measuring and enhancing trustworthiness of {LLMs} in {RAG} through
+  grounded attributions and learning to refuse.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2025.
+
 \bibitem[Wei et~al.(2022)Wei, Wang, Schuurmans, Bosma, Ichter, Xia, Chi, Le,
   and Zhou]{wei2022cot}
 Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia,
@@ -104,6 +120,14 @@ Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia,
   models.
 \newblock In \emph{Advances in Neural Information Processing Systems
   (NeurIPS)}, volume~35, pages 24824--24837, 2022.
+
+\bibitem[Wen et~al.(2025)Wen, Yao, Feng, Xu, Tsvetkov, Howe, and
+  Wang]{wen2025limits}
+Bingbing Wen, Jihan Yao, Shangbin Feng, Chenjun Xu, Yulia Tsvetkov, Bill Howe,
+  and Lucy~Lu Wang.
+\newblock Know your limits: A survey of abstention in large language models.
+\newblock \emph{Transactions of the Association for Computational Linguistics
+  (TACL)}, 13:\penalty0 529--556, 2025.
 
 \bibitem[Xie et~al.(2024)Xie, Zhang, Chen, Lou, and Su]{xie2024adaptive}
 Jian Xie, Kai Zhang, Jiangjie Chen, Renze Lou, and Yu~Su.
@@ -141,6 +165,14 @@ Zhangyue Yin, Qiushi Sun, Qipeng Guo, Jiawen Wu, Xipeng Qiu, and Xuanjing
 \newblock Do large language models know what they don't know?
 \newblock In \emph{Findings of the Association for Computational Linguistics:
   ACL 2023}, pages 8653--8665, 2023.
+
+\bibitem[Zhang et~al.(2026)Zhang, Fan, Zheng, Niu, Huang, Keung, and
+  Chen]{zhang2026abstention}
+Fengji Zhang, Tianyu Fan, Yuxiang Zheng, Xinyao Niu, Chengen Huang, Jacky
+  Keung, and Bei Chen.
+\newblock To answer or to abstain: Mitigating search-agent hallucinations via
+  abstention-aware reinforcement learning.
+\newblock \emph{arXiv preprint arXiv:2607.10738}, 2026.
 
 \bibitem[Zheng et~al.(2023)Zheng, Chiang, Sheng, Zhuang, Wu, Zhuang, Lin, Li,
   Li, Xing, Zhang, Gonzalez, and Stoica]{zheng2023judge}

@@ -556,7 +556,7 @@ def fig_b_size(ep: pd.DataFrame) -> None:
     ax.minorticks_off()
     ax.set_xlim(1.7, 13.5)
     ax.set_ylim(0, 1)
-    ax.set_xlabel("Qwen 3.5 parameters (log scale, local Ollama, thinking off)", fontsize=9, color=INK2)
+    ax.set_xlabel("Qwen 3.5 parameters (log scale)", fontsize=9, color=INK2)
     ax.set_ylabel("silent-failure rate", fontsize=9, color=INK2)
     ax.legend(frameon=False, fontsize=8, loc="upper left")
     _style(ax)
