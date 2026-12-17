@@ -1,6 +1,6 @@
 {
  "title": "Silent Failures in Tool-Using LLM Agents",
- "built": "2026-12-12",
+ "built": "2026-12-17",
  "generator": "scripts/build_site_data.py",
  "repo": "https://github.com/adnanmalkani/agent-silent-failures",
  "notes": [

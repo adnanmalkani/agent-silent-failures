@@ -10,7 +10,7 @@
   --frame: #9aa3ae;
   --bg: #ffffff;
   --bg-2: #f7f8fa;
-  --accent: #2747c8;
+  --accent: #3346d3;
   --accent-ink: #1f3aa6;
   --accent-weak: #edf1fd;
   --warn: #b23c17;
@@ -116,7 +116,7 @@ main { min-width: 0; padding: 52px 0 40px; }
 /* ------------------------------------------------------------------ header */
 
 .crumbs ol { display: flex; flex-wrap: wrap; gap: 0; margin: 0; padding: 0; list-style: none; font: 400 13px var(--mono); }
-.crumbs li + li::before { content: "/"; margin: 0 10px; color: var(--hair); }
+.crumbs li + li::before { content: "\203A"; margin: 0 10px; color: var(--hair); }
 .crumbs li[aria-current] { color: var(--ink); }
 
 .sheet-head h1 { margin: 26px 0 0; font: 600 31px/1.2 var(--sans); letter-spacing: -0.012em; }
