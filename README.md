@@ -1,5 +1,7 @@
 # Silent failures in tool-using LLM agents
 
+**Paper:** [arXiv:2612.26750](https://arxiv.org/abs/2612.26750) · **Project page:** [adnanmalkani.github.io/agent-silent-failures](https://adnanmalkani.github.io/agent-silent-failures/)
+
 When a search tool fails or returns the wrong evidence, does an LLM agent say so, or does it
 still give a confident answer? This repository holds a small pre-registered experiment on
 that question. A question-answering agent with one search tool answers 150 HotpotQA
@@ -165,6 +167,20 @@ first. `scripts/prepare_data.py` refuses to overwrite the committed sample.
 **Hand labels.** `scripts/make_manual_sample.py` draws the 120-episode sample, and
 `uv run python -m scripts.label` is the terminal labeller used to fill
 `labels/manual_sample.csv`.
+
+## Citation
+
+```bibtex
+@misc{malkani2026silent,
+  title         = {Silent Failures in Tool-Using {LLM} Agents},
+  author        = {Malkani, Adnan},
+  year          = {2026},
+  eprint        = {2612.26750},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2612.26750}
+}
+```
 
 ## Licence
 
